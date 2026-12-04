@@ -23,7 +23,10 @@ class Player:
 
         self.pitch -= mouse_dy * MOUSE_SENSITIVITY_Y
 
-        self.pitch = max(-MAX_PITCH, min(self.pitch, MAX_PITCH),)
+        self.pitch = max(
+            -MAX_PITCH,
+            min(self.pitch, MAX_PITCH),
+        )
 
     def can_move(self, position, is_solid):
         x, y = position

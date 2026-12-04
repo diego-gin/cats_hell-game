@@ -10,7 +10,9 @@ from settings import (
     SKY_COLOR,
     FLOOR_COLOR,
     WALL_COLOR,
+    SURFACE_COLOR,
     CROSSHAIR_COLOR,
+    CAMERA_HEIGHT,
 )
 
 
@@ -25,8 +27,139 @@ class Renderer:
             self.width / 2
         ) / self.plane_scale
 
-    def render(self, canvas, position, angle, pitch, is_solid):
-        horizon = int(self.height / 2 + pitch)
+    def project_height(self, height, distance, horizon):
+        distance = max(distance, 0.001)
+
+        projection_scale = self.projection_distance / distance
+        relative_height = height - CAMERA_HEIGHT
+
+        screen_y = horizon - relative_height * projection_scale
+
+        return int(screen_y)
+
+    def draw_column(self, canvas, column, start, end, color):
+        top = max(min(start, end), 0)
+        bottom = min(max(start, end), self.height - 1)
+
+        if top <= bottom:
+            pygame.draw.line(
+                canvas,
+                color,
+                (column, top),
+                (column, bottom),
+            )
+
+    def render_background(self, canvas, horizon):
+        canvas.fill(SKY_COLOR)
+
+        floor_start = max(0, min(horizon, self.height))
+
+        floor_rect = pygame.Rect(
+            0,
+            floor_start,
+            self.width,
+            self.height - floor_start,
+        )
+
+        pygame.draw.rect(
+            canvas,
+            FLOOR_COLOR,
+            floor_rect,
+        )
+
+    def render_wall(self, canvas, column, distance,
+                    side, lower_height, upper_height, horizon):
+
+        top = self.project_height(
+            upper_height, distance, horizon
+        )
+
+        bottom = self.project_height(
+            lower_height, distance, horizon
+        )
+
+        color = WALL_COLOR
+
+        if side == 1:
+            color = tuple(int(value * 0.7) for value in color)
+
+        self.draw_column(
+            canvas, column, top, bottom, color
+        )
+
+    def render_surface(self, canvas, column, entry_distance,
+                    exit_distance, height, horizon):
+
+        if height >= CAMERA_HEIGHT:
+            return
+
+        start = self.project_height(
+            height, entry_distance, horizon
+        )
+
+        end = self.project_height(
+            height, exit_distance, horizon
+        )
+
+        color = SURFACE_COLOR
+
+        if height == 0:
+            color = FLOOR_COLOR
+
+        self.draw_column(
+            canvas, column, start, end, color
+        )
+
+    def render_segments(self, canvas, column, segments, horizon):
+        for index in range(len(segments) - 1, -1, -1):
+            segment = segments[index]
+
+            entry, exit_, side, height = segment
+
+            self.render_surface(
+                canvas,
+                column,
+                entry,
+                exit_,
+                height,
+                horizon,
+            )
+
+            if index == 0:
+                continue
+
+            previous_segment = segments[index - 1]
+            previous_height = previous_segment[3]
+
+            if height > previous_height:
+                self.render_wall(
+                    canvas,
+                    column,
+                    entry,
+                    side,
+                    previous_height,
+                    height,
+                    horizon,
+                )        
+
+    def render_crosshair(self, canvas):
+        x = self.width // 2
+        y = self.height // 2
+
+        pygame.draw.line(canvas, CROSSHAIR_COLOR, (x - 3, y), (x + 3, y),)
+
+        pygame.draw.line(canvas, CROSSHAIR_COLOR, (x, y - 3), (x, y + 3),)
+
+    def render(self, canvas, position, angle, pitch,
+            get_height, contains):
+
+        pitch_radians = math.radians(pitch)
+
+        vertical_offset = (
+            math.tan(pitch_radians) * self.projection_distance
+        )
+
+        horizon = int(self.height / 2 + vertical_offset)
 
         self.render_background(canvas, horizon)
 
@@ -42,81 +175,20 @@ class Renderer:
             ray_x = forward_x + plane_x * camera_x
             ray_y = forward_y + plane_y * camera_x
 
-            result = cast_ray(
+            segments = cast_ray(
                 position,
                 (ray_x, ray_y),
-                is_solid,
+                get_height,
+                contains,
             )
 
-            if result is None:
-                continue
-
-            distance, side = result
-
-            self.render_wall(
+            self.render_segments(
                 canvas,
                 column,
-                distance,
-                side,
+                segments,
                 horizon,
             )
 
-        self.render_crosshair(canvas)
+        self.render_crosshair(canvas)        
 
-    def render_background(self, canvas, horizon):
-        canvas.fill(SKY_COLOR)
-
-        floor_rect = pygame.Rect(
-            0,
-            horizon,
-            self.width,
-            self.height - horizon,
-        )
-
-        pygame.draw.rect(
-            canvas,
-            FLOOR_COLOR,
-            floor_rect,
-        )
-
-    def render_wall(self, canvas, column, distance, side, horizon):
-        distance = max(distance, 0.001)
-
-        wall_height = self.projection_distance / distance
-
-        top = int(horizon - wall_height / 2)
-        bottom = int(horizon + wall_height / 2)
-
-        color = WALL_COLOR
-
-        if side == 1:
-            color = tuple(int(value * 0.7) for value in color)
-
-        top = max(top, 0)
-        bottom = min(bottom, self.height - 1)
-
-        if top <= bottom:
-            pygame.draw.line(
-                canvas,
-                color,
-                (column, top),
-                (column, bottom),
-            )
-
-    def render_crosshair(self, canvas):
-        x = self.width // 2
-        y = self.height // 2
-
-        pygame.draw.line(
-            canvas,
-            CROSSHAIR_COLOR,
-            (x - 3, y),
-            (x + 3, y),
-        )
-
-        pygame.draw.line(
-            canvas,
-            CROSSHAIR_COLOR,
-            (x, y - 3),
-            (x, y + 3),
-        )
+     

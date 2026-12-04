@@ -97,14 +97,13 @@ class Game:
                 self.player.position,
                 self.player.angle,
                 self.player.pitch,
-                self.world.is_solid,
+                self.world.get_height,
+                self.world.contains,
             )
 
         screen_size = self.screen.get_size()
 
-        scaled_canvas = pygame.transform.scale(
-            self.canvas, screen_size
-        )
+        scaled_canvas = pygame.transform.scale(self.canvas, screen_size)
 
         self.screen.blit(scaled_canvas, (0, 0))
         pygame.display.flip()

@@ -4,7 +4,7 @@ import math
 from settings import MAX_DEPTH
 
 
-def cast_ray(position, direction, is_solid):
+def cast_ray(position, direction, get_height, contains):
     x, y = position
     dx, dy = direction
 
@@ -28,6 +28,12 @@ def cast_ray(position, direction, is_solid):
         step_y = 1
         side_y = (map_y + 1 - y) * delta_y
 
+    segments = []
+
+    current_height = get_height(map_x, map_y)
+    entry_distance = 0.0
+    entry_side = 0
+
     while True:
         if side_x < side_y:
             distance = side_x
@@ -40,8 +46,33 @@ def cast_ray(position, direction, is_solid):
             map_y += step_y
             side = 1
 
-        if distance > MAX_DEPTH:
-            return None
+        outside = not contains(map_x, map_y)
+        reached_limit = distance >= MAX_DEPTH
 
-        if is_solid(map_x, map_y):
-            return distance, side
+        if outside or reached_limit:
+            exit_distance = min(distance, MAX_DEPTH)
+
+            segments.append((
+                entry_distance,
+                exit_distance,
+                entry_side,
+                current_height,
+            ))
+
+            break
+
+        next_height = get_height(map_x, map_y)
+
+        if next_height != current_height:
+            segments.append((
+                entry_distance,
+                distance,
+                entry_side,
+                current_height,
+            ))
+
+            entry_distance = distance
+            entry_side = side
+            current_height = next_height
+
+    return segments
