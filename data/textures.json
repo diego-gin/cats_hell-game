@@ -1,0 +1,15 @@
+
+{
+    "brick": {
+        "texture": "wall/brick.png",
+        "scale": 2.0
+    },
+    "tiled_stone": {
+        "texture": "floor/tiled-stone.jpg",
+        "scale": 1.5
+    },
+    "grey_roof": {
+        "texture": "roof/grey_roof.jpg",
+        "scale": 0.5
+    }
+}

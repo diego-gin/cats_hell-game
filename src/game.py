@@ -1,17 +1,23 @@
 
 import pygame
 
-from menu import Menu
-from world import World
+from persistence import load_settings, save_settings
 from player import Player
-from renderer import Renderer
 from settings import (
     WINDOW_SIZE,
     INTERNAL_SIZE,
     FPS,
     TITLE,
     BACKGROUND_COLOR,
+    OPENGL_VERSION,
+    CROSSHAIR_COLOR,
 )
+from world import World
+
+from rendering.renderer import Renderer
+from ui.cursor import load_cursor
+from ui.menu import Menu
+from ui.pause_menu import PauseMenu
 
 
 class Game:
@@ -19,53 +25,118 @@ class Game:
         pygame.init()
 
         self.running = True
-        self.fullscreen = False
 
-        self.screen = pygame.display.set_mode(WINDOW_SIZE)
-        self.canvas = pygame.Surface(INTERNAL_SIZE)
+        self.settings = load_settings()
+
+        self.fullscreen = self.settings.get("fullscreen", False)
+
+        major, minor = OPENGL_VERSION
+
+        pygame.display.gl_set_attribute(
+            pygame.GL_CONTEXT_MAJOR_VERSION, major
+        )
+
+        pygame.display.gl_set_attribute(
+            pygame.GL_CONTEXT_MINOR_VERSION, minor
+        )
+
+        pygame.display.gl_set_attribute(
+            pygame.GL_CONTEXT_PROFILE_MASK,
+            pygame.GL_CONTEXT_PROFILE_CORE,
+        )
+
+        self.window = pygame.Window(
+            title=TITLE,
+            size=WINDOW_SIZE,
+            opengl=True,
+            borderless=True, #BORDERLESS
+            fullscreen_desktop=self.fullscreen,
+        )
+
+        load_cursor()
+
+        self.canvas = pygame.Surface(
+            INTERNAL_SIZE,
+            pygame.SRCALPHA,
+        )
+        
         self.clock = pygame.time.Clock()
-
-        pygame.display.set_caption(TITLE)
 
         self.state = "menu"
         self.menu = Menu()
+        self.pause_menu = PauseMenu()
 
-        self.world = World()
-        self.player = Player()
+        self.world = None
+        self.player = None
         self.renderer = Renderer()
 
+
+    def start_game(self):
+        if self.world is None:
+            self.world = World()
+            self.player = Player()
+
+            self.renderer.load_world(
+                self.world.grid,
+                self.world.fog,
+            )
+
+        self.set_state("gameplay")        
+
+
     def toggle_fullscreen(self):
+        if self.fullscreen:
+            self.window.set_windowed()
+        else:
+            self.window.set_fullscreen(desktop=True)
+
         self.fullscreen = not self.fullscreen
 
-        if self.fullscreen:
-            self.screen = pygame.display.set_mode((0, 0), pygame.FULLSCREEN)
-        else:
-            self.screen = pygame.display.set_mode(WINDOW_SIZE)
+        self.settings["fullscreen"] = self.fullscreen
+
+        save_settings(self.settings)
+
 
     def set_state(self, state):
         self.state = state
 
         gameplay = state == "gameplay"
 
-        pygame.event.set_grab(gameplay)
-        pygame.mouse.set_visible(not gameplay)
-        pygame.mouse.get_rel()            
+        pygame.mouse.set_relative_mode(gameplay)
+
+
+    def get_mouse_position(self, event):
+        position = getattr(
+            event, "pos", pygame.mouse.get_pos()
+        )
+
+        screen_size = self.window.size
+
+        return self.renderer.display.get_canvas_position(
+            position, screen_size
+        )
+
 
     def handle_events(self):
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
                 self.running = False
+                continue
 
-            elif event.type == pygame.KEYDOWN:
+            if event.type == pygame.KEYDOWN:
                 if event.key == pygame.K_F11:
                     self.toggle_fullscreen()
                     continue
 
             if self.state == "menu":
-                action = self.menu.handle_event(event)
+                mouse_position = self.get_mouse_position(event)
+
+                action = self.menu.handle_event(
+                    event, mouse_position
+                )
 
                 if action == "PLAY":
-                    self.set_state("gameplay")
+                    self.start_game()
 
                 elif action == "EXIT":
                     self.running = False
@@ -73,40 +144,94 @@ class Game:
             elif self.state == "gameplay":
                 if event.type == pygame.KEYDOWN:
                     if event.key == pygame.K_ESCAPE:
-                        self.set_state("menu")
+                        self.set_state("paused")
 
                 elif event.type == pygame.MOUSEMOTION:
                     mouse_dx, mouse_dy = event.rel
+
                     self.player.rotate(mouse_dx, mouse_dy)
+
+            elif self.state == "paused":
+                if event.type == pygame.KEYDOWN:
+                    if event.key == pygame.K_ESCAPE:
+                        self.set_state("gameplay")
+                        continue
+
+                mouse_position = self.get_mouse_position(event)
+
+                action = self.pause_menu.handle_event(
+                    event, mouse_position
+                )
+
+                if action == "RESUME GAME":
+                    self.set_state("gameplay")
+
+                elif action == "EXIT TO MAIN MENU":
+                    self.set_state("menu")
+
 
     def update(self, dt):
         if self.state == "gameplay":
             keys = pygame.key.get_pressed()
 
-            self.player.update(dt, keys, self.world.is_solid,)        
+            self.player.update(
+                dt,
+                keys,
+                self.world.check_collision,
+            )        
+
+
+    def render_crosshair(self):
+        width, height = INTERNAL_SIZE
+
+        x = width // 2
+        y = height // 2
+
+        pygame.draw.line(
+            self.canvas,
+            CROSSHAIR_COLOR,
+            (x - 3, y),
+            (x + 3, y),
+        )
+
+        pygame.draw.line(
+            self.canvas,
+            CROSSHAIR_COLOR,
+            (x, y - 3),
+            (x, y + 3),
+        ) 
+
 
     def render(self):
-        self.canvas.fill(BACKGROUND_COLOR)
+        show_world = self.state in ("gameplay", "paused")
+
+        self.canvas.fill((0, 0, 0, 0))
 
         if self.state == "menu":
+            self.canvas.fill(BACKGROUND_COLOR)
+
             self.menu.render(self.canvas)
 
         elif self.state == "gameplay":
-            self.renderer.render(
-                self.canvas,
+            self.renderer.render_world(
                 self.player.position,
                 self.player.angle,
                 self.player.pitch,
-                self.world.get_height,
-                self.world.contains,
             )
 
-        screen_size = self.screen.get_size()
+            self.render_crosshair()
 
-        scaled_canvas = pygame.transform.scale(self.canvas, screen_size)
+        elif self.state == "paused":
+            self.pause_menu.render(self.canvas)
 
-        self.screen.blit(scaled_canvas, (0, 0))
-        pygame.display.flip()
+        window_size = self.window.size
+
+        self.renderer.present(
+            self.canvas, window_size, show_world
+        )
+
+        self.window.flip()
+
 
     def run(self):
         while self.running:
