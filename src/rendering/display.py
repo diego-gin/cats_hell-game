@@ -3,7 +3,7 @@ import moderngl
 import numpy as np
 import pygame
 
-from settings import INTERNAL_SIZE
+from settings import DisplaySettings
 
 
 class Display:
@@ -11,14 +11,13 @@ class Display:
         self.context = context
         self.program = program
 
-        self.create_framebuffer()
         self.create_screen_quad()
         self.create_ui_texture()
 
 
     def create_framebuffer(self):
         self.scene_texture = self.context.texture(
-            INTERNAL_SIZE, 4
+            DisplaySettings.INTERNAL_SIZE, 4
         )
 
         self.scene_texture.filter = (
@@ -27,7 +26,7 @@ class Display:
         )
 
         self.depth_buffer = self.context.depth_renderbuffer(
-            INTERNAL_SIZE
+            DisplaySettings.INTERNAL_SIZE
         )
 
         self.framebuffer = self.context.framebuffer(
@@ -65,7 +64,7 @@ class Display:
 
     def create_ui_texture(self):
         self.ui_texture = self.context.texture(
-            INTERNAL_SIZE, 4
+            DisplaySettings.INTERNAL_SIZE, 4
         )
 
         self.ui_texture.filter = (
@@ -77,7 +76,7 @@ class Display:
     def begin_scene(self):
         self.framebuffer.use()
 
-        self.context.viewport = (0, 0, *INTERNAL_SIZE)
+        self.context.viewport = (0, 0, *DisplaySettings.INTERNAL_SIZE)
 
         self.context.enable(moderngl.DEPTH_TEST)
         self.context.disable(moderngl.BLEND)
@@ -85,7 +84,7 @@ class Display:
 
     def calculate_viewport(self, screen_size):
         screen_width, screen_height = screen_size
-        width, height = INTERNAL_SIZE
+        width, height = DisplaySettings.INTERNAL_SIZE
 
         scale = min(
             screen_width / width,
@@ -111,7 +110,7 @@ class Display:
 
         offset_x, offset_y, viewport_width, viewport_height = viewport
 
-        width, height = INTERNAL_SIZE
+        width, height = DisplaySettings.INTERNAL_SIZE
         mouse_x, mouse_y = position
 
         scale_x = width / viewport_width

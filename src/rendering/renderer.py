@@ -3,18 +3,12 @@ import moderngl
 
 from pathlib import Path
 
-from settings import (
-    SKY_COLOR,
-    INTERNAL_SIZE,
-    FOV,
-    CAMERA_HEIGHT,
-    NEAR_PLANE,
-    FAR_PLANE,
-)
+from settings import RenderSettings, DisplaySettings
 
 from .camera import perspective, view_matrix
 from .display import Display
 from .geometry import create_world_geometry
+from .sky import Sky
 from .textures import (
     load_texture_settings,
     load_world_textures,
@@ -25,18 +19,24 @@ class Renderer:
     def __init__(self):
         self.context = moderngl.create_context()
 
-        self.program = self.load_shaders("world")
         screen_program = self.load_shaders("screen")
 
-        self.display = Display(
-            self.context, screen_program
-        )
+        self.display = Display(self.context, screen_program)
 
-        width, height = INTERNAL_SIZE
+
+    def initialize_gameplay(self):
+        self.program = self.load_shaders("world")
+
+        self.sky_program = self.load_shaders("sky")
+        self.sky = None
+
+        self.display.create_framebuffer()
+
+        width, height = DisplaySettings.INTERNAL_SIZE
         aspect = width / height
 
         self.projection = perspective(
-            FOV, aspect, NEAR_PLANE, FAR_PLANE
+            RenderSettings.FOV, aspect, RenderSettings.NEAR_PLANE, RenderSettings.FAR_PLANE
         )
 
         self.vertex_arrays = {}
@@ -49,7 +49,7 @@ class Renderer:
             "roof": "grey_roof",
         }
 
-        self.program["surface_texture"].value = 0
+        self.program["surface_texture"].value = 0        
 
 
     def load_shaders(self, name):
@@ -99,8 +99,25 @@ class Renderer:
         self.program["fog_intensity"].value = fog["intensity"]
 
 
-    def load_world(self, grid, fog):
-        geometry = create_world_geometry(grid)
+    def configure_lighting(self, lighting):
+        luminosity = lighting["luminosity"]
+
+        red, green, blue = lighting["light_color"]
+
+        normalized_color = (
+            red / 255,
+            green / 255,
+            blue / 255,
+        )
+
+        self.program["luminosity"].value = luminosity
+        self.program["light_color"].value = normalized_color
+
+
+    def load_world(self, obstacles, width, height, fog, sky, lighting):
+        geometry = create_world_geometry(
+            obstacles, width, height
+        )
 
         for name, vertices in geometry.items():
             if vertices.size == 0:
@@ -119,13 +136,21 @@ class Renderer:
 
         self.configure_fog(fog)
 
+        self.configure_lighting(lighting)
 
-    def render_world(self, position, angle, pitch):
+        if sky is not None:
+            self.sky = Sky(
+                self.context,
+                self.sky_program,
+                self.projection,
+                sky,
+            )
+        else:
+            self.sky = None
+
+
+    def render_world(self, camera_position, angle, pitch):
         self.display.begin_scene()
-
-        x, y = position
-
-        camera_position = (x, y, CAMERA_HEIGHT)
 
         self.program["camera_position"].value = camera_position 
 
@@ -134,7 +159,7 @@ class Renderer:
         self.program["projection"].write(self.projection.T.tobytes())
         self.program["view"].write(view.T.tobytes())
 
-        red, green, blue = SKY_COLOR
+        red, green, blue = RenderSettings.SKY_COLOR
 
         color = (
             red / 255,
@@ -143,6 +168,9 @@ class Renderer:
         )
 
         self.context.clear(*color)
+
+        if self.sky is not None:
+            self.sky.render(view)
 
         for name, vertex_array in self.vertex_arrays.items():
             texture_name = self.surface_textures[name]

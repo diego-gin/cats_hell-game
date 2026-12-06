@@ -12,6 +12,9 @@ uniform float fog_start;
 uniform float fog_end;
 uniform float fog_intensity;
 
+uniform float luminosity;
+uniform vec3 light_color;
+
 in vec3 world_position;
 in vec2 uv;
 
@@ -34,6 +37,8 @@ void main()
     vec3 color = texture(surface_texture, scaled_uv).rgb;
 
     color = color * brightness;
+    color = color * luminosity;
+    color = color * light_color;
 
     if (fog_enabled)
     {

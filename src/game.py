@@ -2,17 +2,7 @@
 import pygame
 
 from persistence import load_settings, save_settings
-from player import Player
-from settings import (
-    WINDOW_SIZE,
-    INTERNAL_SIZE,
-    FPS,
-    TITLE,
-    BACKGROUND_COLOR,
-    OPENGL_VERSION,
-    CROSSHAIR_COLOR,
-)
-from world import World
+from settings import GameSettings, DisplaySettings, UISettings
 
 from rendering.renderer import Renderer
 from ui.cursor import load_cursor
@@ -30,7 +20,7 @@ class Game:
 
         self.fullscreen = self.settings.get("fullscreen", False)
 
-        major, minor = OPENGL_VERSION
+        major, minor = DisplaySettings.OPENGL_VERSION
 
         pygame.display.gl_set_attribute(
             pygame.GL_CONTEXT_MAJOR_VERSION, major
@@ -46,17 +36,17 @@ class Game:
         )
 
         self.window = pygame.Window(
-            title=TITLE,
-            size=WINDOW_SIZE,
-            opengl=True,
-            borderless=True, #BORDERLESS
-            fullscreen_desktop=self.fullscreen,
+            title = GameSettings.TITLE,
+            size = DisplaySettings.WINDOW_SIZE,
+            opengl = True,
+            borderless = True, #BORDERLESS
+            fullscreen_desktop = self.fullscreen,
         )
 
         load_cursor()
 
         self.canvas = pygame.Surface(
-            INTERNAL_SIZE,
+            DisplaySettings.INTERNAL_SIZE,
             pygame.SRCALPHA,
         )
         
@@ -71,17 +61,30 @@ class Game:
         self.renderer = Renderer()
 
 
+    def load_gameplay(self):
+        from player import Player
+        from world import World
+
+        self.world = World()
+        self.player = Player()
+
+        self.renderer.initialize_gameplay()
+
+        self.renderer.load_world(
+            self.world.obstacles,
+            self.world.width,
+            self.world.height,
+            self.world.fog,
+            self.world.sky,
+            self.world.lighting,
+        )
+
+
     def start_game(self):
         if self.world is None:
-            self.world = World()
-            self.player = Player()
+            self.load_gameplay()
 
-            self.renderer.load_world(
-                self.world.grid,
-                self.world.fog,
-            )
-
-        self.set_state("gameplay")        
+        self.set_state("gameplay")     
 
 
     def toggle_fullscreen(self):
@@ -146,6 +149,9 @@ class Game:
                     if event.key == pygame.K_ESCAPE:
                         self.set_state("paused")
 
+                    elif event.key == pygame.K_SPACE:
+                        self.player.jump()                        
+
                 elif event.type == pygame.MOUSEMOTION:
                     mouse_dx, mouse_dy = event.rel
 
@@ -178,25 +184,26 @@ class Game:
                 dt,
                 keys,
                 self.world.check_collision,
-            )        
+                self.world.get_support_height,
+            )      
 
 
     def render_crosshair(self):
-        width, height = INTERNAL_SIZE
+        width, height = DisplaySettings.INTERNAL_SIZE
 
         x = width // 2
         y = height // 2
 
         pygame.draw.line(
             self.canvas,
-            CROSSHAIR_COLOR,
+            UISettings.CROSSHAIR_COLOR,
             (x - 3, y),
             (x + 3, y),
         )
 
         pygame.draw.line(
             self.canvas,
-            CROSSHAIR_COLOR,
+            UISettings.CROSSHAIR_COLOR,
             (x, y - 3),
             (x, y + 3),
         ) 
@@ -208,13 +215,15 @@ class Game:
         self.canvas.fill((0, 0, 0, 0))
 
         if self.state == "menu":
-            self.canvas.fill(BACKGROUND_COLOR)
+            self.canvas.fill(UISettings.BACKGROUND_COLOR)
 
             self.menu.render(self.canvas)
 
         elif self.state == "gameplay":
+            camera_position = self.player.get_camera_position()
+
             self.renderer.render_world(
-                self.player.position,
+                camera_position,
                 self.player.angle,
                 self.player.pitch,
             )
@@ -235,7 +244,7 @@ class Game:
 
     def run(self):
         while self.running:
-            dt = self.clock.tick(FPS) / 1000
+            dt = self.clock.tick(GameSettings.FPS) / 1000
             dt = min(dt, 0.05)
 
             self.handle_events()

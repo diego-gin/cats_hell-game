@@ -1,6 +1,8 @@
 
 import numpy as np
 
+from .triangulation import triangulate
+
 
 def create_quad(a, b, c, d, width, height):
     a = (*a, 0, 0)
@@ -14,54 +16,73 @@ def create_quad(a, b, c, d, width, height):
     ]
 
 
-def create_block(x, y, height):
-    a = (x, y, 0)
-    b = (x + 1, y, 0)
-    c = (x + 1, y + 1, 0)
-    d = (x, y + 1, 0)
-
-    e = (x, y, height)
-    f = (x + 1, y, height)
-    g = (x + 1, y + 1, height)
-    h = (x, y + 1, height)
-
+def create_walls(polygon, height):
     walls = []
 
-    walls.extend(create_quad(a, b, f, e, 1, height))
-    walls.extend(create_quad(b, c, g, f, 1, height))
-    walls.extend(create_quad(c, d, h, g, 1, height))
-    walls.extend(create_quad(d, a, e, h, 1, height))
+    previous = polygon[-1]
 
-    roof = create_quad(e, f, g, h, 1, 1)
+    for current in polygon:
+        width = previous.distance_to(current)
 
-    return walls, roof
+        a = (*previous, 0)
+        b = (*current, 0)
+        c = (*current, height)
+        d = (*previous, height)
+
+        wall = create_quad(
+            a, b, c, d, width, height
+        )
+
+        walls.extend(wall)
+
+        previous = current
+
+    return walls
 
 
-def create_world_geometry(grid):
+def create_roof(polygon, height):
+    roof = []
+
+    triangles = triangulate(polygon)
+
+    for triangle in triangles:
+        for point in triangle:
+            x, y = point
+
+            vertex = (x, y, height, x, y)
+
+            roof.append(vertex)
+
+    return roof
+
+
+def create_floor(width, height):
+    return create_quad(
+        (0, 0, 0),
+        (width, 0, 0),
+        (width, height, 0),
+        (0, height, 0),
+        width,
+        height,
+    )
+
+
+def create_world_geometry(obstacles, width, height):
     walls = []
     roofs = []
 
-    rows = len(grid)
-    columns = len(grid[0])
+    floor = create_floor(width, height)
 
-    floor = create_quad(
-        (0, 0, 0),
-        (columns, 0, 0),
-        (columns, rows, 0),
-        (0, rows, 0),
-        columns,
-        rows,
-    )
+    for obstacle in obstacles:
+        polygon = obstacle["polygon"]
+        obstacle_height = obstacle["height"]
 
-    for y, row in enumerate(grid):
-        for x, height in enumerate(row):
-            if height <= 0:
-                continue
+        obstacle_walls = create_walls(polygon, obstacle_height)
 
-            block_walls, block_roof = create_block(x, y, height)
+        obstacle_roof = create_roof(polygon, obstacle_height)
 
-            walls.extend(block_walls)
-            roofs.extend(block_roof)
+        walls.extend(obstacle_walls)
+        roofs.extend(obstacle_roof)
 
     return {
         "wall": np.array(walls, dtype="f4"),

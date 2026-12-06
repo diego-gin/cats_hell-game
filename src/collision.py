@@ -1,7 +1,4 @@
 
-import pygame
-
-
 def closest_point_on_segment(point, start, end):
     segment = end - start
     length_squared = segment.length_squared()
@@ -71,3 +68,42 @@ def circle_intersects_polygon(center, radius, polygon):
         previous = current
 
     return False
+
+
+def get_collision_correction(center, radius, polygon):
+    closest_point = None
+    minimum_distance = float("inf")
+
+    previous = polygon[-1]
+
+    for current in polygon:
+        point = closest_point_on_segment(
+            center, previous, current
+        )
+
+        distance = center.distance_squared_to(point)
+
+        if distance < minimum_distance:
+            minimum_distance = distance
+            closest_point = point
+
+        previous = current
+
+    offset = center - closest_point
+    distance = offset.length()
+
+    if distance == 0:
+        return None
+
+    normal = offset / distance
+
+    if point_in_polygon(center, polygon):
+        normal = -normal
+        penetration = radius + distance
+    else:
+        penetration = radius - distance
+
+    if penetration <= 0:
+        return None
+
+    return normal * (penetration + 0.0001)

@@ -1,22 +1,25 @@
 
 import pygame
 
-from collision import circle_intersects_polygon
+from collision import (
+    get_collision_correction,
+    circle_intersects_polygon,
+)
 
 
 class World:
     def __init__(self):
-        self.grid = [
-            [3, 3, 3, 3, 3, 3, 3, 3, 3, 3],
-            [3, 0, 0, 0, 0, 0, 0, 0, 0, 3],
-            [3, 0, 0, 4, 4, 0, 0, 0, 0, 3],
-            [3, 0, 0, 4, 4, 0, 0, 0, 0, 3],
-            [3, 0, 0, 0, 0, 0, 0, 0, 0, 3],
-            [3, 0, 0, 0, 0, 0, 2, 2, 0, 3],
-            [3, 0, 0.2, 0.4, 0, 0, 2, 2, 0, 3],
-            [3, 0, 0, 0, 0, 0, 0, 0, 0, 3],
-            [3, 3, 3, 3, 3, 3, 3, 3, 3, 3],
-        ]
+        self.width = 10
+        self.height = 9
+
+        self.obstacles = self.create_obstacles()
+
+        self.sky = "city_dusk"
+
+        self.lighting = {
+            "luminosity": 0.65,
+            "light_color": (255, 208, 160),
+        }
 
         self.fog = {
             "enabled": True,
@@ -26,49 +29,93 @@ class World:
             "intensity": 1.0,
         }
 
-        self.width = len(self.grid[0])
-        self.height = len(self.grid)
 
-        self.polygons = self.create_collision_polygons()
+    def create_obstacle(self, points, height):
+        polygon = tuple(pygame.Vector2(point) for point in points)
 
-
-    def create_collision_polygons(self):
-        polygons = []
-
-        for y, row in enumerate(self.grid):
-            for x, height in enumerate(row):
-                if height <= 0:
-                    continue
-
-                polygon = (
-                    pygame.Vector2(x, y),
-                    pygame.Vector2(x + 1, y),
-                    pygame.Vector2(x + 1, y + 1),
-                    pygame.Vector2(x, y + 1),
-                )
-
-                polygons.append(polygon)
-
-        return polygons        
+        return {
+            "polygon": polygon,
+            "height": height,
+        }
 
 
-    def contains(self, x, y):
-        return (
-            0 <= x < self.width
-            and 0 <= y < self.height
-        )
+    def create_obstacles(self):
+        obstacles = [
+            self.create_obstacle(
+                [(0, 0), (10, 0), (10, 1), (0, 1)],
+                3.0,
+            ),
+            self.create_obstacle(
+                [(0, 8), (10, 8), (10, 9), (0, 9)],
+                3.0,
+            ),
+            self.create_obstacle(
+                [(0, 1), (1, 1), (1, 8), (0, 8)],
+                3.0,
+            ),
+            self.create_obstacle(
+                [(9, 1), (10, 1), (10, 8), (9, 8)],
+                3.0,
+            ),
+            self.create_obstacle(
+                [(3, 2), (5, 2), (5, 4), (3, 4)],
+                4.0,
+            ),
+            self.create_obstacle(
+                [(6, 5), (8, 5), (8, 7), (6, 7)],
+                2.0,
+            ),
+            self.create_obstacle(
+                [(2, 6), (3, 6), (3, 7), (2, 7)],
+                0.1,
+            ),
+            self.create_obstacle(
+                [(3, 6), (4, 6), (4, 7), (3, 7)],
+                0.4,                
+            ),
+            self.create_obstacle(
+                [(6, 2), (8, 2), (8, 3), (7, 3), (7, 4), (6, 3),],
+                1.5,
+            ),
+        ]
+
+        return obstacles
 
 
-    def check_collision(self, position, radius):
-        x, y = position
+    def check_collision(self, position, radius, z):
+        for obstacle in self.obstacles:
+            height = obstacle["height"]
 
-        if not self.contains(x, y):
-            return True
+            if z >= height:
+                continue
 
-        for polygon in self.polygons:
-            if circle_intersects_polygon(
+            polygon = obstacle["polygon"]
+
+            correction = get_collision_correction(
                 position, radius, polygon
-            ):
-                return True
+            )
 
-        return False
+            if correction is not None:
+                return correction
+
+        return None
+
+
+    def get_support_height(self, position, radius, z):
+        support_height = 0.0
+
+        for obstacle in self.obstacles:
+            height = obstacle["height"]
+
+            if height > z:
+                continue
+
+            if height <= support_height:
+                continue
+
+            polygon = obstacle["polygon"]
+
+            if circle_intersects_polygon(position, radius, polygon):
+                support_height = height
+
+        return support_height    
