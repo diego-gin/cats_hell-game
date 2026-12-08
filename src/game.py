@@ -62,7 +62,7 @@ class Game:
 
 
     def load_gameplay(self):
-        from player import Player
+        from entity.player import Player
         from world import World
 
         self.world = World()
@@ -185,7 +185,9 @@ class Game:
                 keys,
                 self.world.check_collision,
                 self.world.get_support_height,
-            )      
+            )
+
+            self.renderer.test_animation.update(dt)    
 
 
     def render_crosshair(self):

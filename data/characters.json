@@ -1,0 +1,58 @@
+
+{
+    "characters": {
+        "cat": {
+            "height": 0.90,
+            "offset_z": 0.0,
+            "reference_animation": "walk",
+            "animations": {
+                "walk": 1.0,
+                "death": 1.0
+            }
+        },
+        "woman": {
+            "height": 1.65,
+            "offset_z": -0.02,
+            "reference_animation": "idle",
+            "animations": {
+                "idle": 1.0,
+                "walk": 1.0,
+                "attack": 1.0,
+                "death": 1.0
+            }
+        },
+        "hazmat": {
+            "height": 1.80,
+            "offset_z": 0.0,
+            "reference_animation": "idle",
+            "animations": {
+                "idle": 1.0,
+                "walk": 1.0,
+                "attack": 1.0,
+                "death": 1.0
+            }
+        },
+        "elite": {
+            "height": 1.85,
+            "offset_z": 0.0,
+            "reference_animation": "idle",
+            "animations": {
+                "idle": 1.0,
+                "run": 1.0,
+                "fire": 1.0,
+                "death": 1.0
+            }
+        },
+        "gman": {
+            "height": 1.90,
+            "offset_z": 0.0,
+            "reference_animation": "still",
+            "animations": {
+                "still": 1.0,
+                "walk": 1.0,
+                "attack": 1.0,
+                "death": 1.0
+            }
+        }
+    }
+}

@@ -1,0 +1,1615 @@
+{
+    "frames": {
+        "elite_run_S_01": {
+            "frame": {
+                "x": 2845,
+                "y": 0,
+                "w": 107,
+                "h": 238
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 7,
+                "w": 107,
+                "h": 238
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_S_02": {
+            "frame": {
+                "x": 894,
+                "y": 255,
+                "w": 106,
+                "h": 233
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 10,
+                "w": 106,
+                "h": 233
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_S_03": {
+            "frame": {
+                "x": 143,
+                "y": 491,
+                "w": 107,
+                "h": 223
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 12,
+                "w": 107,
+                "h": 223
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_S_04": {
+            "frame": {
+                "x": 934,
+                "y": 491,
+                "w": 107,
+                "h": 218
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 10,
+                "w": 107,
+                "h": 218
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_S_05": {
+            "frame": {
+                "x": 1157,
+                "y": 491,
+                "w": 107,
+                "h": 217
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 6,
+                "w": 107,
+                "h": 217
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_S_06": {
+            "frame": {
+                "x": 1426,
+                "y": 0,
+                "w": 107,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 5,
+                "w": 107,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_S_07": {
+            "frame": {
+                "x": 1049,
+                "y": 0,
+                "w": 107,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 7,
+                "w": 107,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_S_08": {
+            "frame": {
+                "x": 1841,
+                "y": 255,
+                "w": 108,
+                "h": 230
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 11,
+                "w": 108,
+                "h": 230
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_S_09": {
+            "frame": {
+                "x": 250,
+                "y": 491,
+                "w": 107,
+                "h": 223
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 11,
+                "w": 107,
+                "h": 223
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_S_10": {
+            "frame": {
+                "x": 1041,
+                "y": 491,
+                "w": 116,
+                "h": 218
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 8,
+                "w": 116,
+                "h": 218
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_SE_01": {
+            "frame": {
+                "x": 1949,
+                "y": 255,
+                "w": 159,
+                "h": 230
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 66,
+                "y": 5,
+                "w": 159,
+                "h": 230
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_SE_02": {
+            "frame": {
+                "x": 3282,
+                "y": 255,
+                "w": 130,
+                "h": 228
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 95,
+                "y": 9,
+                "w": 130,
+                "h": 228
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_SE_03": {
+            "frame": {
+                "x": 470,
+                "y": 491,
+                "w": 127,
+                "h": 222
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 11,
+                "w": 127,
+                "h": 222
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_SE_04": {
+            "frame": {
+                "x": 597,
+                "y": 491,
+                "w": 154,
+                "h": 222
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 72,
+                "y": 9,
+                "w": 154,
+                "h": 222
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_SE_05": {
+            "frame": {
+                "x": 3839,
+                "y": 255,
+                "w": 181,
+                "h": 225
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 46,
+                "y": 4,
+                "w": 181,
+                "h": 225
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_SE_06": {
+            "frame": {
+                "x": 567,
+                "y": 255,
+                "w": 168,
+                "h": 234
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 59,
+                "y": 4,
+                "w": 168,
+                "h": 234
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_SE_07": {
+            "frame": {
+                "x": 2288,
+                "y": 0,
+                "w": 137,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 6,
+                "w": 137,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_SE_08": {
+            "frame": {
+                "x": 1117,
+                "y": 255,
+                "w": 126,
+                "h": 232
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 100,
+                "y": 10,
+                "w": 126,
+                "h": 232
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_SE_09": {
+            "frame": {
+                "x": 2736,
+                "y": 255,
+                "w": 149,
+                "h": 229
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 77,
+                "y": 10,
+                "w": 149,
+                "h": 229
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_SE_10": {
+            "frame": {
+                "x": 1554,
+                "y": 255,
+                "w": 178,
+                "h": 231
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 47,
+                "y": 6,
+                "w": 178,
+                "h": 231
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_E_01": {
+            "frame": {
+                "x": 232,
+                "y": 255,
+                "w": 125,
+                "h": 235
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 73,
+                "y": 3,
+                "w": 125,
+                "h": 235
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_E_02": {
+            "frame": {
+                "x": 2885,
+                "y": 255,
+                "w": 101,
+                "h": 229
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 6,
+                "w": 101,
+                "h": 229
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_E_03": {
+            "frame": {
+                "x": 2108,
+                "y": 255,
+                "w": 109,
+                "h": 230
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 89,
+                "y": 8,
+                "w": 109,
+                "h": 230
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_E_04": {
+            "frame": {
+                "x": 1243,
+                "y": 255,
+                "w": 136,
+                "h": 232
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 62,
+                "y": 6,
+                "w": 136,
+                "h": 232
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_E_05": {
+            "frame": {
+                "x": 1533,
+                "y": 0,
+                "w": 160,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 38,
+                "y": 2,
+                "w": 160,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_E_06": {
+            "frame": {
+                "x": 3650,
+                "y": 0,
+                "w": 148,
+                "h": 236
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 51,
+                "y": 1,
+                "w": 148,
+                "h": 236
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_E_07": {
+            "frame": {
+                "x": 3798,
+                "y": 0,
+                "w": 118,
+                "h": 236
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 80,
+                "y": 3,
+                "w": 118,
+                "h": 236
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_E_08": {
+            "frame": {
+                "x": 357,
+                "y": 255,
+                "w": 103,
+                "h": 235
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 95,
+                "y": 7,
+                "w": 103,
+                "h": 235
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_E_09": {
+            "frame": {
+                "x": 3916,
+                "y": 0,
+                "w": 113,
+                "h": 236
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 7,
+                "w": 113,
+                "h": 236
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_E_10": {
+            "frame": {
+                "x": 521,
+                "y": 0,
+                "w": 143,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 55,
+                "y": 3,
+                "w": 143,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_NE_01": {
+            "frame": {
+                "x": 1243,
+                "y": 0,
+                "w": 88,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 0,
+                "w": 88,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_NE_02": {
+            "frame": {
+                "x": 1379,
+                "y": 255,
+                "w": 88,
+                "h": 232
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 4,
+                "w": 88,
+                "h": 232
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_NE_03": {
+            "frame": {
+                "x": 3432,
+                "y": 0,
+                "w": 88,
+                "h": 237
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 95,
+                "y": 6,
+                "w": 88,
+                "h": 237
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_NE_04": {
+            "frame": {
+                "x": 1331,
+                "y": 0,
+                "w": 95,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 4,
+                "w": 95,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_NE_05": {
+            "frame": {
+                "x": 195,
+                "y": 0,
+                "w": 103,
+                "h": 252
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 0,
+                "w": 103,
+                "h": 252
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_NE_06": {
+            "frame": {
+                "x": 664,
+                "y": 0,
+                "w": 97,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 0,
+                "w": 97,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_NE_07": {
+            "frame": {
+                "x": 1467,
+                "y": 255,
+                "w": 87,
+                "h": 232
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 2,
+                "w": 87,
+                "h": 232
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_NE_08": {
+            "frame": {
+                "x": 2952,
+                "y": 0,
+                "w": 87,
+                "h": 238
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 5,
+                "w": 87,
+                "h": 238
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_NE_09": {
+            "frame": {
+                "x": 1693,
+                "y": 0,
+                "w": 88,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 95,
+                "y": 5,
+                "w": 88,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_NE_10": {
+            "frame": {
+                "x": 107,
+                "y": 0,
+                "w": 88,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 1,
+                "w": 88,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_N_01": {
+            "frame": {
+                "x": 1781,
+                "y": 0,
+                "w": 107,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 59,
+                "y": 0,
+                "w": 107,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_N_02": {
+            "frame": {
+                "x": 0,
+                "y": 255,
+                "w": 106,
+                "h": 236
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 59,
+                "y": 3,
+                "w": 106,
+                "h": 236
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_N_03": {
+            "frame": {
+                "x": 1888,
+                "y": 0,
+                "w": 107,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 58,
+                "y": 6,
+                "w": 107,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_N_04": {
+            "frame": {
+                "x": 942,
+                "y": 0,
+                "w": 107,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 57,
+                "y": 4,
+                "w": 107,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_N_05": {
+            "frame": {
+                "x": 0,
+                "y": 0,
+                "w": 107,
+                "h": 255
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 57,
+                "y": 1,
+                "w": 107,
+                "h": 255
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_N_06": {
+            "frame": {
+                "x": 414,
+                "y": 0,
+                "w": 107,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 57,
+                "y": 0,
+                "w": 107,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_N_07": {
+            "frame": {
+                "x": 2217,
+                "y": 255,
+                "w": 107,
+                "h": 230
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 57,
+                "y": 3,
+                "w": 107,
+                "h": 230
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_N_08": {
+            "frame": {
+                "x": 460,
+                "y": 255,
+                "w": 107,
+                "h": 235
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 57,
+                "y": 6,
+                "w": 107,
+                "h": 235
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_N_09": {
+            "frame": {
+                "x": 3039,
+                "y": 0,
+                "w": 107,
+                "h": 238
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 58,
+                "y": 5,
+                "w": 107,
+                "h": 238
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_N_10": {
+            "frame": {
+                "x": 298,
+                "y": 0,
+                "w": 116,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 59,
+                "y": 1,
+                "w": 116,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_NW_01": {
+            "frame": {
+                "x": 735,
+                "y": 255,
+                "w": 159,
+                "h": 234
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 31,
+                "y": 1,
+                "w": 159,
+                "h": 234
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_NW_02": {
+            "frame": {
+                "x": 3520,
+                "y": 0,
+                "w": 130,
+                "h": 237
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 31,
+                "y": 5,
+                "w": 130,
+                "h": 237
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_NW_03": {
+            "frame": {
+                "x": 106,
+                "y": 255,
+                "w": 126,
+                "h": 236
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 31,
+                "y": 8,
+                "w": 126,
+                "h": 236
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_NW_04": {
+            "frame": {
+                "x": 2425,
+                "y": 0,
+                "w": 154,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 30,
+                "y": 7,
+                "w": 154,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_NW_05": {
+            "frame": {
+                "x": 761,
+                "y": 0,
+                "w": 181,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 29,
+                "y": 3,
+                "w": 181,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_NW_06": {
+            "frame": {
+                "x": 1995,
+                "y": 0,
+                "w": 168,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 29,
+                "y": 3,
+                "w": 168,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_NW_07": {
+            "frame": {
+                "x": 2324,
+                "y": 255,
+                "w": 137,
+                "h": 230
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 29,
+                "y": 5,
+                "w": 137,
+                "h": 230
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_NW_08": {
+            "frame": {
+                "x": 2461,
+                "y": 255,
+                "w": 126,
+                "h": 230
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 30,
+                "y": 8,
+                "w": 126,
+                "h": 230
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_NW_09": {
+            "frame": {
+                "x": 2587,
+                "y": 255,
+                "w": 149,
+                "h": 230
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 30,
+                "y": 7,
+                "w": 149,
+                "h": 230
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_NW_10": {
+            "frame": {
+                "x": 2579,
+                "y": 0,
+                "w": 179,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 31,
+                "y": 3,
+                "w": 179,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_W_01": {
+            "frame": {
+                "x": 2163,
+                "y": 0,
+                "w": 125,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 58,
+                "y": 4,
+                "w": 125,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_W_02": {
+            "frame": {
+                "x": 3146,
+                "y": 0,
+                "w": 101,
+                "h": 238
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 58,
+                "y": 8,
+                "w": 101,
+                "h": 238
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_W_03": {
+            "frame": {
+                "x": 1732,
+                "y": 255,
+                "w": 109,
+                "h": 231
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 58,
+                "y": 11,
+                "w": 109,
+                "h": 231
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_W_04": {
+            "frame": {
+                "x": 2986,
+                "y": 255,
+                "w": 136,
+                "h": 229
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 58,
+                "y": 10,
+                "w": 136,
+                "h": 229
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_W_05": {
+            "frame": {
+                "x": 3122,
+                "y": 255,
+                "w": 160,
+                "h": 229
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 58,
+                "y": 6,
+                "w": 160,
+                "h": 229
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_W_06": {
+            "frame": {
+                "x": 3412,
+                "y": 255,
+                "w": 149,
+                "h": 228
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 57,
+                "y": 6,
+                "w": 149,
+                "h": 228
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_W_07": {
+            "frame": {
+                "x": 1000,
+                "y": 255,
+                "w": 117,
+                "h": 233
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 58,
+                "y": 8,
+                "w": 117,
+                "h": 233
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_W_08": {
+            "frame": {
+                "x": 3648,
+                "y": 255,
+                "w": 103,
+                "h": 226
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 58,
+                "y": 11,
+                "w": 103,
+                "h": 226
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_W_09": {
+            "frame": {
+                "x": 357,
+                "y": 491,
+                "w": 113,
+                "h": 223
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 58,
+                "y": 10,
+                "w": 113,
+                "h": 223
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_W_10": {
+            "frame": {
+                "x": 0,
+                "y": 491,
+                "w": 143,
+                "h": 225
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 58,
+                "y": 6,
+                "w": 143,
+                "h": 225
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_SW_01": {
+            "frame": {
+                "x": 1156,
+                "y": 0,
+                "w": 87,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 72,
+                "y": 6,
+                "w": 87,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_SW_02": {
+            "frame": {
+                "x": 3247,
+                "y": 0,
+                "w": 88,
+                "h": 238
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 72,
+                "y": 9,
+                "w": 88,
+                "h": 238
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_SW_03": {
+            "frame": {
+                "x": 3751,
+                "y": 255,
+                "w": 88,
+                "h": 226
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 73,
+                "y": 12,
+                "w": 88,
+                "h": 226
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_SW_04": {
+            "frame": {
+                "x": 751,
+                "y": 491,
+                "w": 95,
+                "h": 221
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 74,
+                "y": 10,
+                "w": 95,
+                "h": 221
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_SW_05": {
+            "frame": {
+                "x": 1352,
+                "y": 491,
+                "w": 103,
+                "h": 216
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 7,
+                "w": 103,
+                "h": 216
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_SW_06": {
+            "frame": {
+                "x": 3335,
+                "y": 0,
+                "w": 97,
+                "h": 238
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 6,
+                "w": 97,
+                "h": 238
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_SW_07": {
+            "frame": {
+                "x": 2758,
+                "y": 0,
+                "w": 87,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 9,
+                "w": 87,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_SW_08": {
+            "frame": {
+                "x": 3561,
+                "y": 255,
+                "w": 87,
+                "h": 227
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 12,
+                "w": 87,
+                "h": 227
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_SW_09": {
+            "frame": {
+                "x": 846,
+                "y": 491,
+                "w": 88,
+                "h": 221
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 73,
+                "y": 11,
+                "w": 88,
+                "h": 221
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "elite_run_SW_10": {
+            "frame": {
+                "x": 1264,
+                "y": 491,
+                "w": 88,
+                "h": 217
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 72,
+                "y": 7,
+                "w": 88,
+                "h": 217
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        }
+    },
+    "meta": {
+        "app": "https://pixelspritefx.com",
+        "version": "1.0",
+        "image": "run.png",
+        "format": "RGBA8888",
+        "size": {
+            "w": 4029,
+            "h": 716
+        },
+        "scale": "1"
+    }
+}

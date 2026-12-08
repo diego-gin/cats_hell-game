@@ -1,0 +1,3215 @@
+{
+    "frames": {
+        "hazmat_walk_S_01": {
+            "frame": {
+                "x": 3217,
+                "y": 455,
+                "w": 87,
+                "h": 218
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 128,
+                "y": 25,
+                "w": 87,
+                "h": 218
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_S_02": {
+            "frame": {
+                "x": 346,
+                "y": 676,
+                "w": 81,
+                "h": 217
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 130,
+                "y": 28,
+                "w": 81,
+                "h": 217
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_S_03": {
+            "frame": {
+                "x": 1126,
+                "y": 676,
+                "w": 79,
+                "h": 216
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 132,
+                "y": 29,
+                "w": 79,
+                "h": 216
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_S_04": {
+            "frame": {
+                "x": 1395,
+                "y": 676,
+                "w": 82,
+                "h": 215
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 128,
+                "y": 29,
+                "w": 82,
+                "h": 215
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_S_05": {
+            "frame": {
+                "x": 1477,
+                "y": 676,
+                "w": 84,
+                "h": 215
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 126,
+                "y": 27,
+                "w": 84,
+                "h": 215
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_S_06": {
+            "frame": {
+                "x": 427,
+                "y": 676,
+                "w": 82,
+                "h": 217
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 128,
+                "y": 24,
+                "w": 82,
+                "h": 217
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_S_07": {
+            "frame": {
+                "x": 509,
+                "y": 676,
+                "w": 84,
+                "h": 217
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 127,
+                "y": 22,
+                "w": 84,
+                "h": 217
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_S_08": {
+            "frame": {
+                "x": 3304,
+                "y": 455,
+                "w": 90,
+                "h": 218
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 122,
+                "y": 20,
+                "w": 90,
+                "h": 218
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_S_09": {
+            "frame": {
+                "x": 1845,
+                "y": 455,
+                "w": 93,
+                "h": 219
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 118,
+                "y": 18,
+                "w": 93,
+                "h": 219
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_S_10": {
+            "frame": {
+                "x": 2072,
+                "y": 230,
+                "w": 94,
+                "h": 222
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 115,
+                "y": 18,
+                "w": 94,
+                "h": 222
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_S_11": {
+            "frame": {
+                "x": 1124,
+                "y": 230,
+                "w": 97,
+                "h": 223
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 113,
+                "y": 19,
+                "w": 97,
+                "h": 223
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_S_12": {
+            "frame": {
+                "x": 2810,
+                "y": 0,
+                "w": 98,
+                "h": 225
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 112,
+                "y": 21,
+                "w": 98,
+                "h": 225
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_S_13": {
+            "frame": {
+                "x": 1450,
+                "y": 0,
+                "w": 96,
+                "h": 226
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 112,
+                "y": 23,
+                "w": 96,
+                "h": 226
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_S_14": {
+            "frame": {
+                "x": 100,
+                "y": 230,
+                "w": 89,
+                "h": 224
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 115,
+                "y": 25,
+                "w": 89,
+                "h": 224
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_S_15": {
+            "frame": {
+                "x": 2166,
+                "y": 230,
+                "w": 81,
+                "h": 222
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 118,
+                "y": 25,
+                "w": 81,
+                "h": 222
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_S_16": {
+            "frame": {
+                "x": 2840,
+                "y": 230,
+                "w": 74,
+                "h": 221
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 122,
+                "y": 24,
+                "w": 74,
+                "h": 221
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_S_17": {
+            "frame": {
+                "x": 2914,
+                "y": 230,
+                "w": 73,
+                "h": 221
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 125,
+                "y": 23,
+                "w": 73,
+                "h": 221
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_S_18": {
+            "frame": {
+                "x": 1938,
+                "y": 455,
+                "w": 73,
+                "h": 219
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 127,
+                "y": 23,
+                "w": 73,
+                "h": 219
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_S_19": {
+            "frame": {
+                "x": 2011,
+                "y": 455,
+                "w": 80,
+                "h": 219
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 127,
+                "y": 22,
+                "w": 80,
+                "h": 219
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_S_20": {
+            "frame": {
+                "x": 593,
+                "y": 676,
+                "w": 85,
+                "h": 217
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 127,
+                "y": 22,
+                "w": 85,
+                "h": 217
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SE_01": {
+            "frame": {
+                "x": 1756,
+                "y": 676,
+                "w": 107,
+                "h": 214
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 113,
+                "y": 19,
+                "w": 107,
+                "h": 214
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SE_02": {
+            "frame": {
+                "x": 2192,
+                "y": 676,
+                "w": 105,
+                "h": 212
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 109,
+                "y": 20,
+                "w": 105,
+                "h": 212
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SE_03": {
+            "frame": {
+                "x": 2519,
+                "y": 676,
+                "w": 106,
+                "h": 211
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 103,
+                "y": 21,
+                "w": 106,
+                "h": 211
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SE_04": {
+            "frame": {
+                "x": 2297,
+                "y": 676,
+                "w": 110,
+                "h": 212
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 20,
+                "w": 110,
+                "h": 212
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SE_05": {
+            "frame": {
+                "x": 1966,
+                "y": 676,
+                "w": 111,
+                "h": 213
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 18,
+                "w": 111,
+                "h": 213
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SE_06": {
+            "frame": {
+                "x": 1205,
+                "y": 676,
+                "w": 104,
+                "h": 216
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 15,
+                "w": 104,
+                "h": 216
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SE_07": {
+            "frame": {
+                "x": 3394,
+                "y": 455,
+                "w": 87,
+                "h": 218
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 110,
+                "y": 12,
+                "w": 87,
+                "h": 218
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SE_08": {
+            "frame": {
+                "x": 200,
+                "y": 455,
+                "w": 81,
+                "h": 220
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 113,
+                "y": 9,
+                "w": 81,
+                "h": 220
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SE_09": {
+            "frame": {
+                "x": 2247,
+                "y": 230,
+                "w": 84,
+                "h": 222
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 110,
+                "y": 7,
+                "w": 84,
+                "h": 222
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SE_10": {
+            "frame": {
+                "x": 1221,
+                "y": 230,
+                "w": 86,
+                "h": 223
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 109,
+                "y": 6,
+                "w": 86,
+                "h": 223
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SE_11": {
+            "frame": {
+                "x": 189,
+                "y": 230,
+                "w": 94,
+                "h": 224
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 108,
+                "y": 6,
+                "w": 94,
+                "h": 224
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SE_12": {
+            "frame": {
+                "x": 2908,
+                "y": 0,
+                "w": 95,
+                "h": 225
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 108,
+                "y": 8,
+                "w": 95,
+                "h": 225
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SE_13": {
+            "frame": {
+                "x": 1546,
+                "y": 0,
+                "w": 100,
+                "h": 226
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 102,
+                "y": 11,
+                "w": 100,
+                "h": 226
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SE_14": {
+            "frame": {
+                "x": 3003,
+                "y": 0,
+                "w": 96,
+                "h": 225
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 103,
+                "y": 13,
+                "w": 96,
+                "h": 225
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SE_15": {
+            "frame": {
+                "x": 1307,
+                "y": 230,
+                "w": 89,
+                "h": 223
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 108,
+                "y": 14,
+                "w": 89,
+                "h": 223
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SE_16": {
+            "frame": {
+                "x": 2331,
+                "y": 230,
+                "w": 90,
+                "h": 222
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 112,
+                "y": 14,
+                "w": 90,
+                "h": 222
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SE_17": {
+            "frame": {
+                "x": 281,
+                "y": 455,
+                "w": 96,
+                "h": 220
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 111,
+                "y": 15,
+                "w": 96,
+                "h": 220
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SE_18": {
+            "frame": {
+                "x": 2091,
+                "y": 455,
+                "w": 101,
+                "h": 219
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 111,
+                "y": 16,
+                "w": 101,
+                "h": 219
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SE_19": {
+            "frame": {
+                "x": 3481,
+                "y": 455,
+                "w": 104,
+                "h": 218
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 111,
+                "y": 16,
+                "w": 104,
+                "h": 218
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SE_20": {
+            "frame": {
+                "x": 3585,
+                "y": 455,
+                "w": 104,
+                "h": 218
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 112,
+                "y": 16,
+                "w": 104,
+                "h": 218
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_E_01": {
+            "frame": {
+                "x": 2192,
+                "y": 455,
+                "w": 111,
+                "h": 219
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 13,
+                "w": 111,
+                "h": 219
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_E_02": {
+            "frame": {
+                "x": 3689,
+                "y": 455,
+                "w": 107,
+                "h": 218
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 14,
+                "w": 107,
+                "h": 218
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_E_03": {
+            "frame": {
+                "x": 2303,
+                "y": 455,
+                "w": 100,
+                "h": 219
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 14,
+                "w": 100,
+                "h": 219
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_E_04": {
+            "frame": {
+                "x": 2987,
+                "y": 230,
+                "w": 102,
+                "h": 221
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 14,
+                "w": 102,
+                "h": 221
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_E_05": {
+            "frame": {
+                "x": 1396,
+                "y": 230,
+                "w": 101,
+                "h": 223
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 12,
+                "w": 101,
+                "h": 223
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_E_06": {
+            "frame": {
+                "x": 1497,
+                "y": 230,
+                "w": 95,
+                "h": 223
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 9,
+                "w": 95,
+                "h": 223
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_E_07": {
+            "frame": {
+                "x": 1592,
+                "y": 230,
+                "w": 93,
+                "h": 223
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 6,
+                "w": 93,
+                "h": 223
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_E_08": {
+            "frame": {
+                "x": 1685,
+                "y": 230,
+                "w": 93,
+                "h": 223
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 4,
+                "w": 93,
+                "h": 223
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_E_09": {
+            "frame": {
+                "x": 3099,
+                "y": 0,
+                "w": 94,
+                "h": 225
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 1,
+                "w": 94,
+                "h": 225
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_E_10": {
+            "frame": {
+                "x": 1646,
+                "y": 0,
+                "w": 94,
+                "h": 226
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 0,
+                "w": 94,
+                "h": 226
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_E_11": {
+            "frame": {
+                "x": 3193,
+                "y": 0,
+                "w": 103,
+                "h": 225
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 1,
+                "w": 103,
+                "h": 225
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_E_12": {
+            "frame": {
+                "x": 1740,
+                "y": 0,
+                "w": 112,
+                "h": 226
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 74,
+                "y": 2,
+                "w": 112,
+                "h": 226
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_E_13": {
+            "frame": {
+                "x": 3296,
+                "y": 0,
+                "w": 117,
+                "h": 225
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 68,
+                "y": 4,
+                "w": 117,
+                "h": 225
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_E_14": {
+            "frame": {
+                "x": 2421,
+                "y": 230,
+                "w": 116,
+                "h": 222
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 68,
+                "y": 6,
+                "w": 116,
+                "h": 222
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_E_15": {
+            "frame": {
+                "x": 377,
+                "y": 455,
+                "w": 115,
+                "h": 220
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 71,
+                "y": 8,
+                "w": 115,
+                "h": 220
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_E_16": {
+            "frame": {
+                "x": 3089,
+                "y": 230,
+                "w": 109,
+                "h": 221
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 8,
+                "w": 109,
+                "h": 221
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_E_17": {
+            "frame": {
+                "x": 3198,
+                "y": 230,
+                "w": 103,
+                "h": 221
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 9,
+                "w": 103,
+                "h": 221
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_E_18": {
+            "frame": {
+                "x": 492,
+                "y": 455,
+                "w": 110,
+                "h": 220
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 10,
+                "w": 110,
+                "h": 220
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_E_19": {
+            "frame": {
+                "x": 602,
+                "y": 455,
+                "w": 114,
+                "h": 220
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 11,
+                "w": 114,
+                "h": 220
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_E_20": {
+            "frame": {
+                "x": 3301,
+                "y": 230,
+                "w": 114,
+                "h": 221
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 11,
+                "w": 114,
+                "h": 221
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NE_01": {
+            "frame": {
+                "x": 283,
+                "y": 230,
+                "w": 100,
+                "h": 224
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 38,
+                "y": 11,
+                "w": 100,
+                "h": 224
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NE_02": {
+            "frame": {
+                "x": 383,
+                "y": 230,
+                "w": 99,
+                "h": 224
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 38,
+                "y": 12,
+                "w": 99,
+                "h": 224
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NE_03": {
+            "frame": {
+                "x": 482,
+                "y": 230,
+                "w": 96,
+                "h": 224
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 38,
+                "y": 13,
+                "w": 96,
+                "h": 224
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NE_04": {
+            "frame": {
+                "x": 1852,
+                "y": 0,
+                "w": 89,
+                "h": 226
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 41,
+                "y": 13,
+                "w": 89,
+                "h": 226
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NE_05": {
+            "frame": {
+                "x": 430,
+                "y": 0,
+                "w": 81,
+                "h": 228
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 45,
+                "y": 11,
+                "w": 81,
+                "h": 228
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NE_06": {
+            "frame": {
+                "x": 789,
+                "y": 0,
+                "w": 77,
+                "h": 227
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 48,
+                "y": 9,
+                "w": 77,
+                "h": 227
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NE_07": {
+            "frame": {
+                "x": 3413,
+                "y": 0,
+                "w": 78,
+                "h": 225
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 50,
+                "y": 7,
+                "w": 78,
+                "h": 225
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NE_08": {
+            "frame": {
+                "x": 1941,
+                "y": 0,
+                "w": 81,
+                "h": 226
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 50,
+                "y": 6,
+                "w": 81,
+                "h": 226
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NE_09": {
+            "frame": {
+                "x": 511,
+                "y": 0,
+                "w": 83,
+                "h": 228
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 52,
+                "y": 4,
+                "w": 83,
+                "h": 228
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NE_10": {
+            "frame": {
+                "x": 87,
+                "y": 0,
+                "w": 86,
+                "h": 229
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 53,
+                "y": 4,
+                "w": 86,
+                "h": 229
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NE_11": {
+            "frame": {
+                "x": 173,
+                "y": 0,
+                "w": 86,
+                "h": 229
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 55,
+                "y": 5,
+                "w": 86,
+                "h": 229
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NE_12": {
+            "frame": {
+                "x": 0,
+                "y": 0,
+                "w": 87,
+                "h": 230
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 56,
+                "y": 6,
+                "w": 87,
+                "h": 230
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NE_13": {
+            "frame": {
+                "x": 259,
+                "y": 0,
+                "w": 86,
+                "h": 229
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 58,
+                "y": 8,
+                "w": 86,
+                "h": 229
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NE_14": {
+            "frame": {
+                "x": 2022,
+                "y": 0,
+                "w": 84,
+                "h": 226
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 59,
+                "y": 9,
+                "w": 84,
+                "h": 226
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NE_15": {
+            "frame": {
+                "x": 578,
+                "y": 230,
+                "w": 83,
+                "h": 224
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 59,
+                "y": 9,
+                "w": 83,
+                "h": 224
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NE_16": {
+            "frame": {
+                "x": 716,
+                "y": 455,
+                "w": 83,
+                "h": 220
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 59,
+                "y": 9,
+                "w": 83,
+                "h": 220
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NE_17": {
+            "frame": {
+                "x": 1778,
+                "y": 230,
+                "w": 88,
+                "h": 223
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 54,
+                "y": 8,
+                "w": 88,
+                "h": 223
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NE_18": {
+            "frame": {
+                "x": 3491,
+                "y": 0,
+                "w": 95,
+                "h": 225
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 48,
+                "y": 8,
+                "w": 95,
+                "h": 225
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NE_19": {
+            "frame": {
+                "x": 2106,
+                "y": 0,
+                "w": 98,
+                "h": 226
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 44,
+                "y": 8,
+                "w": 98,
+                "h": 226
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NE_20": {
+            "frame": {
+                "x": 594,
+                "y": 0,
+                "w": 99,
+                "h": 228
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 41,
+                "y": 8,
+                "w": 99,
+                "h": 228
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_N_01": {
+            "frame": {
+                "x": 866,
+                "y": 0,
+                "w": 88,
+                "h": 227
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 40,
+                "y": 13,
+                "w": 88,
+                "h": 227
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_N_02": {
+            "frame": {
+                "x": 2204,
+                "y": 0,
+                "w": 81,
+                "h": 226
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 45,
+                "y": 15,
+                "w": 81,
+                "h": 226
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_N_03": {
+            "frame": {
+                "x": 2285,
+                "y": 0,
+                "w": 79,
+                "h": 226
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 45,
+                "y": 16,
+                "w": 79,
+                "h": 226
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_N_04": {
+            "frame": {
+                "x": 2364,
+                "y": 0,
+                "w": 82,
+                "h": 226
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 46,
+                "y": 17,
+                "w": 82,
+                "h": 226
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_N_05": {
+            "frame": {
+                "x": 2446,
+                "y": 0,
+                "w": 84,
+                "h": 226
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 46,
+                "y": 17,
+                "w": 84,
+                "h": 226
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_N_06": {
+            "frame": {
+                "x": 661,
+                "y": 230,
+                "w": 82,
+                "h": 224
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 46,
+                "y": 16,
+                "w": 82,
+                "h": 224
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_N_07": {
+            "frame": {
+                "x": 743,
+                "y": 230,
+                "w": 83,
+                "h": 224
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 45,
+                "y": 16,
+                "w": 83,
+                "h": 224
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_N_08": {
+            "frame": {
+                "x": 3586,
+                "y": 0,
+                "w": 90,
+                "h": 225
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 44,
+                "y": 16,
+                "w": 90,
+                "h": 225
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_N_09": {
+            "frame": {
+                "x": 3676,
+                "y": 0,
+                "w": 93,
+                "h": 225
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 45,
+                "y": 16,
+                "w": 93,
+                "h": 225
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_N_10": {
+            "frame": {
+                "x": 2530,
+                "y": 0,
+                "w": 94,
+                "h": 226
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 47,
+                "y": 16,
+                "w": 94,
+                "h": 226
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_N_11": {
+            "frame": {
+                "x": 2624,
+                "y": 0,
+                "w": 97,
+                "h": 226
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 46,
+                "y": 17,
+                "w": 97,
+                "h": 226
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_N_12": {
+            "frame": {
+                "x": 954,
+                "y": 0,
+                "w": 98,
+                "h": 227
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 46,
+                "y": 18,
+                "w": 98,
+                "h": 227
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_N_13": {
+            "frame": {
+                "x": 693,
+                "y": 0,
+                "w": 96,
+                "h": 228
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 48,
+                "y": 19,
+                "w": 96,
+                "h": 228
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_N_14": {
+            "frame": {
+                "x": 2721,
+                "y": 0,
+                "w": 89,
+                "h": 226
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 52,
+                "y": 19,
+                "w": 89,
+                "h": 226
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_N_15": {
+            "frame": {
+                "x": 826,
+                "y": 230,
+                "w": 80,
+                "h": 224
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 58,
+                "y": 19,
+                "w": 80,
+                "h": 224
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_N_16": {
+            "frame": {
+                "x": 3415,
+                "y": 230,
+                "w": 74,
+                "h": 221
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 60,
+                "y": 17,
+                "w": 74,
+                "h": 221
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_N_17": {
+            "frame": {
+                "x": 3489,
+                "y": 230,
+                "w": 73,
+                "h": 221
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 58,
+                "y": 15,
+                "w": 73,
+                "h": 221
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_N_18": {
+            "frame": {
+                "x": 3769,
+                "y": 0,
+                "w": 73,
+                "h": 225
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 56,
+                "y": 13,
+                "w": 73,
+                "h": 225
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_N_19": {
+            "frame": {
+                "x": 1052,
+                "y": 0,
+                "w": 80,
+                "h": 227
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 49,
+                "y": 12,
+                "w": 80,
+                "h": 227
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_N_20": {
+            "frame": {
+                "x": 345,
+                "y": 0,
+                "w": 85,
+                "h": 229
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 44,
+                "y": 12,
+                "w": 85,
+                "h": 229
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NW_01": {
+            "frame": {
+                "x": 1866,
+                "y": 230,
+                "w": 107,
+                "h": 223
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 36,
+                "y": 20,
+                "w": 107,
+                "h": 223
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NW_02": {
+            "frame": {
+                "x": 2537,
+                "y": 230,
+                "w": 105,
+                "h": 222
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 42,
+                "y": 22,
+                "w": 105,
+                "h": 222
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NW_03": {
+            "frame": {
+                "x": 3562,
+                "y": 230,
+                "w": 106,
+                "h": 221
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 47,
+                "y": 24,
+                "w": 106,
+                "h": 221
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NW_04": {
+            "frame": {
+                "x": 3668,
+                "y": 230,
+                "w": 110,
+                "h": 221
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 50,
+                "y": 25,
+                "w": 110,
+                "h": 221
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NW_05": {
+            "frame": {
+                "x": 799,
+                "y": 455,
+                "w": 110,
+                "h": 220
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 53,
+                "y": 26,
+                "w": 110,
+                "h": 220
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NW_06": {
+            "frame": {
+                "x": 909,
+                "y": 455,
+                "w": 103,
+                "h": 220
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 55,
+                "y": 27,
+                "w": 103,
+                "h": 220
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NW_07": {
+            "frame": {
+                "x": 3778,
+                "y": 230,
+                "w": 87,
+                "h": 221
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 59,
+                "y": 27,
+                "w": 87,
+                "h": 221
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NW_08": {
+            "frame": {
+                "x": 1012,
+                "y": 455,
+                "w": 81,
+                "h": 220
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 62,
+                "y": 28,
+                "w": 81,
+                "h": 220
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NW_09": {
+            "frame": {
+                "x": 1093,
+                "y": 455,
+                "w": 84,
+                "h": 220
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 62,
+                "y": 28,
+                "w": 84,
+                "h": 220
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NW_10": {
+            "frame": {
+                "x": 3865,
+                "y": 230,
+                "w": 86,
+                "h": 221
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 61,
+                "y": 28,
+                "w": 86,
+                "h": 221
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NW_11": {
+            "frame": {
+                "x": 1177,
+                "y": 455,
+                "w": 94,
+                "h": 220
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 54,
+                "y": 29,
+                "w": 94,
+                "h": 220
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NW_12": {
+            "frame": {
+                "x": 3951,
+                "y": 230,
+                "w": 95,
+                "h": 221
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 53,
+                "y": 30,
+                "w": 95,
+                "h": 221
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NW_13": {
+            "frame": {
+                "x": 0,
+                "y": 455,
+                "w": 99,
+                "h": 221
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 54,
+                "y": 31,
+                "w": 99,
+                "h": 221
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NW_14": {
+            "frame": {
+                "x": 2403,
+                "y": 455,
+                "w": 96,
+                "h": 219
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 57,
+                "y": 31,
+                "w": 96,
+                "h": 219
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NW_15": {
+            "frame": {
+                "x": 2499,
+                "y": 455,
+                "w": 89,
+                "h": 219
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 59,
+                "y": 30,
+                "w": 89,
+                "h": 219
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NW_16": {
+            "frame": {
+                "x": 3796,
+                "y": 455,
+                "w": 90,
+                "h": 218
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 54,
+                "y": 27,
+                "w": 90,
+                "h": 218
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NW_17": {
+            "frame": {
+                "x": 3886,
+                "y": 455,
+                "w": 95,
+                "h": 218
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 49,
+                "y": 24,
+                "w": 95,
+                "h": 218
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NW_18": {
+            "frame": {
+                "x": 99,
+                "y": 455,
+                "w": 101,
+                "h": 221
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 44,
+                "y": 22,
+                "w": 101,
+                "h": 221
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NW_19": {
+            "frame": {
+                "x": 906,
+                "y": 230,
+                "w": 104,
+                "h": 224
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 41,
+                "y": 20,
+                "w": 104,
+                "h": 224
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_NW_20": {
+            "frame": {
+                "x": 3842,
+                "y": 0,
+                "w": 104,
+                "h": 225
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 40,
+                "y": 19,
+                "w": 104,
+                "h": 225
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_W_01": {
+            "frame": {
+                "x": 1132,
+                "y": 0,
+                "w": 111,
+                "h": 227
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 64,
+                "y": 26,
+                "w": 111,
+                "h": 227
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_W_02": {
+            "frame": {
+                "x": 1243,
+                "y": 0,
+                "w": 107,
+                "h": 227
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 68,
+                "y": 28,
+                "w": 107,
+                "h": 227
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_W_03": {
+            "frame": {
+                "x": 3946,
+                "y": 0,
+                "w": 100,
+                "h": 225
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 73,
+                "y": 30,
+                "w": 100,
+                "h": 225
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_W_04": {
+            "frame": {
+                "x": 2642,
+                "y": 230,
+                "w": 102,
+                "h": 222
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 32,
+                "w": 102,
+                "h": 222
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_W_05": {
+            "frame": {
+                "x": 1271,
+                "y": 455,
+                "w": 101,
+                "h": 220
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 79,
+                "y": 33,
+                "w": 101,
+                "h": 220
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_W_06": {
+            "frame": {
+                "x": 1372,
+                "y": 455,
+                "w": 95,
+                "h": 220
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 80,
+                "y": 33,
+                "w": 95,
+                "h": 220
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_W_07": {
+            "frame": {
+                "x": 2588,
+                "y": 455,
+                "w": 93,
+                "h": 219
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 79,
+                "y": 33,
+                "w": 93,
+                "h": 219
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_W_08": {
+            "frame": {
+                "x": 3981,
+                "y": 455,
+                "w": 93,
+                "h": 218
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 79,
+                "y": 33,
+                "w": 93,
+                "h": 218
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_W_09": {
+            "frame": {
+                "x": 0,
+                "y": 676,
+                "w": 94,
+                "h": 218
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 33,
+                "w": 94,
+                "h": 218
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_W_10": {
+            "frame": {
+                "x": 678,
+                "y": 676,
+                "w": 94,
+                "h": 217
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 77,
+                "y": 33,
+                "w": 94,
+                "h": 217
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_W_11": {
+            "frame": {
+                "x": 1863,
+                "y": 676,
+                "w": 103,
+                "h": 214
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 71,
+                "y": 35,
+                "w": 103,
+                "h": 214
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_W_12": {
+            "frame": {
+                "x": 2407,
+                "y": 676,
+                "w": 112,
+                "h": 212
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 70,
+                "y": 37,
+                "w": 112,
+                "h": 212
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_W_13": {
+            "frame": {
+                "x": 2741,
+                "y": 676,
+                "w": 117,
+                "h": 210
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 71,
+                "y": 38,
+                "w": 117,
+                "h": 210
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_W_14": {
+            "frame": {
+                "x": 2625,
+                "y": 676,
+                "w": 116,
+                "h": 211
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 72,
+                "y": 38,
+                "w": 116,
+                "h": 211
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_W_15": {
+            "frame": {
+                "x": 2077,
+                "y": 676,
+                "w": 115,
+                "h": 213
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 70,
+                "y": 36,
+                "w": 115,
+                "h": 213
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_W_16": {
+            "frame": {
+                "x": 1561,
+                "y": 676,
+                "w": 109,
+                "h": 215
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 66,
+                "y": 33,
+                "w": 109,
+                "h": 215
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_W_17": {
+            "frame": {
+                "x": 772,
+                "y": 676,
+                "w": 103,
+                "h": 217
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 62,
+                "y": 30,
+                "w": 103,
+                "h": 217
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_W_18": {
+            "frame": {
+                "x": 2681,
+                "y": 455,
+                "w": 110,
+                "h": 219
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 59,
+                "y": 28,
+                "w": 110,
+                "h": 219
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_W_19": {
+            "frame": {
+                "x": 1467,
+                "y": 455,
+                "w": 114,
+                "h": 220
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 58,
+                "y": 26,
+                "w": 114,
+                "h": 220
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_W_20": {
+            "frame": {
+                "x": 1010,
+                "y": 230,
+                "w": 114,
+                "h": 224
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 59,
+                "y": 24,
+                "w": 114,
+                "h": 224
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SW_01": {
+            "frame": {
+                "x": 1350,
+                "y": 0,
+                "w": 100,
+                "h": 227
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 118,
+                "y": 28,
+                "w": 100,
+                "h": 227
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SW_02": {
+            "frame": {
+                "x": 0,
+                "y": 230,
+                "w": 100,
+                "h": 225
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 118,
+                "y": 31,
+                "w": 100,
+                "h": 225
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SW_03": {
+            "frame": {
+                "x": 2744,
+                "y": 230,
+                "w": 96,
+                "h": 222
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 122,
+                "y": 33,
+                "w": 96,
+                "h": 222
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SW_04": {
+            "frame": {
+                "x": 1581,
+                "y": 455,
+                "w": 89,
+                "h": 220
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 126,
+                "y": 34,
+                "w": 89,
+                "h": 220
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SW_05": {
+            "frame": {
+                "x": 2791,
+                "y": 455,
+                "w": 81,
+                "h": 219
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 130,
+                "y": 33,
+                "w": 81,
+                "h": 219
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SW_06": {
+            "frame": {
+                "x": 1670,
+                "y": 455,
+                "w": 77,
+                "h": 220
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 131,
+                "y": 31,
+                "w": 77,
+                "h": 220
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SW_07": {
+            "frame": {
+                "x": 2872,
+                "y": 455,
+                "w": 78,
+                "h": 219
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 128,
+                "y": 30,
+                "w": 78,
+                "h": 219
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SW_08": {
+            "frame": {
+                "x": 875,
+                "y": 676,
+                "w": 81,
+                "h": 217
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 125,
+                "y": 30,
+                "w": 81,
+                "h": 217
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SW_09": {
+            "frame": {
+                "x": 956,
+                "y": 676,
+                "w": 83,
+                "h": 217
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 121,
+                "y": 29,
+                "w": 83,
+                "h": 217
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SW_10": {
+            "frame": {
+                "x": 1670,
+                "y": 676,
+                "w": 86,
+                "h": 215
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 117,
+                "y": 29,
+                "w": 86,
+                "h": 215
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SW_11": {
+            "frame": {
+                "x": 1309,
+                "y": 676,
+                "w": 86,
+                "h": 216
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 115,
+                "y": 31,
+                "w": 86,
+                "h": 216
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SW_12": {
+            "frame": {
+                "x": 1039,
+                "y": 676,
+                "w": 87,
+                "h": 217
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 113,
+                "y": 33,
+                "w": 87,
+                "h": 217
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SW_13": {
+            "frame": {
+                "x": 94,
+                "y": 676,
+                "w": 86,
+                "h": 218
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 112,
+                "y": 35,
+                "w": 86,
+                "h": 218
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SW_14": {
+            "frame": {
+                "x": 2950,
+                "y": 455,
+                "w": 84,
+                "h": 219
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 113,
+                "y": 35,
+                "w": 84,
+                "h": 219
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SW_15": {
+            "frame": {
+                "x": 180,
+                "y": 676,
+                "w": 83,
+                "h": 218
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 114,
+                "y": 34,
+                "w": 83,
+                "h": 218
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SW_16": {
+            "frame": {
+                "x": 263,
+                "y": 676,
+                "w": 83,
+                "h": 218
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 114,
+                "y": 32,
+                "w": 83,
+                "h": 218
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SW_17": {
+            "frame": {
+                "x": 3034,
+                "y": 455,
+                "w": 88,
+                "h": 219
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 114,
+                "y": 30,
+                "w": 88,
+                "h": 219
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SW_18": {
+            "frame": {
+                "x": 3122,
+                "y": 455,
+                "w": 95,
+                "h": 219
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 113,
+                "y": 28,
+                "w": 95,
+                "h": 219
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SW_19": {
+            "frame": {
+                "x": 1747,
+                "y": 455,
+                "w": 98,
+                "h": 220
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 114,
+                "y": 26,
+                "w": 98,
+                "h": 220
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_walk_SW_20": {
+            "frame": {
+                "x": 1973,
+                "y": 230,
+                "w": 99,
+                "h": 223
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 116,
+                "y": 26,
+                "w": 99,
+                "h": 223
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        }
+    },
+    "meta": {
+        "app": "https://pixelspritefx.com",
+        "version": "1.0",
+        "image": "walk.png",
+        "format": "RGBA8888",
+        "size": {
+            "w": 4074,
+            "h": 894
+        },
+        "scale": "1"
+    }
+}

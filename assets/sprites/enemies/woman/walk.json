@@ -1,0 +1,3375 @@
+{
+    "frames": {
+        "woman_walk_S_01": {
+            "frame": {
+                "x": 1334,
+                "y": 737,
+                "w": 83,
+                "h": 237
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 7,
+                "w": 83,
+                "h": 237
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_S_02": {
+            "frame": {
+                "x": 1401,
+                "y": 495,
+                "w": 81,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 7,
+                "w": 81,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_S_03": {
+            "frame": {
+                "x": 607,
+                "y": 250,
+                "w": 78,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 7,
+                "w": 78,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_S_04": {
+            "frame": {
+                "x": 2955,
+                "y": 0,
+                "w": 79,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 7,
+                "w": 79,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_S_05": {
+            "frame": {
+                "x": 3034,
+                "y": 0,
+                "w": 79,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 7,
+                "w": 79,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_S_06": {
+            "frame": {
+                "x": 685,
+                "y": 250,
+                "w": 79,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 7,
+                "w": 79,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_S_07": {
+            "frame": {
+                "x": 2326,
+                "y": 250,
+                "w": 80,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 95,
+                "y": 7,
+                "w": 80,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_S_08": {
+            "frame": {
+                "x": 1482,
+                "y": 495,
+                "w": 80,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 95,
+                "y": 7,
+                "w": 80,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_S_09": {
+            "frame": {
+                "x": 3851,
+                "y": 250,
+                "w": 81,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 7,
+                "w": 81,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_S_10": {
+            "frame": {
+                "x": 2406,
+                "y": 250,
+                "w": 81,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 7,
+                "w": 81,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_S_11": {
+            "frame": {
+                "x": 764,
+                "y": 250,
+                "w": 81,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 7,
+                "w": 81,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_S_12": {
+            "frame": {
+                "x": 1411,
+                "y": 0,
+                "w": 81,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 6,
+                "w": 81,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_S_13": {
+            "frame": {
+                "x": 735,
+                "y": 0,
+                "w": 81,
+                "h": 247
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 6,
+                "w": 81,
+                "h": 247
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_S_14": {
+            "frame": {
+                "x": 163,
+                "y": 0,
+                "w": 82,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 6,
+                "w": 82,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_S_15": {
+            "frame": {
+                "x": 82,
+                "y": 0,
+                "w": 81,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 6,
+                "w": 81,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_S_16": {
+            "frame": {
+                "x": 245,
+                "y": 0,
+                "w": 81,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 6,
+                "w": 81,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_S_17": {
+            "frame": {
+                "x": 1492,
+                "y": 0,
+                "w": 80,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 6,
+                "w": 80,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_S_18": {
+            "frame": {
+                "x": 845,
+                "y": 250,
+                "w": 80,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 6,
+                "w": 80,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_S_19": {
+            "frame": {
+                "x": 3932,
+                "y": 250,
+                "w": 79,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 7,
+                "w": 79,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_S_20": {
+            "frame": {
+                "x": 1562,
+                "y": 495,
+                "w": 79,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 7,
+                "w": 79,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_S_21": {
+            "frame": {
+                "x": 3352,
+                "y": 495,
+                "w": 80,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 95,
+                "y": 7,
+                "w": 80,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SE_01": {
+            "frame": {
+                "x": 1641,
+                "y": 495,
+                "w": 106,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 5,
+                "w": 106,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SE_02": {
+            "frame": {
+                "x": 2464,
+                "y": 495,
+                "w": 104,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 5,
+                "w": 104,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SE_03": {
+            "frame": {
+                "x": 3432,
+                "y": 495,
+                "w": 100,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 5,
+                "w": 100,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SE_04": {
+            "frame": {
+                "x": 3532,
+                "y": 495,
+                "w": 93,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 5,
+                "w": 93,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SE_05": {
+            "frame": {
+                "x": 3625,
+                "y": 495,
+                "w": 88,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 5,
+                "w": 88,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SE_06": {
+            "frame": {
+                "x": 3713,
+                "y": 495,
+                "w": 86,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 5,
+                "w": 86,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SE_07": {
+            "frame": {
+                "x": 3799,
+                "y": 495,
+                "w": 87,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 5,
+                "w": 87,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SE_08": {
+            "frame": {
+                "x": 1747,
+                "y": 495,
+                "w": 88,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 4,
+                "w": 88,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SE_09": {
+            "frame": {
+                "x": 1835,
+                "y": 495,
+                "w": 88,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 4,
+                "w": 88,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SE_10": {
+            "frame": {
+                "x": 1923,
+                "y": 495,
+                "w": 89,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 4,
+                "w": 89,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SE_11": {
+            "frame": {
+                "x": 0,
+                "y": 495,
+                "w": 89,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 4,
+                "w": 89,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SE_12": {
+            "frame": {
+                "x": 2487,
+                "y": 250,
+                "w": 90,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 4,
+                "w": 90,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SE_13": {
+            "frame": {
+                "x": 925,
+                "y": 250,
+                "w": 89,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 4,
+                "w": 89,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SE_14": {
+            "frame": {
+                "x": 3113,
+                "y": 0,
+                "w": 90,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 4,
+                "w": 90,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SE_15": {
+            "frame": {
+                "x": 1572,
+                "y": 0,
+                "w": 89,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 4,
+                "w": 89,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SE_16": {
+            "frame": {
+                "x": 1661,
+                "y": 0,
+                "w": 88,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 4,
+                "w": 88,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SE_17": {
+            "frame": {
+                "x": 3203,
+                "y": 0,
+                "w": 87,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 4,
+                "w": 87,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SE_18": {
+            "frame": {
+                "x": 1014,
+                "y": 250,
+                "w": 87,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 4,
+                "w": 87,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SE_19": {
+            "frame": {
+                "x": 2577,
+                "y": 250,
+                "w": 88,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 4,
+                "w": 88,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SE_20": {
+            "frame": {
+                "x": 2665,
+                "y": 250,
+                "w": 88,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 4,
+                "w": 88,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SE_21": {
+            "frame": {
+                "x": 89,
+                "y": 495,
+                "w": 98,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 4,
+                "w": 98,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_E_01": {
+            "frame": {
+                "x": 3290,
+                "y": 0,
+                "w": 92,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 89,
+                "y": 2,
+                "w": 92,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_E_02": {
+            "frame": {
+                "x": 1101,
+                "y": 250,
+                "w": 92,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 2,
+                "w": 92,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_E_03": {
+            "frame": {
+                "x": 2753,
+                "y": 250,
+                "w": 92,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 2,
+                "w": 92,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_E_04": {
+            "frame": {
+                "x": 2012,
+                "y": 495,
+                "w": 92,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 2,
+                "w": 92,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_E_05": {
+            "frame": {
+                "x": 2568,
+                "y": 495,
+                "w": 91,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 2,
+                "w": 91,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_E_06": {
+            "frame": {
+                "x": 353,
+                "y": 737,
+                "w": 91,
+                "h": 238
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 2,
+                "w": 91,
+                "h": 238
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_E_07": {
+            "frame": {
+                "x": 1417,
+                "y": 737,
+                "w": 90,
+                "h": 237
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 2,
+                "w": 90,
+                "h": 237
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_E_08": {
+            "frame": {
+                "x": 1507,
+                "y": 737,
+                "w": 90,
+                "h": 237
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 2,
+                "w": 90,
+                "h": 237
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_E_09": {
+            "frame": {
+                "x": 1597,
+                "y": 737,
+                "w": 89,
+                "h": 237
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 2,
+                "w": 89,
+                "h": 237
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_E_10": {
+            "frame": {
+                "x": 1686,
+                "y": 737,
+                "w": 89,
+                "h": 237
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 2,
+                "w": 89,
+                "h": 237
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_E_11": {
+            "frame": {
+                "x": 444,
+                "y": 737,
+                "w": 90,
+                "h": 238
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 1,
+                "w": 90,
+                "h": 238
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_E_12": {
+            "frame": {
+                "x": 534,
+                "y": 737,
+                "w": 92,
+                "h": 238
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 1,
+                "w": 92,
+                "h": 238
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_E_13": {
+            "frame": {
+                "x": 3886,
+                "y": 495,
+                "w": 93,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 1,
+                "w": 93,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_E_14": {
+            "frame": {
+                "x": 2104,
+                "y": 495,
+                "w": 99,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 1,
+                "w": 99,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_E_15": {
+            "frame": {
+                "x": 2845,
+                "y": 250,
+                "w": 102,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 1,
+                "w": 102,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_E_16": {
+            "frame": {
+                "x": 1193,
+                "y": 250,
+                "w": 104,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 1,
+                "w": 104,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_E_17": {
+            "frame": {
+                "x": 1297,
+                "y": 250,
+                "w": 98,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 1,
+                "w": 98,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_E_18": {
+            "frame": {
+                "x": 1395,
+                "y": 250,
+                "w": 91,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 1,
+                "w": 91,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_E_19": {
+            "frame": {
+                "x": 3382,
+                "y": 0,
+                "w": 91,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 1,
+                "w": 91,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_E_20": {
+            "frame": {
+                "x": 1749,
+                "y": 0,
+                "w": 91,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 1,
+                "w": 91,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_E_21": {
+            "frame": {
+                "x": 3473,
+                "y": 0,
+                "w": 92,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 89,
+                "y": 2,
+                "w": 92,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NE_01": {
+            "frame": {
+                "x": 816,
+                "y": 0,
+                "w": 86,
+                "h": 247
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 80,
+                "y": 1,
+                "w": 86,
+                "h": 247
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NE_02": {
+            "frame": {
+                "x": 3565,
+                "y": 0,
+                "w": 85,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 80,
+                "y": 1,
+                "w": 85,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NE_03": {
+            "frame": {
+                "x": 187,
+                "y": 495,
+                "w": 84,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 80,
+                "y": 1,
+                "w": 84,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NE_04": {
+            "frame": {
+                "x": 2659,
+                "y": 495,
+                "w": 83,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 80,
+                "y": 1,
+                "w": 83,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NE_05": {
+            "frame": {
+                "x": 626,
+                "y": 737,
+                "w": 83,
+                "h": 238
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 80,
+                "y": 1,
+                "w": 83,
+                "h": 238
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NE_06": {
+            "frame": {
+                "x": 1775,
+                "y": 737,
+                "w": 82,
+                "h": 237
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 80,
+                "y": 1,
+                "w": 82,
+                "h": 237
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NE_07": {
+            "frame": {
+                "x": 3979,
+                "y": 495,
+                "w": 81,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 1,
+                "w": 81,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NE_08": {
+            "frame": {
+                "x": 2742,
+                "y": 495,
+                "w": 81,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 1,
+                "w": 81,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NE_09": {
+            "frame": {
+                "x": 271,
+                "y": 495,
+                "w": 80,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 0,
+                "w": 80,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NE_10": {
+            "frame": {
+                "x": 2947,
+                "y": 250,
+                "w": 80,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 0,
+                "w": 80,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NE_11": {
+            "frame": {
+                "x": 1486,
+                "y": 250,
+                "w": 80,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 0,
+                "w": 80,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NE_12": {
+            "frame": {
+                "x": 1566,
+                "y": 250,
+                "w": 80,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 0,
+                "w": 80,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NE_13": {
+            "frame": {
+                "x": 3650,
+                "y": 0,
+                "w": 81,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 0,
+                "w": 81,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NE_14": {
+            "frame": {
+                "x": 1840,
+                "y": 0,
+                "w": 81,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 0,
+                "w": 81,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NE_15": {
+            "frame": {
+                "x": 3731,
+                "y": 0,
+                "w": 82,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 0,
+                "w": 82,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NE_16": {
+            "frame": {
+                "x": 3027,
+                "y": 250,
+                "w": 82,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 0,
+                "w": 82,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NE_17": {
+            "frame": {
+                "x": 2203,
+                "y": 495,
+                "w": 82,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 0,
+                "w": 82,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NE_18": {
+            "frame": {
+                "x": 3109,
+                "y": 250,
+                "w": 83,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 0,
+                "w": 83,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NE_19": {
+            "frame": {
+                "x": 3813,
+                "y": 0,
+                "w": 84,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 0,
+                "w": 84,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NE_20": {
+            "frame": {
+                "x": 1921,
+                "y": 0,
+                "w": 84,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 0,
+                "w": 84,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NE_21": {
+            "frame": {
+                "x": 2005,
+                "y": 0,
+                "w": 85,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 1,
+                "w": 85,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_N_01": {
+            "frame": {
+                "x": 3192,
+                "y": 250,
+                "w": 83,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 77,
+                "y": 2,
+                "w": 83,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_N_02": {
+            "frame": {
+                "x": 351,
+                "y": 495,
+                "w": 81,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 79,
+                "y": 2,
+                "w": 81,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_N_03": {
+            "frame": {
+                "x": 2823,
+                "y": 495,
+                "w": 78,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 2,
+                "w": 78,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_N_04": {
+            "frame": {
+                "x": 709,
+                "y": 737,
+                "w": 79,
+                "h": 238
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 2,
+                "w": 79,
+                "h": 238
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_N_05": {
+            "frame": {
+                "x": 0,
+                "y": 737,
+                "w": 79,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 2,
+                "w": 79,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_N_06": {
+            "frame": {
+                "x": 2285,
+                "y": 495,
+                "w": 79,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 1,
+                "w": 79,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_N_07": {
+            "frame": {
+                "x": 3275,
+                "y": 250,
+                "w": 80,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 1,
+                "w": 80,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_N_08": {
+            "frame": {
+                "x": 1646,
+                "y": 250,
+                "w": 80,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 1,
+                "w": 80,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_N_09": {
+            "frame": {
+                "x": 3897,
+                "y": 0,
+                "w": 81,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 1,
+                "w": 81,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_N_10": {
+            "frame": {
+                "x": 2090,
+                "y": 0,
+                "w": 81,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 1,
+                "w": 81,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_N_11": {
+            "frame": {
+                "x": 902,
+                "y": 0,
+                "w": 81,
+                "h": 247
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 1,
+                "w": 81,
+                "h": 247
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_N_12": {
+            "frame": {
+                "x": 326,
+                "y": 0,
+                "w": 81,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 1,
+                "w": 81,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_N_13": {
+            "frame": {
+                "x": 407,
+                "y": 0,
+                "w": 81,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 1,
+                "w": 81,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_N_14": {
+            "frame": {
+                "x": 0,
+                "y": 0,
+                "w": 82,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 0,
+                "w": 82,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_N_15": {
+            "frame": {
+                "x": 488,
+                "y": 0,
+                "w": 81,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 0,
+                "w": 81,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_N_16": {
+            "frame": {
+                "x": 983,
+                "y": 0,
+                "w": 81,
+                "h": 247
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 0,
+                "w": 81,
+                "h": 247
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_N_17": {
+            "frame": {
+                "x": 432,
+                "y": 495,
+                "w": 80,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 1,
+                "w": 80,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_N_18": {
+            "frame": {
+                "x": 2901,
+                "y": 495,
+                "w": 79,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 1,
+                "w": 79,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_N_19": {
+            "frame": {
+                "x": 512,
+                "y": 495,
+                "w": 79,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 1,
+                "w": 79,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_N_20": {
+            "frame": {
+                "x": 3355,
+                "y": 250,
+                "w": 78,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 1,
+                "w": 78,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_N_21": {
+            "frame": {
+                "x": 3433,
+                "y": 250,
+                "w": 80,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 2,
+                "w": 80,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NW_01": {
+            "frame": {
+                "x": 1857,
+                "y": 737,
+                "w": 106,
+                "h": 237
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 59,
+                "y": 5,
+                "w": 106,
+                "h": 237
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NW_02": {
+            "frame": {
+                "x": 788,
+                "y": 737,
+                "w": 104,
+                "h": 238
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 61,
+                "y": 5,
+                "w": 104,
+                "h": 238
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NW_03": {
+            "frame": {
+                "x": 2364,
+                "y": 495,
+                "w": 100,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 65,
+                "y": 4,
+                "w": 100,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NW_04": {
+            "frame": {
+                "x": 591,
+                "y": 495,
+                "w": 94,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 70,
+                "y": 4,
+                "w": 94,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NW_05": {
+            "frame": {
+                "x": 3513,
+                "y": 250,
+                "w": 88,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 4,
+                "w": 88,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NW_06": {
+            "frame": {
+                "x": 1726,
+                "y": 250,
+                "w": 86,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 4,
+                "w": 86,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NW_07": {
+            "frame": {
+                "x": 1812,
+                "y": 250,
+                "w": 87,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 4,
+                "w": 87,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NW_08": {
+            "frame": {
+                "x": 3978,
+                "y": 0,
+                "w": 88,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 4,
+                "w": 88,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NW_09": {
+            "frame": {
+                "x": 0,
+                "y": 250,
+                "w": 88,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 4,
+                "w": 88,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NW_10": {
+            "frame": {
+                "x": 88,
+                "y": 250,
+                "w": 89,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 74,
+                "y": 4,
+                "w": 89,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NW_11": {
+            "frame": {
+                "x": 2171,
+                "y": 0,
+                "w": 89,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 74,
+                "y": 3,
+                "w": 89,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NW_12": {
+            "frame": {
+                "x": 2260,
+                "y": 0,
+                "w": 90,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 74,
+                "y": 3,
+                "w": 90,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NW_13": {
+            "frame": {
+                "x": 2350,
+                "y": 0,
+                "w": 89,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 3,
+                "w": 89,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NW_14": {
+            "frame": {
+                "x": 1064,
+                "y": 0,
+                "w": 90,
+                "h": 247
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 3,
+                "w": 90,
+                "h": 247
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NW_15": {
+            "frame": {
+                "x": 2439,
+                "y": 0,
+                "w": 89,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 3,
+                "w": 89,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NW_16": {
+            "frame": {
+                "x": 177,
+                "y": 250,
+                "w": 88,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 3,
+                "w": 88,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NW_17": {
+            "frame": {
+                "x": 685,
+                "y": 495,
+                "w": 87,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 79,
+                "y": 3,
+                "w": 87,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NW_18": {
+            "frame": {
+                "x": 892,
+                "y": 737,
+                "w": 87,
+                "h": 238
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 79,
+                "y": 3,
+                "w": 87,
+                "h": 238
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NW_19": {
+            "frame": {
+                "x": 1963,
+                "y": 737,
+                "w": 88,
+                "h": 237
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 4,
+                "w": 88,
+                "h": 237
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NW_20": {
+            "frame": {
+                "x": 979,
+                "y": 737,
+                "w": 88,
+                "h": 238
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 4,
+                "w": 88,
+                "h": 238
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_NW_21": {
+            "frame": {
+                "x": 2051,
+                "y": 737,
+                "w": 98,
+                "h": 237
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 68,
+                "y": 5,
+                "w": 98,
+                "h": 237
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_W_01": {
+            "frame": {
+                "x": 79,
+                "y": 737,
+                "w": 92,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 7,
+                "w": 92,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_W_02": {
+            "frame": {
+                "x": 772,
+                "y": 495,
+                "w": 92,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 7,
+                "w": 92,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_W_03": {
+            "frame": {
+                "x": 1899,
+                "y": 250,
+                "w": 92,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 7,
+                "w": 92,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_W_04": {
+            "frame": {
+                "x": 2528,
+                "y": 0,
+                "w": 92,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 77,
+                "y": 7,
+                "w": 92,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_W_05": {
+            "frame": {
+                "x": 1154,
+                "y": 0,
+                "w": 91,
+                "h": 247
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 6,
+                "w": 91,
+                "h": 247
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_W_06": {
+            "frame": {
+                "x": 2620,
+                "y": 0,
+                "w": 91,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 7,
+                "w": 91,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_W_07": {
+            "frame": {
+                "x": 265,
+                "y": 250,
+                "w": 90,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 79,
+                "y": 7,
+                "w": 90,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_W_08": {
+            "frame": {
+                "x": 355,
+                "y": 250,
+                "w": 90,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 79,
+                "y": 6,
+                "w": 90,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_W_09": {
+            "frame": {
+                "x": 1991,
+                "y": 250,
+                "w": 89,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 80,
+                "y": 6,
+                "w": 89,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_W_10": {
+            "frame": {
+                "x": 3601,
+                "y": 250,
+                "w": 89,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 80,
+                "y": 6,
+                "w": 89,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_W_11": {
+            "frame": {
+                "x": 864,
+                "y": 495,
+                "w": 90,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 79,
+                "y": 6,
+                "w": 90,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_W_12": {
+            "frame": {
+                "x": 954,
+                "y": 495,
+                "w": 92,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 6,
+                "w": 92,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_W_13": {
+            "frame": {
+                "x": 1046,
+                "y": 495,
+                "w": 93,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 6,
+                "w": 93,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_W_14": {
+            "frame": {
+                "x": 1139,
+                "y": 495,
+                "w": 99,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 6,
+                "w": 99,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_W_15": {
+            "frame": {
+                "x": 2980,
+                "y": 495,
+                "w": 102,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 6,
+                "w": 102,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_W_16": {
+            "frame": {
+                "x": 3082,
+                "y": 495,
+                "w": 104,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 77,
+                "y": 6,
+                "w": 104,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_W_17": {
+            "frame": {
+                "x": 171,
+                "y": 737,
+                "w": 98,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 6,
+                "w": 98,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_W_18": {
+            "frame": {
+                "x": 1067,
+                "y": 737,
+                "w": 91,
+                "h": 238
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 6,
+                "w": 91,
+                "h": 238
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_W_19": {
+            "frame": {
+                "x": 1158,
+                "y": 737,
+                "w": 91,
+                "h": 238
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 6,
+                "w": 91,
+                "h": 238
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_W_20": {
+            "frame": {
+                "x": 2149,
+                "y": 737,
+                "w": 91,
+                "h": 236
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 7,
+                "w": 91,
+                "h": 236
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_W_21": {
+            "frame": {
+                "x": 2240,
+                "y": 737,
+                "w": 91,
+                "h": 236
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 7,
+                "w": 91,
+                "h": 236
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SW_01": {
+            "frame": {
+                "x": 3186,
+                "y": 495,
+                "w": 86,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 8,
+                "w": 86,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SW_02": {
+            "frame": {
+                "x": 2080,
+                "y": 250,
+                "w": 85,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 8,
+                "w": 85,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SW_03": {
+            "frame": {
+                "x": 1245,
+                "y": 0,
+                "w": 84,
+                "h": 247
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 8,
+                "w": 84,
+                "h": 247
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SW_04": {
+            "frame": {
+                "x": 569,
+                "y": 0,
+                "w": 83,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 8,
+                "w": 83,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SW_05": {
+            "frame": {
+                "x": 652,
+                "y": 0,
+                "w": 83,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 8,
+                "w": 83,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SW_06": {
+            "frame": {
+                "x": 1329,
+                "y": 0,
+                "w": 82,
+                "h": 247
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 8,
+                "w": 82,
+                "h": 247
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SW_07": {
+            "frame": {
+                "x": 2711,
+                "y": 0,
+                "w": 81,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 8,
+                "w": 81,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SW_08": {
+            "frame": {
+                "x": 2165,
+                "y": 250,
+                "w": 81,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 8,
+                "w": 81,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SW_09": {
+            "frame": {
+                "x": 1238,
+                "y": 495,
+                "w": 80,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 8,
+                "w": 80,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SW_10": {
+            "frame": {
+                "x": 3272,
+                "y": 495,
+                "w": 80,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 8,
+                "w": 80,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SW_11": {
+            "frame": {
+                "x": 3690,
+                "y": 250,
+                "w": 79,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 7,
+                "w": 79,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SW_12": {
+            "frame": {
+                "x": 2246,
+                "y": 250,
+                "w": 80,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 7,
+                "w": 80,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SW_13": {
+            "frame": {
+                "x": 445,
+                "y": 250,
+                "w": 80,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 7,
+                "w": 80,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SW_14": {
+            "frame": {
+                "x": 2792,
+                "y": 0,
+                "w": 81,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 7,
+                "w": 81,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SW_15": {
+            "frame": {
+                "x": 2873,
+                "y": 0,
+                "w": 82,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 7,
+                "w": 82,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SW_16": {
+            "frame": {
+                "x": 525,
+                "y": 250,
+                "w": 82,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 7,
+                "w": 82,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SW_17": {
+            "frame": {
+                "x": 3769,
+                "y": 250,
+                "w": 82,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 7,
+                "w": 82,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SW_18": {
+            "frame": {
+                "x": 1318,
+                "y": 495,
+                "w": 83,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 89,
+                "y": 7,
+                "w": 83,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SW_19": {
+            "frame": {
+                "x": 269,
+                "y": 737,
+                "w": 84,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 89,
+                "y": 8,
+                "w": 84,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SW_20": {
+            "frame": {
+                "x": 1249,
+                "y": 737,
+                "w": 85,
+                "h": 238
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 89,
+                "y": 8,
+                "w": 85,
+                "h": 238
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_walk_SW_21": {
+            "frame": {
+                "x": 2331,
+                "y": 737,
+                "w": 85,
+                "h": 236
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 89,
+                "y": 8,
+                "w": 85,
+                "h": 236
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        }
+    },
+    "meta": {
+        "app": "https://pixelspritefx.com",
+        "version": "1.0",
+        "image": "walk.png",
+        "format": "RGBA8888",
+        "size": {
+            "w": 4066,
+            "h": 976
+        },
+        "scale": "1"
+    }
+}

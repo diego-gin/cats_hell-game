@@ -1,0 +1,4175 @@
+{
+    "frames": {
+        "g-man_death_S_01": {
+            "frame": {
+                "x": 129,
+                "y": 0,
+                "w": 54,
+                "h": 154
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 100,
+                "y": 50,
+                "w": 54,
+                "h": 154
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_S_02": {
+            "frame": {
+                "x": 627,
+                "y": 0,
+                "w": 56,
+                "h": 151
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 100,
+                "y": 52,
+                "w": 56,
+                "h": 151
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_S_03": {
+            "frame": {
+                "x": 926,
+                "y": 0,
+                "w": 58,
+                "h": 147
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 56,
+                "w": 58,
+                "h": 147
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_S_04": {
+            "frame": {
+                "x": 1466,
+                "y": 0,
+                "w": 61,
+                "h": 143
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 98,
+                "y": 60,
+                "w": 61,
+                "h": 143
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_S_05": {
+            "frame": {
+                "x": 2016,
+                "y": 0,
+                "w": 62,
+                "h": 139
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 64,
+                "w": 62,
+                "h": 139
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_S_06": {
+            "frame": {
+                "x": 2509,
+                "y": 0,
+                "w": 64,
+                "h": 136
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 67,
+                "w": 64,
+                "h": 136
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_S_07": {
+            "frame": {
+                "x": 3301,
+                "y": 0,
+                "w": 64,
+                "h": 133
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 70,
+                "w": 64,
+                "h": 133
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_S_08": {
+            "frame": {
+                "x": 3867,
+                "y": 0,
+                "w": 66,
+                "h": 132
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 95,
+                "y": 71,
+                "w": 66,
+                "h": 132
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_S_09": {
+            "frame": {
+                "x": 234,
+                "y": 155,
+                "w": 67,
+                "h": 131
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 72,
+                "w": 67,
+                "h": 131
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_S_10": {
+            "frame": {
+                "x": 301,
+                "y": 155,
+                "w": 68,
+                "h": 131
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 72,
+                "w": 68,
+                "h": 131
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_S_11": {
+            "frame": {
+                "x": 369,
+                "y": 155,
+                "w": 68,
+                "h": 131
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 72,
+                "w": 68,
+                "h": 131
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_S_12": {
+            "frame": {
+                "x": 1106,
+                "y": 155,
+                "w": 67,
+                "h": 129
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 89,
+                "y": 74,
+                "w": 67,
+                "h": 129
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_S_13": {
+            "frame": {
+                "x": 1835,
+                "y": 155,
+                "w": 62,
+                "h": 122
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 89,
+                "y": 81,
+                "w": 62,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_S_14": {
+            "frame": {
+                "x": 2359,
+                "y": 155,
+                "w": 57,
+                "h": 110
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 96,
+                "w": 57,
+                "h": 110
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_S_15": {
+            "frame": {
+                "x": 3267,
+                "y": 155,
+                "w": 59,
+                "h": 84
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 121,
+                "w": 59,
+                "h": 84
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_S_16": {
+            "frame": {
+                "x": 3078,
+                "y": 155,
+                "w": 69,
+                "h": 87
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 110,
+                "w": 69,
+                "h": 87
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_S_17": {
+            "frame": {
+                "x": 2365,
+                "y": 287,
+                "w": 75,
+                "h": 73
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 116,
+                "w": 75,
+                "h": 73
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_S_18": {
+            "frame": {
+                "x": 278,
+                "y": 366,
+                "w": 78,
+                "h": 67
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 122,
+                "w": 78,
+                "h": 67
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_S_19": {
+            "frame": {
+                "x": 1134,
+                "y": 366,
+                "w": 92,
+                "h": 65
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 74,
+                "y": 125,
+                "w": 92,
+                "h": 65
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_S_20": {
+            "frame": {
+                "x": 1389,
+                "y": 366,
+                "w": 97,
+                "h": 62
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 72,
+                "y": 129,
+                "w": 97,
+                "h": 62
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_S_21": {
+            "frame": {
+                "x": 2566,
+                "y": 366,
+                "w": 98,
+                "h": 56
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 72,
+                "y": 136,
+                "w": 98,
+                "h": 56
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_S_22": {
+            "frame": {
+                "x": 2991,
+                "y": 366,
+                "w": 99,
+                "h": 51
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 71,
+                "y": 149,
+                "w": 99,
+                "h": 51
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_S_23": {
+            "frame": {
+                "x": 0,
+                "y": 435,
+                "w": 99,
+                "h": 38
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 71,
+                "y": 163,
+                "w": 99,
+                "h": 38
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_S_24": {
+            "frame": {
+                "x": 3712,
+                "y": 366,
+                "w": 98,
+                "h": 39
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 72,
+                "y": 163,
+                "w": 98,
+                "h": 39
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_S_25": {
+            "frame": {
+                "x": 3810,
+                "y": 366,
+                "w": 98,
+                "h": 39
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 72,
+                "y": 164,
+                "w": 98,
+                "h": 39
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_S_26": {
+            "frame": {
+                "x": 3908,
+                "y": 366,
+                "w": 98,
+                "h": 39
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 72,
+                "y": 163,
+                "w": 98,
+                "h": 39
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SE_01": {
+            "frame": {
+                "x": 406,
+                "y": 0,
+                "w": 66,
+                "h": 152
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 50,
+                "w": 66,
+                "h": 152
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SE_02": {
+            "frame": {
+                "x": 739,
+                "y": 0,
+                "w": 71,
+                "h": 150
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 89,
+                "y": 52,
+                "w": 71,
+                "h": 150
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SE_03": {
+            "frame": {
+                "x": 1208,
+                "y": 0,
+                "w": 75,
+                "h": 146
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 56,
+                "w": 75,
+                "h": 146
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SE_04": {
+            "frame": {
+                "x": 1696,
+                "y": 0,
+                "w": 75,
+                "h": 142
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 60,
+                "w": 75,
+                "h": 142
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SE_05": {
+            "frame": {
+                "x": 2261,
+                "y": 0,
+                "w": 75,
+                "h": 138
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 64,
+                "w": 75,
+                "h": 138
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SE_06": {
+            "frame": {
+                "x": 2808,
+                "y": 0,
+                "w": 74,
+                "h": 135
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 67,
+                "w": 74,
+                "h": 135
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SE_07": {
+            "frame": {
+                "x": 3933,
+                "y": 0,
+                "w": 75,
+                "h": 132
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 70,
+                "w": 75,
+                "h": 132
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SE_08": {
+            "frame": {
+                "x": 437,
+                "y": 155,
+                "w": 74,
+                "h": 131
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 71,
+                "w": 74,
+                "h": 131
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SE_09": {
+            "frame": {
+                "x": 511,
+                "y": 155,
+                "w": 73,
+                "h": 131
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 89,
+                "y": 71,
+                "w": 73,
+                "h": 131
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SE_10": {
+            "frame": {
+                "x": 584,
+                "y": 155,
+                "w": 71,
+                "h": 131
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 71,
+                "w": 71,
+                "h": 131
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SE_11": {
+            "frame": {
+                "x": 967,
+                "y": 155,
+                "w": 69,
+                "h": 130
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 72,
+                "w": 69,
+                "h": 130
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SE_12": {
+            "frame": {
+                "x": 1433,
+                "y": 155,
+                "w": 75,
+                "h": 127
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 75,
+                "w": 75,
+                "h": 127
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SE_13": {
+            "frame": {
+                "x": 1897,
+                "y": 155,
+                "w": 85,
+                "h": 120
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 80,
+                "y": 82,
+                "w": 85,
+                "h": 120
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SE_14": {
+            "frame": {
+                "x": 2505,
+                "y": 155,
+                "w": 103,
+                "h": 106
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 68,
+                "y": 98,
+                "w": 103,
+                "h": 106
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SE_15": {
+            "frame": {
+                "x": 0,
+                "y": 287,
+                "w": 118,
+                "h": 79
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 59,
+                "y": 124,
+                "w": 118,
+                "h": 79
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SE_16": {
+            "frame": {
+                "x": 3496,
+                "y": 155,
+                "w": 131,
+                "h": 82
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 47,
+                "y": 112,
+                "w": 131,
+                "h": 82
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SE_17": {
+            "frame": {
+                "x": 2440,
+                "y": 287,
+                "w": 134,
+                "h": 72
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 43,
+                "y": 119,
+                "w": 134,
+                "h": 72
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SE_18": {
+            "frame": {
+                "x": 356,
+                "y": 366,
+                "w": 152,
+                "h": 67
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 23,
+                "y": 125,
+                "w": 152,
+                "h": 67
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SE_19": {
+            "frame": {
+                "x": 818,
+                "y": 366,
+                "w": 172,
+                "h": 66
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 3,
+                "y": 127,
+                "w": 172,
+                "h": 66
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SE_20": {
+            "frame": {
+                "x": 1486,
+                "y": 366,
+                "w": 175,
+                "h": 62
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 1,
+                "y": 132,
+                "w": 175,
+                "h": 62
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SE_21": {
+            "frame": {
+                "x": 2817,
+                "y": 366,
+                "w": 174,
+                "h": 55
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 3,
+                "y": 139,
+                "w": 174,
+                "h": 55
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SE_22": {
+            "frame": {
+                "x": 3256,
+                "y": 366,
+                "w": 177,
+                "h": 46
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 1,
+                "y": 151,
+                "w": 177,
+                "h": 46
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SE_23": {
+            "frame": {
+                "x": 1719,
+                "y": 435,
+                "w": 180,
+                "h": 32
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 166,
+                "w": 180,
+                "h": 32
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SE_24": {
+            "frame": {
+                "x": 260,
+                "y": 435,
+                "w": 180,
+                "h": 37
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 167,
+                "w": 180,
+                "h": 37
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SE_25": {
+            "frame": {
+                "x": 440,
+                "y": 435,
+                "w": 180,
+                "h": 37
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 167,
+                "w": 180,
+                "h": 37
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SE_26": {
+            "frame": {
+                "x": 789,
+                "y": 435,
+                "w": 180,
+                "h": 36
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 167,
+                "w": 180,
+                "h": 36
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_E_01": {
+            "frame": {
+                "x": 183,
+                "y": 0,
+                "w": 58,
+                "h": 154
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 50,
+                "w": 58,
+                "h": 154
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_E_02": {
+            "frame": {
+                "x": 472,
+                "y": 0,
+                "w": 57,
+                "h": 152
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 52,
+                "w": 57,
+                "h": 152
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_E_03": {
+            "frame": {
+                "x": 984,
+                "y": 0,
+                "w": 60,
+                "h": 147
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 56,
+                "w": 60,
+                "h": 147
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_E_04": {
+            "frame": {
+                "x": 1527,
+                "y": 0,
+                "w": 61,
+                "h": 143
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 60,
+                "w": 61,
+                "h": 143
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_E_05": {
+            "frame": {
+                "x": 2078,
+                "y": 0,
+                "w": 60,
+                "h": 139
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 95,
+                "y": 64,
+                "w": 60,
+                "h": 139
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_E_06": {
+            "frame": {
+                "x": 2573,
+                "y": 0,
+                "w": 60,
+                "h": 136
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 95,
+                "y": 67,
+                "w": 60,
+                "h": 136
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_E_07": {
+            "frame": {
+                "x": 2997,
+                "y": 0,
+                "w": 59,
+                "h": 134
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 69,
+                "w": 59,
+                "h": 134
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_E_08": {
+            "frame": {
+                "x": 3056,
+                "y": 0,
+                "w": 60,
+                "h": 134
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 70,
+                "w": 60,
+                "h": 134
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_E_09": {
+            "frame": {
+                "x": 3365,
+                "y": 0,
+                "w": 59,
+                "h": 133
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 71,
+                "w": 59,
+                "h": 133
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_E_10": {
+            "frame": {
+                "x": 3424,
+                "y": 0,
+                "w": 58,
+                "h": 133
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 71,
+                "w": 58,
+                "h": 133
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_E_11": {
+            "frame": {
+                "x": 655,
+                "y": 155,
+                "w": 60,
+                "h": 131
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 73,
+                "w": 60,
+                "h": 131
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_E_12": {
+            "frame": {
+                "x": 1508,
+                "y": 155,
+                "w": 68,
+                "h": 127
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 76,
+                "w": 68,
+                "h": 127
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_E_13": {
+            "frame": {
+                "x": 2066,
+                "y": 155,
+                "w": 84,
+                "h": 119
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 84,
+                "w": 84,
+                "h": 119
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_E_14": {
+            "frame": {
+                "x": 2718,
+                "y": 155,
+                "w": 110,
+                "h": 98
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 60,
+                "y": 103,
+                "w": 110,
+                "h": 98
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_E_15": {
+            "frame": {
+                "x": 3088,
+                "y": 287,
+                "w": 135,
+                "h": 70
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 40,
+                "y": 131,
+                "w": 135,
+                "h": 70
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_E_16": {
+            "frame": {
+                "x": 118,
+                "y": 287,
+                "w": 150,
+                "h": 79
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 24,
+                "y": 117,
+                "w": 150,
+                "h": 79
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_E_17": {
+            "frame": {
+                "x": 3856,
+                "y": 287,
+                "w": 156,
+                "h": 69
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 16,
+                "y": 126,
+                "w": 156,
+                "h": 69
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_E_18": {
+            "frame": {
+                "x": 3223,
+                "y": 287,
+                "w": 155,
+                "h": 70
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 14,
+                "y": 126,
+                "w": 155,
+                "h": 70
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_E_19": {
+            "frame": {
+                "x": 3378,
+                "y": 287,
+                "w": 164,
+                "h": 70
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 4,
+                "y": 128,
+                "w": 164,
+                "h": 70
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_E_20": {
+            "frame": {
+                "x": 508,
+                "y": 366,
+                "w": 164,
+                "h": 67
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 3,
+                "y": 132,
+                "w": 164,
+                "h": 67
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_E_21": {
+            "frame": {
+                "x": 2083,
+                "y": 366,
+                "w": 164,
+                "h": 59
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 4,
+                "y": 139,
+                "w": 164,
+                "h": 59
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_E_22": {
+            "frame": {
+                "x": 3090,
+                "y": 366,
+                "w": 166,
+                "h": 48
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 4,
+                "y": 150,
+                "w": 166,
+                "h": 48
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_E_23": {
+            "frame": {
+                "x": 2583,
+                "y": 435,
+                "w": 169,
+                "h": 29
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 3,
+                "y": 169,
+                "w": 169,
+                "h": 29
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_E_24": {
+            "frame": {
+                "x": 2752,
+                "y": 435,
+                "w": 170,
+                "h": 28
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 2,
+                "y": 174,
+                "w": 170,
+                "h": 28
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_E_25": {
+            "frame": {
+                "x": 2922,
+                "y": 435,
+                "w": 171,
+                "h": 28
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 1,
+                "y": 174,
+                "w": 171,
+                "h": 28
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_E_26": {
+            "frame": {
+                "x": 3093,
+                "y": 435,
+                "w": 171,
+                "h": 28
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 1,
+                "y": 174,
+                "w": 171,
+                "h": 28
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NE_01": {
+            "frame": {
+                "x": 0,
+                "y": 0,
+                "w": 38,
+                "h": 155
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 103,
+                "y": 50,
+                "w": 38,
+                "h": 155
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NE_02": {
+            "frame": {
+                "x": 299,
+                "y": 0,
+                "w": 41,
+                "h": 153
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 98,
+                "y": 52,
+                "w": 41,
+                "h": 153
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NE_03": {
+            "frame": {
+                "x": 1044,
+                "y": 0,
+                "w": 45,
+                "h": 147
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 57,
+                "w": 45,
+                "h": 147
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NE_04": {
+            "frame": {
+                "x": 1358,
+                "y": 0,
+                "w": 47,
+                "h": 144
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 60,
+                "w": 47,
+                "h": 144
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NE_05": {
+            "frame": {
+                "x": 1846,
+                "y": 0,
+                "w": 48,
+                "h": 141
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 63,
+                "w": 48,
+                "h": 141
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NE_06": {
+            "frame": {
+                "x": 2336,
+                "y": 0,
+                "w": 50,
+                "h": 138
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 66,
+                "w": 50,
+                "h": 138
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NE_07": {
+            "frame": {
+                "x": 2633,
+                "y": 0,
+                "w": 51,
+                "h": 136
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 68,
+                "w": 51,
+                "h": 136
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NE_08": {
+            "frame": {
+                "x": 3116,
+                "y": 0,
+                "w": 51,
+                "h": 134
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 98,
+                "y": 70,
+                "w": 51,
+                "h": 134
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NE_09": {
+            "frame": {
+                "x": 3482,
+                "y": 0,
+                "w": 50,
+                "h": 133
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 71,
+                "w": 50,
+                "h": 133
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NE_10": {
+            "frame": {
+                "x": 3532,
+                "y": 0,
+                "w": 50,
+                "h": 133
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 100,
+                "y": 71,
+                "w": 50,
+                "h": 133
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NE_11": {
+            "frame": {
+                "x": 715,
+                "y": 155,
+                "w": 51,
+                "h": 131
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 100,
+                "y": 73,
+                "w": 51,
+                "h": 131
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NE_12": {
+            "frame": {
+                "x": 1576,
+                "y": 155,
+                "w": 55,
+                "h": 125
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 78,
+                "w": 55,
+                "h": 125
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NE_13": {
+            "frame": {
+                "x": 2150,
+                "y": 155,
+                "w": 62,
+                "h": 116
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 87,
+                "w": 62,
+                "h": 116
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NE_14": {
+            "frame": {
+                "x": 2932,
+                "y": 155,
+                "w": 89,
+                "h": 93
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 107,
+                "w": 89,
+                "h": 93
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NE_15": {
+            "frame": {
+                "x": 0,
+                "y": 366,
+                "w": 100,
+                "h": 69
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 65,
+                "y": 135,
+                "w": 100,
+                "h": 69
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NE_16": {
+            "frame": {
+                "x": 268,
+                "y": 287,
+                "w": 120,
+                "h": 79
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 54,
+                "y": 121,
+                "w": 120,
+                "h": 79
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NE_17": {
+            "frame": {
+                "x": 1952,
+                "y": 287,
+                "w": 122,
+                "h": 74
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 46,
+                "y": 125,
+                "w": 122,
+                "h": 74
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NE_18": {
+            "frame": {
+                "x": 774,
+                "y": 287,
+                "w": 130,
+                "h": 78
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 35,
+                "y": 124,
+                "w": 130,
+                "h": 78
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NE_19": {
+            "frame": {
+                "x": 388,
+                "y": 287,
+                "w": 140,
+                "h": 79
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 24,
+                "y": 126,
+                "w": 140,
+                "h": 79
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NE_20": {
+            "frame": {
+                "x": 1808,
+                "y": 287,
+                "w": 144,
+                "h": 75
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 21,
+                "y": 130,
+                "w": 144,
+                "h": 75
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NE_21": {
+            "frame": {
+                "x": 672,
+                "y": 366,
+                "w": 146,
+                "h": 67
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 22,
+                "y": 137,
+                "w": 146,
+                "h": 67
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NE_22": {
+            "frame": {
+                "x": 2247,
+                "y": 366,
+                "w": 153,
+                "h": 57
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 22,
+                "y": 147,
+                "w": 153,
+                "h": 57
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NE_23": {
+            "frame": {
+                "x": 99,
+                "y": 435,
+                "w": 161,
+                "h": 38
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 22,
+                "y": 166,
+                "w": 161,
+                "h": 38
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NE_24": {
+            "frame": {
+                "x": 1899,
+                "y": 435,
+                "w": 164,
+                "h": 32
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 22,
+                "y": 172,
+                "w": 164,
+                "h": 32
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NE_25": {
+            "frame": {
+                "x": 2161,
+                "y": 435,
+                "w": 163,
+                "h": 31
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 23,
+                "y": 173,
+                "w": 163,
+                "h": 31
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NE_26": {
+            "frame": {
+                "x": 2324,
+                "y": 435,
+                "w": 163,
+                "h": 31
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 23,
+                "y": 173,
+                "w": 163,
+                "h": 31
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_N_01": {
+            "frame": {
+                "x": 38,
+                "y": 0,
+                "w": 54,
+                "h": 155
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 102,
+                "y": 50,
+                "w": 54,
+                "h": 155
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_N_02": {
+            "frame": {
+                "x": 683,
+                "y": 0,
+                "w": 56,
+                "h": 151
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 100,
+                "y": 53,
+                "w": 56,
+                "h": 151
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_N_03": {
+            "frame": {
+                "x": 1089,
+                "y": 0,
+                "w": 59,
+                "h": 147
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 98,
+                "y": 57,
+                "w": 59,
+                "h": 147
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_N_04": {
+            "frame": {
+                "x": 1405,
+                "y": 0,
+                "w": 61,
+                "h": 144
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 98,
+                "y": 60,
+                "w": 61,
+                "h": 144
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_N_05": {
+            "frame": {
+                "x": 1894,
+                "y": 0,
+                "w": 62,
+                "h": 141
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 63,
+                "w": 62,
+                "h": 141
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_N_06": {
+            "frame": {
+                "x": 2386,
+                "y": 0,
+                "w": 64,
+                "h": 138
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 66,
+                "w": 64,
+                "h": 138
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_N_07": {
+            "frame": {
+                "x": 2882,
+                "y": 0,
+                "w": 64,
+                "h": 135
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 68,
+                "w": 64,
+                "h": 135
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_N_08": {
+            "frame": {
+                "x": 3582,
+                "y": 0,
+                "w": 66,
+                "h": 133
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 95,
+                "y": 70,
+                "w": 66,
+                "h": 133
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_N_09": {
+            "frame": {
+                "x": 4008,
+                "y": 0,
+                "w": 67,
+                "h": 132
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 95,
+                "y": 71,
+                "w": 67,
+                "h": 132
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_N_10": {
+            "frame": {
+                "x": 766,
+                "y": 155,
+                "w": 68,
+                "h": 131
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 95,
+                "y": 72,
+                "w": 68,
+                "h": 131
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_N_11": {
+            "frame": {
+                "x": 1173,
+                "y": 155,
+                "w": 68,
+                "h": 129
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 74,
+                "w": 68,
+                "h": 129
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_N_12": {
+            "frame": {
+                "x": 1631,
+                "y": 155,
+                "w": 67,
+                "h": 124
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 100,
+                "y": 78,
+                "w": 67,
+                "h": 124
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_N_13": {
+            "frame": {
+                "x": 2297,
+                "y": 155,
+                "w": 62,
+                "h": 113
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 105,
+                "y": 88,
+                "w": 62,
+                "h": 113
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_N_14": {
+            "frame": {
+                "x": 3021,
+                "y": 155,
+                "w": 57,
+                "h": 92
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 106,
+                "y": 109,
+                "w": 57,
+                "h": 92
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_N_15": {
+            "frame": {
+                "x": 100,
+                "y": 366,
+                "w": 59,
+                "h": 69
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 104,
+                "y": 135,
+                "w": 59,
+                "h": 69
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_N_16": {
+            "frame": {
+                "x": 904,
+                "y": 287,
+                "w": 69,
+                "h": 78
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 122,
+                "w": 69,
+                "h": 78
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_N_17": {
+            "frame": {
+                "x": 973,
+                "y": 287,
+                "w": 76,
+                "h": 78
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 122,
+                "w": 76,
+                "h": 78
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_N_18": {
+            "frame": {
+                "x": 3418,
+                "y": 155,
+                "w": 78,
+                "h": 83
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 120,
+                "w": 78,
+                "h": 83
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_N_19": {
+            "frame": {
+                "x": 3326,
+                "y": 155,
+                "w": 92,
+                "h": 84
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 122,
+                "w": 92,
+                "h": 84
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_N_20": {
+            "frame": {
+                "x": 528,
+                "y": 287,
+                "w": 96,
+                "h": 79
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 127,
+                "w": 96,
+                "h": 79
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_N_21": {
+            "frame": {
+                "x": 2574,
+                "y": 287,
+                "w": 98,
+                "h": 72
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 133,
+                "w": 98,
+                "h": 72
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_N_22": {
+            "frame": {
+                "x": 1661,
+                "y": 366,
+                "w": 99,
+                "h": 62
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 143,
+                "w": 99,
+                "h": 62
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_N_23": {
+            "frame": {
+                "x": 3433,
+                "y": 366,
+                "w": 99,
+                "h": 44
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 162,
+                "w": 99,
+                "h": 44
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_N_24": {
+            "frame": {
+                "x": 1621,
+                "y": 435,
+                "w": 98,
+                "h": 33
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 173,
+                "w": 98,
+                "h": 33
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_N_25": {
+            "frame": {
+                "x": 2063,
+                "y": 435,
+                "w": 98,
+                "h": 32
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 174,
+                "w": 98,
+                "h": 32
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_N_26": {
+            "frame": {
+                "x": 2487,
+                "y": 435,
+                "w": 96,
+                "h": 31
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 174,
+                "w": 96,
+                "h": 31
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NW_01": {
+            "frame": {
+                "x": 340,
+                "y": 0,
+                "w": 66,
+                "h": 153
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 50,
+                "w": 66,
+                "h": 153
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NW_02": {
+            "frame": {
+                "x": 810,
+                "y": 0,
+                "w": 71,
+                "h": 150
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 53,
+                "w": 71,
+                "h": 150
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NW_03": {
+            "frame": {
+                "x": 1283,
+                "y": 0,
+                "w": 75,
+                "h": 145
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 95,
+                "y": 57,
+                "w": 75,
+                "h": 145
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NW_04": {
+            "frame": {
+                "x": 1771,
+                "y": 0,
+                "w": 75,
+                "h": 142
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 95,
+                "y": 60,
+                "w": 75,
+                "h": 142
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NW_05": {
+            "frame": {
+                "x": 2138,
+                "y": 0,
+                "w": 75,
+                "h": 139
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 95,
+                "y": 63,
+                "w": 75,
+                "h": 139
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NW_06": {
+            "frame": {
+                "x": 2684,
+                "y": 0,
+                "w": 74,
+                "h": 136
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 95,
+                "y": 66,
+                "w": 74,
+                "h": 136
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NW_07": {
+            "frame": {
+                "x": 3167,
+                "y": 0,
+                "w": 75,
+                "h": 134
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 68,
+                "w": 75,
+                "h": 134
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NW_08": {
+            "frame": {
+                "x": 0,
+                "y": 155,
+                "w": 74,
+                "h": 132
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 70,
+                "w": 74,
+                "h": 132
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NW_09": {
+            "frame": {
+                "x": 834,
+                "y": 155,
+                "w": 73,
+                "h": 131
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 71,
+                "w": 73,
+                "h": 131
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NW_10": {
+            "frame": {
+                "x": 1036,
+                "y": 155,
+                "w": 70,
+                "h": 130
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 72,
+                "w": 70,
+                "h": 130
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NW_11": {
+            "frame": {
+                "x": 1241,
+                "y": 155,
+                "w": 69,
+                "h": 129
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 74,
+                "w": 69,
+                "h": 129
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NW_12": {
+            "frame": {
+                "x": 1698,
+                "y": 155,
+                "w": 75,
+                "h": 124
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 78,
+                "w": 75,
+                "h": 124
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NW_13": {
+            "frame": {
+                "x": 2212,
+                "y": 155,
+                "w": 85,
+                "h": 115
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 87,
+                "w": 85,
+                "h": 115
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NW_14": {
+            "frame": {
+                "x": 2828,
+                "y": 155,
+                "w": 104,
+                "h": 96
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 107,
+                "w": 104,
+                "h": 96
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NW_15": {
+            "frame": {
+                "x": 159,
+                "y": 366,
+                "w": 119,
+                "h": 69
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 79,
+                "y": 134,
+                "w": 119,
+                "h": 69
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NW_16": {
+            "frame": {
+                "x": 1049,
+                "y": 287,
+                "w": 131,
+                "h": 78
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 120,
+                "w": 131,
+                "h": 78
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NW_17": {
+            "frame": {
+                "x": 1180,
+                "y": 287,
+                "w": 134,
+                "h": 78
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 79,
+                "y": 119,
+                "w": 134,
+                "h": 78
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NW_18": {
+            "frame": {
+                "x": 3627,
+                "y": 155,
+                "w": 152,
+                "h": 82
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 117,
+                "w": 152,
+                "h": 82
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NW_19": {
+            "frame": {
+                "x": 3779,
+                "y": 155,
+                "w": 172,
+                "h": 82
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 120,
+                "w": 172,
+                "h": 82
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NW_20": {
+            "frame": {
+                "x": 1314,
+                "y": 287,
+                "w": 175,
+                "h": 78
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 80,
+                "y": 124,
+                "w": 175,
+                "h": 78
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NW_21": {
+            "frame": {
+                "x": 3542,
+                "y": 287,
+                "w": 174,
+                "h": 70
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 79,
+                "y": 131,
+                "w": 174,
+                "h": 70
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NW_22": {
+            "frame": {
+                "x": 1760,
+                "y": 366,
+                "w": 177,
+                "h": 60
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 141,
+                "w": 177,
+                "h": 60
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NW_23": {
+            "frame": {
+                "x": 3532,
+                "y": 366,
+                "w": 180,
+                "h": 41
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 160,
+                "w": 180,
+                "h": 41
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NW_24": {
+            "frame": {
+                "x": 3787,
+                "y": 435,
+                "w": 180,
+                "h": 26
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 175,
+                "w": 180,
+                "h": 26
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NW_25": {
+            "frame": {
+                "x": 0,
+                "y": 473,
+                "w": 180,
+                "h": 26
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 175,
+                "w": 180,
+                "h": 26
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_NW_26": {
+            "frame": {
+                "x": 3264,
+                "y": 435,
+                "w": 180,
+                "h": 27
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 174,
+                "w": 180,
+                "h": 27
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_W_01": {
+            "frame": {
+                "x": 241,
+                "y": 0,
+                "w": 58,
+                "h": 154
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 102,
+                "y": 50,
+                "w": 58,
+                "h": 154
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_W_02": {
+            "frame": {
+                "x": 529,
+                "y": 0,
+                "w": 57,
+                "h": 152
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 103,
+                "y": 52,
+                "w": 57,
+                "h": 152
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_W_03": {
+            "frame": {
+                "x": 1148,
+                "y": 0,
+                "w": 60,
+                "h": 147
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 102,
+                "y": 56,
+                "w": 60,
+                "h": 147
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_W_04": {
+            "frame": {
+                "x": 1588,
+                "y": 0,
+                "w": 61,
+                "h": 143
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 101,
+                "y": 60,
+                "w": 61,
+                "h": 143
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_W_05": {
+            "frame": {
+                "x": 1956,
+                "y": 0,
+                "w": 60,
+                "h": 140
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 101,
+                "y": 63,
+                "w": 60,
+                "h": 140
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_W_06": {
+            "frame": {
+                "x": 2450,
+                "y": 0,
+                "w": 59,
+                "h": 137
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 101,
+                "y": 66,
+                "w": 59,
+                "h": 137
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_W_07": {
+            "frame": {
+                "x": 3242,
+                "y": 0,
+                "w": 59,
+                "h": 134
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 101,
+                "y": 69,
+                "w": 59,
+                "h": 134
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_W_08": {
+            "frame": {
+                "x": 3648,
+                "y": 0,
+                "w": 60,
+                "h": 133
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 100,
+                "y": 70,
+                "w": 60,
+                "h": 133
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_W_09": {
+            "frame": {
+                "x": 74,
+                "y": 155,
+                "w": 59,
+                "h": 132
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 100,
+                "y": 71,
+                "w": 59,
+                "h": 132
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_W_10": {
+            "frame": {
+                "x": 3708,
+                "y": 0,
+                "w": 58,
+                "h": 133
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 71,
+                "w": 58,
+                "h": 133
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_W_11": {
+            "frame": {
+                "x": 907,
+                "y": 155,
+                "w": 60,
+                "h": 131
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 73,
+                "w": 60,
+                "h": 131
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_W_12": {
+            "frame": {
+                "x": 1365,
+                "y": 155,
+                "w": 68,
+                "h": 128
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 76,
+                "w": 68,
+                "h": 128
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_W_13": {
+            "frame": {
+                "x": 1982,
+                "y": 155,
+                "w": 84,
+                "h": 120
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 84,
+                "w": 84,
+                "h": 120
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_W_14": {
+            "frame": {
+                "x": 2608,
+                "y": 155,
+                "w": 110,
+                "h": 103
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 102,
+                "w": 110,
+                "h": 103
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_W_15": {
+            "frame": {
+                "x": 2074,
+                "y": 287,
+                "w": 135,
+                "h": 74
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 130,
+                "w": 135,
+                "h": 74
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_W_16": {
+            "frame": {
+                "x": 624,
+                "y": 287,
+                "w": 150,
+                "h": 79
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 116,
+                "w": 150,
+                "h": 79
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_W_17": {
+            "frame": {
+                "x": 2209,
+                "y": 287,
+                "w": 156,
+                "h": 74
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 119,
+                "w": 156,
+                "h": 74
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_W_18": {
+            "frame": {
+                "x": 1489,
+                "y": 287,
+                "w": 155,
+                "h": 77
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 117,
+                "w": 155,
+                "h": 77
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_W_19": {
+            "frame": {
+                "x": 1644,
+                "y": 287,
+                "w": 164,
+                "h": 76
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 119,
+                "w": 164,
+                "h": 76
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_W_20": {
+            "frame": {
+                "x": 2672,
+                "y": 287,
+                "w": 165,
+                "h": 72
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 124,
+                "w": 165,
+                "h": 72
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_W_21": {
+            "frame": {
+                "x": 1226,
+                "y": 366,
+                "w": 163,
+                "h": 65
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 131,
+                "w": 163,
+                "h": 65
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_W_22": {
+            "frame": {
+                "x": 2400,
+                "y": 366,
+                "w": 166,
+                "h": 57
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 142,
+                "w": 166,
+                "h": 57
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_W_23": {
+            "frame": {
+                "x": 620,
+                "y": 435,
+                "w": 169,
+                "h": 37
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 161,
+                "w": 169,
+                "h": 37
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_W_24": {
+            "frame": {
+                "x": 180,
+                "y": 473,
+                "w": 170,
+                "h": 26
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 173,
+                "w": 170,
+                "h": 26
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_W_25": {
+            "frame": {
+                "x": 3444,
+                "y": 435,
+                "w": 171,
+                "h": 27
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 173,
+                "w": 171,
+                "h": 27
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_W_26": {
+            "frame": {
+                "x": 3615,
+                "y": 435,
+                "w": 172,
+                "h": 27
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 173,
+                "w": 172,
+                "h": 27
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SW_01": {
+            "frame": {
+                "x": 92,
+                "y": 0,
+                "w": 37,
+                "h": 155
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 115,
+                "y": 50,
+                "w": 37,
+                "h": 155
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SW_02": {
+            "frame": {
+                "x": 586,
+                "y": 0,
+                "w": 41,
+                "h": 152
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 117,
+                "y": 52,
+                "w": 41,
+                "h": 152
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SW_03": {
+            "frame": {
+                "x": 881,
+                "y": 0,
+                "w": 45,
+                "h": 148
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 115,
+                "y": 56,
+                "w": 45,
+                "h": 148
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SW_04": {
+            "frame": {
+                "x": 1649,
+                "y": 0,
+                "w": 47,
+                "h": 143
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 113,
+                "y": 60,
+                "w": 47,
+                "h": 143
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SW_05": {
+            "frame": {
+                "x": 2213,
+                "y": 0,
+                "w": 48,
+                "h": 139
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 112,
+                "y": 64,
+                "w": 48,
+                "h": 139
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SW_06": {
+            "frame": {
+                "x": 2758,
+                "y": 0,
+                "w": 50,
+                "h": 136
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 109,
+                "y": 67,
+                "w": 50,
+                "h": 136
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SW_07": {
+            "frame": {
+                "x": 2946,
+                "y": 0,
+                "w": 51,
+                "h": 135
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 108,
+                "y": 69,
+                "w": 51,
+                "h": 135
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SW_08": {
+            "frame": {
+                "x": 3766,
+                "y": 0,
+                "w": 51,
+                "h": 133
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 107,
+                "y": 71,
+                "w": 51,
+                "h": 133
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SW_09": {
+            "frame": {
+                "x": 133,
+                "y": 155,
+                "w": 50,
+                "h": 132
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 107,
+                "y": 71,
+                "w": 50,
+                "h": 132
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SW_10": {
+            "frame": {
+                "x": 3817,
+                "y": 0,
+                "w": 50,
+                "h": 133
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 106,
+                "y": 71,
+                "w": 50,
+                "h": 133
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SW_11": {
+            "frame": {
+                "x": 183,
+                "y": 155,
+                "w": 51,
+                "h": 132
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 105,
+                "y": 72,
+                "w": 51,
+                "h": 132
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SW_12": {
+            "frame": {
+                "x": 1310,
+                "y": 155,
+                "w": 55,
+                "h": 129
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 104,
+                "y": 75,
+                "w": 55,
+                "h": 129
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SW_13": {
+            "frame": {
+                "x": 1773,
+                "y": 155,
+                "w": 62,
+                "h": 123
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 106,
+                "y": 81,
+                "w": 62,
+                "h": 123
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SW_14": {
+            "frame": {
+                "x": 2416,
+                "y": 155,
+                "w": 89,
+                "h": 108
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 98,
+                "w": 89,
+                "h": 108
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SW_15": {
+            "frame": {
+                "x": 3951,
+                "y": 155,
+                "w": 101,
+                "h": 81
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 124,
+                "w": 101,
+                "h": 81
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SW_16": {
+            "frame": {
+                "x": 3147,
+                "y": 155,
+                "w": 120,
+                "h": 86
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 111,
+                "w": 120,
+                "h": 86
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SW_17": {
+            "frame": {
+                "x": 2837,
+                "y": 287,
+                "w": 122,
+                "h": 72
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 118,
+                "w": 122,
+                "h": 72
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SW_18": {
+            "frame": {
+                "x": 2959,
+                "y": 287,
+                "w": 129,
+                "h": 71
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 119,
+                "w": 129,
+                "h": 71
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SW_19": {
+            "frame": {
+                "x": 3716,
+                "y": 287,
+                "w": 140,
+                "h": 70
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 121,
+                "w": 140,
+                "h": 70
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SW_20": {
+            "frame": {
+                "x": 990,
+                "y": 366,
+                "w": 144,
+                "h": 66
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 126,
+                "w": 144,
+                "h": 66
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SW_21": {
+            "frame": {
+                "x": 1937,
+                "y": 366,
+                "w": 146,
+                "h": 60
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 133,
+                "w": 146,
+                "h": 60
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SW_22": {
+            "frame": {
+                "x": 2664,
+                "y": 366,
+                "w": 153,
+                "h": 56
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 145,
+                "w": 153,
+                "h": 56
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SW_23": {
+            "frame": {
+                "x": 969,
+                "y": 435,
+                "w": 161,
+                "h": 36
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 73,
+                "y": 165,
+                "w": 161,
+                "h": 36
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SW_24": {
+            "frame": {
+                "x": 1457,
+                "y": 435,
+                "w": 164,
+                "h": 34
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 70,
+                "y": 167,
+                "w": 164,
+                "h": 34
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SW_25": {
+            "frame": {
+                "x": 1130,
+                "y": 435,
+                "w": 164,
+                "h": 35
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 70,
+                "y": 167,
+                "w": 164,
+                "h": 35
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_death_SW_26": {
+            "frame": {
+                "x": 1294,
+                "y": 435,
+                "w": 163,
+                "h": 35
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 70,
+                "y": 167,
+                "w": 163,
+                "h": 35
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        }
+    },
+    "meta": {
+        "app": "https://pixelspritefx.com",
+        "version": "1.0",
+        "image": "death.png",
+        "format": "RGBA8888",
+        "size": {
+            "w": 4075,
+            "h": 499
+        },
+        "scale": "1"
+    }
+}

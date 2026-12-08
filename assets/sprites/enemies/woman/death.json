@@ -1,0 +1,4815 @@
+{
+    "frames": {
+        "woman_death_S_01": {
+            "frame": {
+                "x": 793,
+                "y": 0,
+                "w": 57,
+                "h": 190
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 104,
+                "y": 30,
+                "w": 57,
+                "h": 190
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_02": {
+            "frame": {
+                "x": 92,
+                "y": 0,
+                "w": 91,
+                "h": 201
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 77,
+                "y": 17,
+                "w": 91,
+                "h": 201
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_03": {
+            "frame": {
+                "x": 1067,
+                "y": 0,
+                "w": 112,
+                "h": 166
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 68,
+                "y": 38,
+                "w": 112,
+                "h": 166
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_04": {
+            "frame": {
+                "x": 2906,
+                "y": 0,
+                "w": 129,
+                "h": 147
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 67,
+                "y": 47,
+                "w": 129,
+                "h": 147
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_05": {
+            "frame": {
+                "x": 1386,
+                "y": 205,
+                "w": 137,
+                "h": 130
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 68,
+                "y": 52,
+                "w": 137,
+                "h": 130
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_06": {
+            "frame": {
+                "x": 1348,
+                "y": 570,
+                "w": 135,
+                "h": 97
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 69,
+                "y": 68,
+                "w": 135,
+                "h": 97
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_07": {
+            "frame": {
+                "x": 3343,
+                "y": 570,
+                "w": 125,
+                "h": 85
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 70,
+                "y": 68,
+                "w": 125,
+                "h": 85
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_08": {
+            "frame": {
+                "x": 2413,
+                "y": 205,
+                "w": 111,
+                "h": 126
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 71,
+                "y": 59,
+                "w": 111,
+                "h": 126
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_09": {
+            "frame": {
+                "x": 3156,
+                "y": 0,
+                "w": 106,
+                "h": 144
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 70,
+                "y": 55,
+                "w": 106,
+                "h": 144
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_10": {
+            "frame": {
+                "x": 3521,
+                "y": 0,
+                "w": 109,
+                "h": 142
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 68,
+                "y": 58,
+                "w": 109,
+                "h": 142
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_11": {
+            "frame": {
+                "x": 1623,
+                "y": 205,
+                "w": 112,
+                "h": 129
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 66,
+                "y": 71,
+                "w": 112,
+                "h": 129
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_12": {
+            "frame": {
+                "x": 139,
+                "y": 342,
+                "w": 116,
+                "h": 118
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 63,
+                "y": 81,
+                "w": 116,
+                "h": 118
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_13": {
+            "frame": {
+                "x": 3672,
+                "y": 342,
+                "w": 119,
+                "h": 109
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 61,
+                "y": 89,
+                "w": 119,
+                "h": 109
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_14": {
+            "frame": {
+                "x": 2391,
+                "y": 461,
+                "w": 122,
+                "h": 106
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 59,
+                "y": 92,
+                "w": 122,
+                "h": 106
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_15": {
+            "frame": {
+                "x": 562,
+                "y": 461,
+                "w": 124,
+                "h": 108
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 57,
+                "y": 92,
+                "w": 124,
+                "h": 108
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_16": {
+            "frame": {
+                "x": 1431,
+                "y": 461,
+                "w": 126,
+                "h": 107
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 55,
+                "y": 94,
+                "w": 126,
+                "h": 107
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_17": {
+            "frame": {
+                "x": 838,
+                "y": 570,
+                "w": 133,
+                "h": 99
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 49,
+                "y": 98,
+                "w": 133,
+                "h": 99
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_18": {
+            "frame": {
+                "x": 971,
+                "y": 570,
+                "w": 137,
+                "h": 99
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 45,
+                "y": 98,
+                "w": 137,
+                "h": 99
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_19": {
+            "frame": {
+                "x": 2215,
+                "y": 570,
+                "w": 140,
+                "h": 95
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 42,
+                "y": 105,
+                "w": 140,
+                "h": 95
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_20": {
+            "frame": {
+                "x": 1675,
+                "y": 570,
+                "w": 154,
+                "h": 96
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 40,
+                "y": 109,
+                "w": 154,
+                "h": 96
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_21": {
+            "frame": {
+                "x": 1003,
+                "y": 672,
+                "w": 173,
+                "h": 75
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 38,
+                "y": 133,
+                "w": 173,
+                "h": 75
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_22": {
+            "frame": {
+                "x": 2502,
+                "y": 753,
+                "w": 185,
+                "h": 68
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 38,
+                "y": 153,
+                "w": 185,
+                "h": 68
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_23": {
+            "frame": {
+                "x": 2118,
+                "y": 672,
+                "w": 190,
+                "h": 72
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 37,
+                "y": 164,
+                "w": 190,
+                "h": 72
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_24": {
+            "frame": {
+                "x": 3792,
+                "y": 672,
+                "w": 190,
+                "h": 70
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 37,
+                "y": 164,
+                "w": 190,
+                "h": 70
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_25": {
+            "frame": {
+                "x": 1369,
+                "y": 753,
+                "w": 189,
+                "h": 69
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 37,
+                "y": 164,
+                "w": 189,
+                "h": 69
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_26": {
+            "frame": {
+                "x": 0,
+                "y": 753,
+                "w": 189,
+                "h": 70
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 38,
+                "y": 164,
+                "w": 189,
+                "h": 70
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_27": {
+            "frame": {
+                "x": 2308,
+                "y": 672,
+                "w": 189,
+                "h": 72
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 38,
+                "y": 164,
+                "w": 189,
+                "h": 72
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_28": {
+            "frame": {
+                "x": 2497,
+                "y": 672,
+                "w": 190,
+                "h": 72
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 37,
+                "y": 164,
+                "w": 190,
+                "h": 72
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_29": {
+            "frame": {
+                "x": 2687,
+                "y": 672,
+                "w": 190,
+                "h": 72
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 37,
+                "y": 164,
+                "w": 190,
+                "h": 72
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_S_30": {
+            "frame": {
+                "x": 2877,
+                "y": 672,
+                "w": 190,
+                "h": 72
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 37,
+                "y": 164,
+                "w": 190,
+                "h": 72
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_01": {
+            "frame": {
+                "x": 568,
+                "y": 0,
+                "w": 57,
+                "h": 193
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 98,
+                "y": 29,
+                "w": 57,
+                "h": 193
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_02": {
+            "frame": {
+                "x": 681,
+                "y": 0,
+                "w": 112,
+                "h": 192
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 46,
+                "y": 26,
+                "w": 112,
+                "h": 192
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_03": {
+            "frame": {
+                "x": 2179,
+                "y": 0,
+                "w": 158,
+                "h": 155
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 23,
+                "y": 45,
+                "w": 158,
+                "h": 155
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_04": {
+            "frame": {
+                "x": 626,
+                "y": 205,
+                "w": 191,
+                "h": 133
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 17,
+                "y": 54,
+                "w": 191,
+                "h": 133
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_05": {
+            "frame": {
+                "x": 2942,
+                "y": 342,
+                "w": 205,
+                "h": 110
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 16,
+                "y": 63,
+                "w": 205,
+                "h": 110
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_06": {
+            "frame": {
+                "x": 2530,
+                "y": 570,
+                "w": 200,
+                "h": 94
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 16,
+                "y": 65,
+                "w": 200,
+                "h": 94
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_07": {
+            "frame": {
+                "x": 686,
+                "y": 461,
+                "w": 175,
+                "h": 108
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 21,
+                "y": 55,
+                "w": 175,
+                "h": 108
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_08": {
+            "frame": {
+                "x": 3262,
+                "y": 0,
+                "w": 145,
+                "h": 144
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 29,
+                "y": 50,
+                "w": 145,
+                "h": 144
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_09": {
+            "frame": {
+                "x": 1919,
+                "y": 0,
+                "w": 114,
+                "h": 156
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 34,
+                "y": 51,
+                "w": 114,
+                "h": 156
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_10": {
+            "frame": {
+                "x": 2559,
+                "y": 0,
+                "w": 94,
+                "h": 148
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 34,
+                "y": 59,
+                "w": 94,
+                "h": 148
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_11": {
+            "frame": {
+                "x": 911,
+                "y": 205,
+                "w": 93,
+                "h": 132
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 33,
+                "y": 76,
+                "w": 93,
+                "h": 132
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_12": {
+            "frame": {
+                "x": 3258,
+                "y": 205,
+                "w": 93,
+                "h": 121
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 32,
+                "y": 86,
+                "w": 93,
+                "h": 121
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_13": {
+            "frame": {
+                "x": 3791,
+                "y": 342,
+                "w": 94,
+                "h": 109
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 31,
+                "y": 97,
+                "w": 94,
+                "h": 109
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_14": {
+            "frame": {
+                "x": 3960,
+                "y": 461,
+                "w": 97,
+                "h": 102
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 27,
+                "y": 104,
+                "w": 97,
+                "h": 102
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_15": {
+            "frame": {
+                "x": 3689,
+                "y": 461,
+                "w": 97,
+                "h": 103
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 27,
+                "y": 105,
+                "w": 97,
+                "h": 103
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_16": {
+            "frame": {
+                "x": 3197,
+                "y": 461,
+                "w": 94,
+                "h": 104
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 30,
+                "y": 106,
+                "w": 94,
+                "h": 104
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_17": {
+            "frame": {
+                "x": 1829,
+                "y": 570,
+                "w": 95,
+                "h": 96
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 29,
+                "y": 109,
+                "w": 95,
+                "h": 96
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_18": {
+            "frame": {
+                "x": 378,
+                "y": 570,
+                "w": 96,
+                "h": 101
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 28,
+                "y": 107,
+                "w": 96,
+                "h": 101
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_19": {
+            "frame": {
+                "x": 861,
+                "y": 461,
+                "w": 98,
+                "h": 108
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 27,
+                "y": 104,
+                "w": 98,
+                "h": 108
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_20": {
+            "frame": {
+                "x": 1477,
+                "y": 342,
+                "w": 128,
+                "h": 114
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 27,
+                "y": 102,
+                "w": 128,
+                "h": 114
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_21": {
+            "frame": {
+                "x": 2919,
+                "y": 570,
+                "w": 164,
+                "h": 92
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 27,
+                "y": 128,
+                "w": 164,
+                "h": 92
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_22": {
+            "frame": {
+                "x": 2687,
+                "y": 753,
+                "w": 194,
+                "h": 68
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 27,
+                "y": 154,
+                "w": 194,
+                "h": 68
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_23": {
+            "frame": {
+                "x": 1031,
+                "y": 886,
+                "w": 208,
+                "h": 49
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 27,
+                "y": 175,
+                "w": 208,
+                "h": 49
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_24": {
+            "frame": {
+                "x": 208,
+                "y": 886,
+                "w": 206,
+                "h": 52
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 27,
+                "y": 171,
+                "w": 206,
+                "h": 52
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_25": {
+            "frame": {
+                "x": 414,
+                "y": 886,
+                "w": 204,
+                "h": 52
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 27,
+                "y": 169,
+                "w": 204,
+                "h": 52
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_26": {
+            "frame": {
+                "x": 618,
+                "y": 886,
+                "w": 206,
+                "h": 51
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 27,
+                "y": 171,
+                "w": 206,
+                "h": 51
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_27": {
+            "frame": {
+                "x": 824,
+                "y": 886,
+                "w": 207,
+                "h": 50
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 27,
+                "y": 174,
+                "w": 207,
+                "h": 50
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_28": {
+            "frame": {
+                "x": 1239,
+                "y": 886,
+                "w": 208,
+                "h": 49
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 27,
+                "y": 175,
+                "w": 208,
+                "h": 49
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_29": {
+            "frame": {
+                "x": 1447,
+                "y": 886,
+                "w": 208,
+                "h": 49
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 27,
+                "y": 175,
+                "w": 208,
+                "h": 49
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SE_30": {
+            "frame": {
+                "x": 1655,
+                "y": 886,
+                "w": 208,
+                "h": 49
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 27,
+                "y": 175,
+                "w": 208,
+                "h": 49
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_01": {
+            "frame": {
+                "x": 455,
+                "y": 0,
+                "w": 56,
+                "h": 194
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 102,
+                "y": 29,
+                "w": 56,
+                "h": 194
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_02": {
+            "frame": {
+                "x": 961,
+                "y": 0,
+                "w": 106,
+                "h": 175
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 45,
+                "y": 41,
+                "w": 106,
+                "h": 175
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_03": {
+            "frame": {
+                "x": 3739,
+                "y": 0,
+                "w": 153,
+                "h": 139
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 22,
+                "y": 53,
+                "w": 153,
+                "h": 139
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_04": {
+            "frame": {
+                "x": 3351,
+                "y": 205,
+                "w": 177,
+                "h": 120
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 17,
+                "y": 55,
+                "w": 177,
+                "h": 120
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_05": {
+            "frame": {
+                "x": 2730,
+                "y": 570,
+                "w": 189,
+                "h": 93
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 16,
+                "y": 67,
+                "w": 189,
+                "h": 93
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_06": {
+            "frame": {
+                "x": 1483,
+                "y": 570,
+                "w": 192,
+                "h": 97
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 16,
+                "y": 51,
+                "w": 192,
+                "h": 97
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_07": {
+            "frame": {
+                "x": 1735,
+                "y": 205,
+                "w": 175,
+                "h": 129
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 21,
+                "y": 45,
+                "w": 175,
+                "h": 129
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_08": {
+            "frame": {
+                "x": 2033,
+                "y": 0,
+                "w": 146,
+                "h": 156
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 28,
+                "y": 46,
+                "w": 146,
+                "h": 156
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_09": {
+            "frame": {
+                "x": 1288,
+                "y": 0,
+                "w": 122,
+                "h": 163
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 33,
+                "y": 53,
+                "w": 122,
+                "h": 163
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_10": {
+            "frame": {
+                "x": 2653,
+                "y": 0,
+                "w": 100,
+                "h": 148
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 33,
+                "y": 69,
+                "w": 100,
+                "h": 148
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_11": {
+            "frame": {
+                "x": 817,
+                "y": 205,
+                "w": 94,
+                "h": 133
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 32,
+                "y": 86,
+                "w": 94,
+                "h": 133
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_12": {
+            "frame": {
+                "x": 3876,
+                "y": 205,
+                "w": 105,
+                "h": 119
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 20,
+                "y": 101,
+                "w": 105,
+                "h": 119
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_13": {
+            "frame": {
+                "x": 2651,
+                "y": 461,
+                "w": 117,
+                "h": 105
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 7,
+                "y": 115,
+                "w": 117,
+                "h": 105
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_14": {
+            "frame": {
+                "x": 598,
+                "y": 570,
+                "w": 123,
+                "h": 100
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 1,
+                "y": 120,
+                "w": 123,
+                "h": 100
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_15": {
+            "frame": {
+                "x": 474,
+                "y": 570,
+                "w": 124,
+                "h": 101
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 120,
+                "w": 124,
+                "h": 101
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_16": {
+            "frame": {
+                "x": 0,
+                "y": 570,
+                "w": 122,
+                "h": 102
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 2,
+                "y": 120,
+                "w": 122,
+                "h": 102
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_17": {
+            "frame": {
+                "x": 721,
+                "y": 570,
+                "w": 117,
+                "h": 100
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 8,
+                "y": 120,
+                "w": 117,
+                "h": 100
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_18": {
+            "frame": {
+                "x": 1108,
+                "y": 570,
+                "w": 106,
+                "h": 99
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 20,
+                "y": 120,
+                "w": 106,
+                "h": 99
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_19": {
+            "frame": {
+                "x": 3291,
+                "y": 461,
+                "w": 117,
+                "h": 104
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 26,
+                "y": 115,
+                "w": 117,
+                "h": 104
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_20": {
+            "frame": {
+                "x": 619,
+                "y": 342,
+                "w": 147,
+                "h": 116
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 26,
+                "y": 106,
+                "w": 147,
+                "h": 116
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_21": {
+            "frame": {
+                "x": 3786,
+                "y": 461,
+                "w": 174,
+                "h": 103
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 26,
+                "y": 122,
+                "w": 174,
+                "h": 103
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_22": {
+            "frame": {
+                "x": 672,
+                "y": 672,
+                "w": 194,
+                "h": 78
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 27,
+                "y": 150,
+                "w": 194,
+                "h": 78
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_23": {
+            "frame": {
+                "x": 194,
+                "y": 823,
+                "w": 201,
+                "h": 62
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 27,
+                "y": 166,
+                "w": 201,
+                "h": 62
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_24": {
+            "frame": {
+                "x": 3610,
+                "y": 753,
+                "w": 200,
+                "h": 63
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 27,
+                "y": 164,
+                "w": 200,
+                "h": 63
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_25": {
+            "frame": {
+                "x": 3211,
+                "y": 753,
+                "w": 199,
+                "h": 64
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 27,
+                "y": 162,
+                "w": 199,
+                "h": 64
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_26": {
+            "frame": {
+                "x": 3410,
+                "y": 753,
+                "w": 200,
+                "h": 64
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 27,
+                "y": 163,
+                "w": 200,
+                "h": 64
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_27": {
+            "frame": {
+                "x": 3810,
+                "y": 753,
+                "w": 201,
+                "h": 63
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 27,
+                "y": 165,
+                "w": 201,
+                "h": 63
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_28": {
+            "frame": {
+                "x": 395,
+                "y": 823,
+                "w": 201,
+                "h": 62
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 27,
+                "y": 166,
+                "w": 201,
+                "h": 62
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_29": {
+            "frame": {
+                "x": 596,
+                "y": 823,
+                "w": 201,
+                "h": 62
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 27,
+                "y": 166,
+                "w": 201,
+                "h": 62
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_E_30": {
+            "frame": {
+                "x": 797,
+                "y": 823,
+                "w": 201,
+                "h": 62
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 27,
+                "y": 166,
+                "w": 201,
+                "h": 62
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_01": {
+            "frame": {
+                "x": 341,
+                "y": 0,
+                "w": 57,
+                "h": 195
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 98,
+                "y": 29,
+                "w": 57,
+                "h": 195
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_02": {
+            "frame": {
+                "x": 1609,
+                "y": 0,
+                "w": 92,
+                "h": 161
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 51,
+                "w": 92,
+                "h": 161
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_03": {
+            "frame": {
+                "x": 3033,
+                "y": 205,
+                "w": 107,
+                "h": 122
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 55,
+                "y": 62,
+                "w": 107,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_04": {
+            "frame": {
+                "x": 1557,
+                "y": 461,
+                "w": 121,
+                "h": 107
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 47,
+                "y": 58,
+                "w": 121,
+                "h": 107
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_05": {
+            "frame": {
+                "x": 3083,
+                "y": 570,
+                "w": 126,
+                "h": 89
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 45,
+                "y": 62,
+                "w": 126,
+                "h": 89
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_06": {
+            "frame": {
+                "x": 122,
+                "y": 570,
+                "w": 127,
+                "h": 102
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 45,
+                "y": 47,
+                "w": 127,
+                "h": 102
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_07": {
+            "frame": {
+                "x": 122,
+                "y": 205,
+                "w": 122,
+                "h": 135
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 46,
+                "y": 44,
+                "w": 122,
+                "h": 135
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_08": {
+            "frame": {
+                "x": 1701,
+                "y": 0,
+                "w": 112,
+                "h": 161
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 48,
+                "y": 49,
+                "w": 112,
+                "h": 161
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_09": {
+            "frame": {
+                "x": 1179,
+                "y": 0,
+                "w": 109,
+                "h": 166
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 49,
+                "y": 61,
+                "w": 109,
+                "h": 166
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_10": {
+            "frame": {
+                "x": 2448,
+                "y": 0,
+                "w": 111,
+                "h": 149
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 49,
+                "y": 81,
+                "w": 111,
+                "h": 149
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_11": {
+            "frame": {
+                "x": 402,
+                "y": 205,
+                "w": 115,
+                "h": 134
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 48,
+                "y": 98,
+                "w": 115,
+                "h": 134
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_12": {
+            "frame": {
+                "x": 766,
+                "y": 342,
+                "w": 118,
+                "h": 116
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 47,
+                "y": 116,
+                "w": 118,
+                "h": 116
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_13": {
+            "frame": {
+                "x": 959,
+                "y": 461,
+                "w": 123,
+                "h": 108
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 45,
+                "y": 125,
+                "w": 123,
+                "h": 108
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_14": {
+            "frame": {
+                "x": 2768,
+                "y": 461,
+                "w": 127,
+                "h": 105
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 43,
+                "y": 128,
+                "w": 127,
+                "h": 105
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_15": {
+            "frame": {
+                "x": 2895,
+                "y": 461,
+                "w": 130,
+                "h": 105
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 42,
+                "y": 129,
+                "w": 130,
+                "h": 105
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_16": {
+            "frame": {
+                "x": 1678,
+                "y": 461,
+                "w": 136,
+                "h": 107
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 38,
+                "y": 127,
+                "w": 136,
+                "h": 107
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_17": {
+            "frame": {
+                "x": 3885,
+                "y": 342,
+                "w": 141,
+                "h": 109
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 34,
+                "y": 124,
+                "w": 141,
+                "h": 109
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_18": {
+            "frame": {
+                "x": 3147,
+                "y": 342,
+                "w": 143,
+                "h": 110
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 32,
+                "y": 123,
+                "w": 143,
+                "h": 110
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_19": {
+            "frame": {
+                "x": 0,
+                "y": 342,
+                "w": 139,
+                "h": 119
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 36,
+                "y": 114,
+                "w": 139,
+                "h": 119
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_20": {
+            "frame": {
+                "x": 255,
+                "y": 342,
+                "w": 134,
+                "h": 118
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 46,
+                "y": 115,
+                "w": 134,
+                "h": 118
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_21": {
+            "frame": {
+                "x": 2513,
+                "y": 461,
+                "w": 138,
+                "h": 106
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 46,
+                "y": 127,
+                "w": 138,
+                "h": 106
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_22": {
+            "frame": {
+                "x": 3673,
+                "y": 570,
+                "w": 136,
+                "h": 83
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 46,
+                "y": 150,
+                "w": 136,
+                "h": 83
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_23": {
+            "frame": {
+                "x": 189,
+                "y": 753,
+                "w": 134,
+                "h": 70
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 46,
+                "y": 163,
+                "w": 134,
+                "h": 70
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_24": {
+            "frame": {
+                "x": 3335,
+                "y": 672,
+                "w": 134,
+                "h": 71
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 46,
+                "y": 162,
+                "w": 134,
+                "h": 71
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_25": {
+            "frame": {
+                "x": 1846,
+                "y": 672,
+                "w": 134,
+                "h": 73
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 46,
+                "y": 160,
+                "w": 134,
+                "h": 73
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_26": {
+            "frame": {
+                "x": 3067,
+                "y": 672,
+                "w": 134,
+                "h": 72
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 46,
+                "y": 161,
+                "w": 134,
+                "h": 72
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_27": {
+            "frame": {
+                "x": 323,
+                "y": 753,
+                "w": 134,
+                "h": 70
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 46,
+                "y": 163,
+                "w": 134,
+                "h": 70
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_28": {
+            "frame": {
+                "x": 457,
+                "y": 753,
+                "w": 134,
+                "h": 70
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 46,
+                "y": 163,
+                "w": 134,
+                "h": 70
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_29": {
+            "frame": {
+                "x": 591,
+                "y": 753,
+                "w": 134,
+                "h": 70
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 46,
+                "y": 163,
+                "w": 134,
+                "h": 70
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NE_30": {
+            "frame": {
+                "x": 725,
+                "y": 753,
+                "w": 134,
+                "h": 70
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 46,
+                "y": 163,
+                "w": 134,
+                "h": 70
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_01": {
+            "frame": {
+                "x": 625,
+                "y": 0,
+                "w": 56,
+                "h": 193
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 29,
+                "w": 56,
+                "h": 193
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_02": {
+            "frame": {
+                "x": 1410,
+                "y": 0,
+                "w": 92,
+                "h": 163
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 51,
+                "w": 92,
+                "h": 163
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_03": {
+            "frame": {
+                "x": 2921,
+                "y": 205,
+                "w": 112,
+                "h": 123
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 58,
+                "w": 112,
+                "h": 123
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_04": {
+            "frame": {
+                "x": 249,
+                "y": 570,
+                "w": 129,
+                "h": 102
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 60,
+                "y": 60,
+                "w": 129,
+                "h": 102
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_05": {
+            "frame": {
+                "x": 866,
+                "y": 672,
+                "w": 137,
+                "h": 78
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 51,
+                "y": 71,
+                "w": 137,
+                "h": 78
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_06": {
+            "frame": {
+                "x": 1214,
+                "y": 570,
+                "w": 134,
+                "h": 99
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 53,
+                "y": 56,
+                "w": 134,
+                "h": 99
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_07": {
+            "frame": {
+                "x": 1910,
+                "y": 205,
+                "w": 125,
+                "h": 129
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 61,
+                "y": 53,
+                "w": 125,
+                "h": 129
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_08": {
+            "frame": {
+                "x": 2337,
+                "y": 0,
+                "w": 111,
+                "h": 153
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 74,
+                "y": 58,
+                "w": 111,
+                "h": 153
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_09": {
+            "frame": {
+                "x": 1813,
+                "y": 0,
+                "w": 106,
+                "h": 158
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 80,
+                "y": 69,
+                "w": 106,
+                "h": 158
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_10": {
+            "frame": {
+                "x": 3630,
+                "y": 0,
+                "w": 109,
+                "h": 142
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 79,
+                "y": 88,
+                "w": 109,
+                "h": 142
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_11": {
+            "frame": {
+                "x": 2162,
+                "y": 205,
+                "w": 112,
+                "h": 127
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 105,
+                "w": 112,
+                "h": 127
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_12": {
+            "frame": {
+                "x": 884,
+                "y": 342,
+                "w": 116,
+                "h": 116
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 77,
+                "y": 117,
+                "w": 116,
+                "h": 116
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_13": {
+            "frame": {
+                "x": 2042,
+                "y": 342,
+                "w": 119,
+                "h": 111
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 122,
+                "w": 119,
+                "h": 111
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_14": {
+            "frame": {
+                "x": 1814,
+                "y": 461,
+                "w": 122,
+                "h": 107
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 126,
+                "w": 122,
+                "h": 107
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_15": {
+            "frame": {
+                "x": 1082,
+                "y": 461,
+                "w": 124,
+                "h": 108
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 126,
+                "w": 124,
+                "h": 108
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_16": {
+            "frame": {
+                "x": 2161,
+                "y": 342,
+                "w": 126,
+                "h": 111
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 123,
+                "w": 126,
+                "h": 111
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_17": {
+            "frame": {
+                "x": 1605,
+                "y": 342,
+                "w": 132,
+                "h": 114
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 74,
+                "y": 119,
+                "w": 132,
+                "h": 114
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_18": {
+            "frame": {
+                "x": 389,
+                "y": 342,
+                "w": 137,
+                "h": 117
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 74,
+                "y": 116,
+                "w": 137,
+                "h": 117
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_19": {
+            "frame": {
+                "x": 2274,
+                "y": 205,
+                "w": 139,
+                "h": 127
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 74,
+                "y": 106,
+                "w": 139,
+                "h": 127
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_20": {
+            "frame": {
+                "x": 2622,
+                "y": 205,
+                "w": 153,
+                "h": 124
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 62,
+                "y": 108,
+                "w": 153,
+                "h": 124
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_21": {
+            "frame": {
+                "x": 3025,
+                "y": 461,
+                "w": 172,
+                "h": 105
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 45,
+                "y": 128,
+                "w": 172,
+                "h": 105
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_22": {
+            "frame": {
+                "x": 0,
+                "y": 672,
+                "w": 184,
+                "h": 81
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 33,
+                "y": 152,
+                "w": 184,
+                "h": 81
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_23": {
+            "frame": {
+                "x": 1558,
+                "y": 753,
+                "w": 189,
+                "h": 69
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 29,
+                "y": 164,
+                "w": 189,
+                "h": 69
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_24": {
+            "frame": {
+                "x": 859,
+                "y": 753,
+                "w": 189,
+                "h": 70
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 29,
+                "y": 163,
+                "w": 189,
+                "h": 70
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_25": {
+            "frame": {
+                "x": 3469,
+                "y": 672,
+                "w": 189,
+                "h": 71
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 30,
+                "y": 162,
+                "w": 189,
+                "h": 71
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_26": {
+            "frame": {
+                "x": 1048,
+                "y": 753,
+                "w": 187,
+                "h": 70
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 30,
+                "y": 163,
+                "w": 187,
+                "h": 70
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_27": {
+            "frame": {
+                "x": 1747,
+                "y": 753,
+                "w": 188,
+                "h": 69
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 29,
+                "y": 164,
+                "w": 188,
+                "h": 69
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_28": {
+            "frame": {
+                "x": 1935,
+                "y": 753,
+                "w": 189,
+                "h": 69
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 29,
+                "y": 164,
+                "w": 189,
+                "h": 69
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_29": {
+            "frame": {
+                "x": 2124,
+                "y": 753,
+                "w": 189,
+                "h": 69
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 29,
+                "y": 164,
+                "w": 189,
+                "h": 69
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_N_30": {
+            "frame": {
+                "x": 2313,
+                "y": 753,
+                "w": 189,
+                "h": 69
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 29,
+                "y": 164,
+                "w": 189,
+                "h": 69
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_01": {
+            "frame": {
+                "x": 398,
+                "y": 0,
+                "w": 57,
+                "h": 195
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 101,
+                "y": 30,
+                "w": 57,
+                "h": 195
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_02": {
+            "frame": {
+                "x": 850,
+                "y": 0,
+                "w": 111,
+                "h": 180
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 41,
+                "w": 111,
+                "h": 180
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_03": {
+            "frame": {
+                "x": 244,
+                "y": 205,
+                "w": 158,
+                "h": 135
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 51,
+                "w": 158,
+                "h": 135
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_04": {
+            "frame": {
+                "x": 2287,
+                "y": 342,
+                "w": 191,
+                "h": 111
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 48,
+                "y": 59,
+                "w": 191,
+                "h": 111
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_05": {
+            "frame": {
+                "x": 3468,
+                "y": 570,
+                "w": 205,
+                "h": 84
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 35,
+                "y": 71,
+                "w": 205,
+                "h": 84
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_06": {
+            "frame": {
+                "x": 3809,
+                "y": 570,
+                "w": 200,
+                "h": 82
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 40,
+                "y": 72,
+                "w": 200,
+                "h": 82
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_07": {
+            "frame": {
+                "x": 1302,
+                "y": 342,
+                "w": 175,
+                "h": 115
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 60,
+                "y": 66,
+                "w": 175,
+                "h": 115
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_08": {
+            "frame": {
+                "x": 3892,
+                "y": 0,
+                "w": 145,
+                "h": 138
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 66,
+                "w": 145,
+                "h": 138
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_09": {
+            "frame": {
+                "x": 3407,
+                "y": 0,
+                "w": 114,
+                "h": 143
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 108,
+                "y": 73,
+                "w": 114,
+                "h": 143
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_10": {
+            "frame": {
+                "x": 1115,
+                "y": 205,
+                "w": 94,
+                "h": 131
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 128,
+                "y": 87,
+                "w": 94,
+                "h": 131
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_11": {
+            "frame": {
+                "x": 526,
+                "y": 342,
+                "w": 93,
+                "h": 117
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 130,
+                "y": 102,
+                "w": 93,
+                "h": 117
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_12": {
+            "frame": {
+                "x": 1949,
+                "y": 342,
+                "w": 93,
+                "h": 112
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 131,
+                "y": 108,
+                "w": 93,
+                "h": 112
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_13": {
+            "frame": {
+                "x": 0,
+                "y": 461,
+                "w": 94,
+                "h": 109
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 131,
+                "y": 111,
+                "w": 94,
+                "h": 109
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_14": {
+            "frame": {
+                "x": 1206,
+                "y": 461,
+                "w": 97,
+                "h": 108
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 132,
+                "y": 113,
+                "w": 97,
+                "h": 108
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_15": {
+            "frame": {
+                "x": 94,
+                "y": 461,
+                "w": 99,
+                "h": 109
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 131,
+                "y": 112,
+                "w": 99,
+                "h": 109
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_16": {
+            "frame": {
+                "x": 2478,
+                "y": 342,
+                "w": 94,
+                "h": 111
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 132,
+                "y": 110,
+                "w": 94,
+                "h": 111
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_17": {
+            "frame": {
+                "x": 1737,
+                "y": 342,
+                "w": 95,
+                "h": 113
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 132,
+                "y": 107,
+                "w": 95,
+                "h": 113
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_18": {
+            "frame": {
+                "x": 1000,
+                "y": 342,
+                "w": 96,
+                "h": 116
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 132,
+                "y": 104,
+                "w": 96,
+                "h": 116
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_19": {
+            "frame": {
+                "x": 2524,
+                "y": 205,
+                "w": 98,
+                "h": 125
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 131,
+                "y": 98,
+                "w": 98,
+                "h": 125
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_20": {
+            "frame": {
+                "x": 3528,
+                "y": 205,
+                "w": 128,
+                "h": 120
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 101,
+                "y": 106,
+                "w": 128,
+                "h": 120
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_21": {
+            "frame": {
+                "x": 1924,
+                "y": 570,
+                "w": 164,
+                "h": 96
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 65,
+                "y": 133,
+                "w": 164,
+                "h": 96
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_22": {
+            "frame": {
+                "x": 2881,
+                "y": 753,
+                "w": 194,
+                "h": 67
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 35,
+                "y": 163,
+                "w": 194,
+                "h": 67
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_23": {
+            "frame": {
+                "x": 3219,
+                "y": 823,
+                "w": 208,
+                "h": 54
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 21,
+                "y": 177,
+                "w": 208,
+                "h": 54
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_24": {
+            "frame": {
+                "x": 2602,
+                "y": 823,
+                "w": 206,
+                "h": 55
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 23,
+                "y": 175,
+                "w": 206,
+                "h": 55
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_25": {
+            "frame": {
+                "x": 2808,
+                "y": 823,
+                "w": 204,
+                "h": 55
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 25,
+                "y": 174,
+                "w": 204,
+                "h": 55
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_26": {
+            "frame": {
+                "x": 3427,
+                "y": 823,
+                "w": 206,
+                "h": 54
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 23,
+                "y": 175,
+                "w": 206,
+                "h": 54
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_27": {
+            "frame": {
+                "x": 3012,
+                "y": 823,
+                "w": 207,
+                "h": 55
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 22,
+                "y": 176,
+                "w": 207,
+                "h": 55
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_28": {
+            "frame": {
+                "x": 3633,
+                "y": 823,
+                "w": 208,
+                "h": 54
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 21,
+                "y": 177,
+                "w": 208,
+                "h": 54
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_29": {
+            "frame": {
+                "x": 3841,
+                "y": 823,
+                "w": 208,
+                "h": 54
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 21,
+                "y": 177,
+                "w": 208,
+                "h": 54
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_NW_30": {
+            "frame": {
+                "x": 0,
+                "y": 886,
+                "w": 208,
+                "h": 54
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 21,
+                "y": 177,
+                "w": 208,
+                "h": 54
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_01": {
+            "frame": {
+                "x": 289,
+                "y": 0,
+                "w": 52,
+                "h": 196
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 102,
+                "y": 30,
+                "w": 52,
+                "h": 196
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_02": {
+            "frame": {
+                "x": 183,
+                "y": 0,
+                "w": 106,
+                "h": 197
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 105,
+                "y": 27,
+                "w": 106,
+                "h": 197
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_03": {
+            "frame": {
+                "x": 2753,
+                "y": 0,
+                "w": 153,
+                "h": 148
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 46,
+                "w": 153,
+                "h": 148
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_04": {
+            "frame": {
+                "x": 1209,
+                "y": 205,
+                "w": 177,
+                "h": 131
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 62,
+                "y": 51,
+                "w": 177,
+                "h": 131
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_05": {
+            "frame": {
+                "x": 1936,
+                "y": 461,
+                "w": 189,
+                "h": 107
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 51,
+                "y": 62,
+                "w": 189,
+                "h": 107
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_06": {
+            "frame": {
+                "x": 184,
+                "y": 672,
+                "w": 192,
+                "h": 81
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 48,
+                "y": 74,
+                "w": 192,
+                "h": 81
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_07": {
+            "frame": {
+                "x": 2355,
+                "y": 570,
+                "w": 175,
+                "h": 95
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 60,
+                "y": 76,
+                "w": 175,
+                "h": 95
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_08": {
+            "frame": {
+                "x": 2775,
+                "y": 205,
+                "w": 146,
+                "h": 124
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 71,
+                "w": 146,
+                "h": 124
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_09": {
+            "frame": {
+                "x": 0,
+                "y": 205,
+                "w": 122,
+                "h": 137
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 101,
+                "y": 70,
+                "w": 122,
+                "h": 137
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_10": {
+            "frame": {
+                "x": 1523,
+                "y": 205,
+                "w": 100,
+                "h": 130
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 123,
+                "y": 78,
+                "w": 100,
+                "h": 130
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_11": {
+            "frame": {
+                "x": 1096,
+                "y": 342,
+                "w": 94,
+                "h": 116
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 130,
+                "y": 92,
+                "w": 94,
+                "h": 116
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_12": {
+            "frame": {
+                "x": 193,
+                "y": 461,
+                "w": 105,
+                "h": 109
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 131,
+                "y": 98,
+                "w": 105,
+                "h": 109
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_13": {
+            "frame": {
+                "x": 298,
+                "y": 461,
+                "w": 117,
+                "h": 109
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 132,
+                "y": 98,
+                "w": 117,
+                "h": 109
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_14": {
+            "frame": {
+                "x": 3290,
+                "y": 342,
+                "w": 123,
+                "h": 110
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 132,
+                "y": 97,
+                "w": 123,
+                "h": 110
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_15": {
+            "frame": {
+                "x": 3413,
+                "y": 342,
+                "w": 123,
+                "h": 110
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 133,
+                "y": 97,
+                "w": 123,
+                "h": 110
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_16": {
+            "frame": {
+                "x": 2572,
+                "y": 342,
+                "w": 121,
+                "h": 111
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 132,
+                "y": 97,
+                "w": 121,
+                "h": 111
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_17": {
+            "frame": {
+                "x": 1832,
+                "y": 342,
+                "w": 117,
+                "h": 113
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 131,
+                "y": 96,
+                "w": 117,
+                "h": 113
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_18": {
+            "frame": {
+                "x": 3656,
+                "y": 205,
+                "w": 106,
+                "h": 120
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 130,
+                "y": 93,
+                "w": 106,
+                "h": 120
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_19": {
+            "frame": {
+                "x": 3140,
+                "y": 205,
+                "w": 118,
+                "h": 122
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 112,
+                "y": 94,
+                "w": 118,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_20": {
+            "frame": {
+                "x": 415,
+                "y": 461,
+                "w": 147,
+                "h": 109
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 110,
+                "w": 147,
+                "h": 109
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_21": {
+            "frame": {
+                "x": 376,
+                "y": 672,
+                "w": 174,
+                "h": 81
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 56,
+                "y": 141,
+                "w": 174,
+                "h": 81
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_22": {
+            "frame": {
+                "x": 0,
+                "y": 823,
+                "w": 194,
+                "h": 63
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 35,
+                "y": 160,
+                "w": 194,
+                "h": 63
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_23": {
+            "frame": {
+                "x": 998,
+                "y": 823,
+                "w": 201,
+                "h": 59
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 28,
+                "y": 178,
+                "w": 201,
+                "h": 59
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_24": {
+            "frame": {
+                "x": 2001,
+                "y": 823,
+                "w": 200,
+                "h": 58
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 29,
+                "y": 177,
+                "w": 200,
+                "h": 58
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_25": {
+            "frame": {
+                "x": 1199,
+                "y": 823,
+                "w": 199,
+                "h": 59
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 30,
+                "y": 174,
+                "w": 199,
+                "h": 59
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_26": {
+            "frame": {
+                "x": 2201,
+                "y": 823,
+                "w": 200,
+                "h": 58
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 29,
+                "y": 176,
+                "w": 200,
+                "h": 58
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_27": {
+            "frame": {
+                "x": 2401,
+                "y": 823,
+                "w": 201,
+                "h": 58
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 28,
+                "y": 178,
+                "w": 201,
+                "h": 58
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_28": {
+            "frame": {
+                "x": 1398,
+                "y": 823,
+                "w": 201,
+                "h": 59
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 28,
+                "y": 178,
+                "w": 201,
+                "h": 59
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_29": {
+            "frame": {
+                "x": 1599,
+                "y": 823,
+                "w": 201,
+                "h": 59
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 28,
+                "y": 178,
+                "w": 201,
+                "h": 59
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_W_30": {
+            "frame": {
+                "x": 1800,
+                "y": 823,
+                "w": 201,
+                "h": 59
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 28,
+                "y": 178,
+                "w": 201,
+                "h": 59
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_01": {
+            "frame": {
+                "x": 511,
+                "y": 0,
+                "w": 57,
+                "h": 194
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 101,
+                "y": 30,
+                "w": 57,
+                "h": 194
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_02": {
+            "frame": {
+                "x": 0,
+                "y": 0,
+                "w": 92,
+                "h": 205
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 89,
+                "y": 17,
+                "w": 92,
+                "h": 205
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_03": {
+            "frame": {
+                "x": 1502,
+                "y": 0,
+                "w": 107,
+                "h": 163
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 38,
+                "w": 107,
+                "h": 163
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_04": {
+            "frame": {
+                "x": 3035,
+                "y": 0,
+                "w": 121,
+                "h": 145
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 47,
+                "w": 121,
+                "h": 145
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_05": {
+            "frame": {
+                "x": 2035,
+                "y": 205,
+                "w": 127,
+                "h": 128
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 52,
+                "w": 127,
+                "h": 128
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_06": {
+            "frame": {
+                "x": 2088,
+                "y": 570,
+                "w": 127,
+                "h": 96
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 68,
+                "w": 127,
+                "h": 96
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_07": {
+            "frame": {
+                "x": 550,
+                "y": 672,
+                "w": 122,
+                "h": 81
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 77,
+                "w": 122,
+                "h": 81
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_08": {
+            "frame": {
+                "x": 1190,
+                "y": 342,
+                "w": 112,
+                "h": 116
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 68,
+                "w": 112,
+                "h": 116
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_09": {
+            "frame": {
+                "x": 517,
+                "y": 205,
+                "w": 109,
+                "h": 134
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 98,
+                "y": 63,
+                "w": 109,
+                "h": 134
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_10": {
+            "frame": {
+                "x": 1004,
+                "y": 205,
+                "w": 111,
+                "h": 132
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 66,
+                "w": 111,
+                "h": 132
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_11": {
+            "frame": {
+                "x": 3762,
+                "y": 205,
+                "w": 114,
+                "h": 120
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 78,
+                "w": 114,
+                "h": 120
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_12": {
+            "frame": {
+                "x": 2693,
+                "y": 342,
+                "w": 118,
+                "h": 111
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 87,
+                "w": 118,
+                "h": 111
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_13": {
+            "frame": {
+                "x": 2125,
+                "y": 461,
+                "w": 123,
+                "h": 107
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 90,
+                "w": 123,
+                "h": 107
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_14": {
+            "frame": {
+                "x": 1303,
+                "y": 461,
+                "w": 128,
+                "h": 108
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 89,
+                "w": 128,
+                "h": 108
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_15": {
+            "frame": {
+                "x": 2811,
+                "y": 342,
+                "w": 131,
+                "h": 111
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 89,
+                "w": 131,
+                "h": 111
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_16": {
+            "frame": {
+                "x": 3536,
+                "y": 342,
+                "w": 136,
+                "h": 110
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 90,
+                "w": 136,
+                "h": 110
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_17": {
+            "frame": {
+                "x": 3408,
+                "y": 461,
+                "w": 141,
+                "h": 104
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 93,
+                "w": 141,
+                "h": 104
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_18": {
+            "frame": {
+                "x": 2248,
+                "y": 461,
+                "w": 143,
+                "h": 107
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 91,
+                "w": 143,
+                "h": 107
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_19": {
+            "frame": {
+                "x": 3549,
+                "y": 461,
+                "w": 140,
+                "h": 104
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 80,
+                "y": 97,
+                "w": 140,
+                "h": 104
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_20": {
+            "frame": {
+                "x": 3209,
+                "y": 570,
+                "w": 134,
+                "h": 86
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 119,
+                "w": 134,
+                "h": 86
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_21": {
+            "frame": {
+                "x": 1980,
+                "y": 672,
+                "w": 138,
+                "h": 73
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 72,
+                "y": 134,
+                "w": 138,
+                "h": 73
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_22": {
+            "frame": {
+                "x": 3075,
+                "y": 753,
+                "w": 136,
+                "h": 66
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 74,
+                "y": 155,
+                "w": 136,
+                "h": 66
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_23": {
+            "frame": {
+                "x": 1176,
+                "y": 672,
+                "w": 134,
+                "h": 74
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 165,
+                "w": 134,
+                "h": 74
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_24": {
+            "frame": {
+                "x": 3201,
+                "y": 672,
+                "w": 134,
+                "h": 72
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 165,
+                "w": 134,
+                "h": 72
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_25": {
+            "frame": {
+                "x": 1235,
+                "y": 753,
+                "w": 134,
+                "h": 70
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 165,
+                "w": 134,
+                "h": 70
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_26": {
+            "frame": {
+                "x": 3658,
+                "y": 672,
+                "w": 134,
+                "h": 71
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 165,
+                "w": 134,
+                "h": 71
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_27": {
+            "frame": {
+                "x": 1310,
+                "y": 672,
+                "w": 134,
+                "h": 74
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 165,
+                "w": 134,
+                "h": 74
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_28": {
+            "frame": {
+                "x": 1444,
+                "y": 672,
+                "w": 134,
+                "h": 74
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 165,
+                "w": 134,
+                "h": 74
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_29": {
+            "frame": {
+                "x": 1578,
+                "y": 672,
+                "w": 134,
+                "h": 74
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 165,
+                "w": 134,
+                "h": 74
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_death_SW_30": {
+            "frame": {
+                "x": 1712,
+                "y": 672,
+                "w": 134,
+                "h": 74
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 165,
+                "w": 134,
+                "h": 74
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        }
+    },
+    "meta": {
+        "app": "https://pixelspritefx.com",
+        "version": "1.0",
+        "image": "death.png",
+        "format": "RGBA8888",
+        "size": {
+            "w": 4057,
+            "h": 940
+        },
+        "scale": "1"
+    }
+}

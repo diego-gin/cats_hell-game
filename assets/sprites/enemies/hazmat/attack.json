@@ -1,0 +1,3695 @@
+{
+    "frames": {
+        "hazmat_attack_S_01": {
+            "frame": {
+                "x": 2181,
+                "y": 333,
+                "w": 107,
+                "h": 135
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 81,
+                "w": 107,
+                "h": 135
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_S_02": {
+            "frame": {
+                "x": 1679,
+                "y": 333,
+                "w": 118,
+                "h": 136
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 74,
+                "y": 80,
+                "w": 118,
+                "h": 136
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_S_03": {
+            "frame": {
+                "x": 2740,
+                "y": 192,
+                "w": 123,
+                "h": 138
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 66,
+                "y": 78,
+                "w": 123,
+                "h": 138
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_S_04": {
+            "frame": {
+                "x": 2628,
+                "y": 0,
+                "w": 115,
+                "h": 142
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 71,
+                "y": 74,
+                "w": 115,
+                "h": 142
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_S_05": {
+            "frame": {
+                "x": 1561,
+                "y": 0,
+                "w": 110,
+                "h": 154
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 74,
+                "y": 62,
+                "w": 110,
+                "h": 154
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_S_06": {
+            "frame": {
+                "x": 55,
+                "y": 0,
+                "w": 91,
+                "h": 187
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 112,
+                "y": 28,
+                "w": 91,
+                "h": 187
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_S_07": {
+            "frame": {
+                "x": 2288,
+                "y": 333,
+                "w": 94,
+                "h": 135
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 112,
+                "y": 86,
+                "w": 94,
+                "h": 135
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_S_08": {
+            "frame": {
+                "x": 2763,
+                "y": 470,
+                "w": 113,
+                "h": 121
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 132,
+                "y": 100,
+                "w": 113,
+                "h": 121
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_S_09": {
+            "frame": {
+                "x": 3369,
+                "y": 470,
+                "w": 143,
+                "h": 120
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 106,
+                "y": 101,
+                "w": 143,
+                "h": 120
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_S_10": {
+            "frame": {
+                "x": 3512,
+                "y": 470,
+                "w": 145,
+                "h": 120
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 105,
+                "y": 101,
+                "w": 145,
+                "h": 120
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_S_11": {
+            "frame": {
+                "x": 2876,
+                "y": 470,
+                "w": 144,
+                "h": 121
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 107,
+                "y": 100,
+                "w": 144,
+                "h": 121
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_S_12": {
+            "frame": {
+                "x": 3020,
+                "y": 470,
+                "w": 138,
+                "h": 121
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 116,
+                "y": 100,
+                "w": 138,
+                "h": 121
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_S_13": {
+            "frame": {
+                "x": 1583,
+                "y": 470,
+                "w": 125,
+                "h": 123
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 131,
+                "y": 98,
+                "w": 125,
+                "h": 123
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_S_14": {
+            "frame": {
+                "x": 672,
+                "y": 470,
+                "w": 109,
+                "h": 126
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 134,
+                "y": 93,
+                "w": 109,
+                "h": 126
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_S_15": {
+            "frame": {
+                "x": 3635,
+                "y": 333,
+                "w": 70,
+                "h": 133
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 135,
+                "y": 85,
+                "w": 70,
+                "h": 133
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_S_16": {
+            "frame": {
+                "x": 1622,
+                "y": 192,
+                "w": 72,
+                "h": 139
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 135,
+                "y": 78,
+                "w": 72,
+                "h": 139
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_S_17": {
+            "frame": {
+                "x": 3359,
+                "y": 0,
+                "w": 86,
+                "h": 141
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 123,
+                "y": 75,
+                "w": 86,
+                "h": 141
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_S_18": {
+            "frame": {
+                "x": 1694,
+                "y": 192,
+                "w": 94,
+                "h": 139
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 109,
+                "y": 76,
+                "w": 94,
+                "h": 139
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_S_19": {
+            "frame": {
+                "x": 0,
+                "y": 333,
+                "w": 94,
+                "h": 137
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 102,
+                "y": 78,
+                "w": 94,
+                "h": 137
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_S_20": {
+            "frame": {
+                "x": 1797,
+                "y": 333,
+                "w": 104,
+                "h": 136
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 80,
+                "w": 104,
+                "h": 136
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_S_21": {
+            "frame": {
+                "x": 2382,
+                "y": 333,
+                "w": 105,
+                "h": 135
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 81,
+                "w": 105,
+                "h": 135
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_S_22": {
+            "frame": {
+                "x": 2487,
+                "y": 333,
+                "w": 107,
+                "h": 135
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 81,
+                "w": 107,
+                "h": 135
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_S_23": {
+            "frame": {
+                "x": 2594,
+                "y": 333,
+                "w": 107,
+                "h": 135
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 81,
+                "w": 107,
+                "h": 135
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SE_01": {
+            "frame": {
+                "x": 3041,
+                "y": 333,
+                "w": 96,
+                "h": 134
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 79,
+                "w": 96,
+                "h": 134
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SE_02": {
+            "frame": {
+                "x": 2701,
+                "y": 333,
+                "w": 104,
+                "h": 135
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 78,
+                "w": 104,
+                "h": 135
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SE_03": {
+            "frame": {
+                "x": 94,
+                "y": 333,
+                "w": 122,
+                "h": 137
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 69,
+                "y": 76,
+                "w": 122,
+                "h": 137
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SE_04": {
+            "frame": {
+                "x": 523,
+                "y": 192,
+                "w": 136,
+                "h": 140
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 61,
+                "y": 73,
+                "w": 136,
+                "h": 140
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SE_05": {
+            "frame": {
+                "x": 2743,
+                "y": 0,
+                "w": 141,
+                "h": 142
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 59,
+                "y": 71,
+                "w": 141,
+                "h": 142
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SE_06": {
+            "frame": {
+                "x": 252,
+                "y": 0,
+                "w": 136,
+                "h": 180
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 69,
+                "y": 34,
+                "w": 136,
+                "h": 180
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SE_07": {
+            "frame": {
+                "x": 3819,
+                "y": 333,
+                "w": 70,
+                "h": 131
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 102,
+                "y": 83,
+                "w": 70,
+                "h": 131
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SE_08": {
+            "frame": {
+                "x": 2104,
+                "y": 470,
+                "w": 166,
+                "h": 122
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 92,
+                "w": 166,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SE_09": {
+            "frame": {
+                "x": 107,
+                "y": 600,
+                "w": 128,
+                "h": 119
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 94,
+                "w": 128,
+                "h": 119
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SE_10": {
+            "frame": {
+                "x": 3657,
+                "y": 470,
+                "w": 128,
+                "h": 120
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 93,
+                "w": 128,
+                "h": 120
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SE_11": {
+            "frame": {
+                "x": 3158,
+                "y": 470,
+                "w": 131,
+                "h": 121
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 93,
+                "w": 131,
+                "h": 121
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SE_12": {
+            "frame": {
+                "x": 2270,
+                "y": 470,
+                "w": 136,
+                "h": 122
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 92,
+                "w": 136,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SE_13": {
+            "frame": {
+                "x": 1708,
+                "y": 470,
+                "w": 144,
+                "h": 123
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 91,
+                "w": 144,
+                "h": 123
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SE_14": {
+            "frame": {
+                "x": 131,
+                "y": 470,
+                "w": 167,
+                "h": 129
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 85,
+                "w": 167,
+                "h": 129
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SE_15": {
+            "frame": {
+                "x": 2339,
+                "y": 0,
+                "w": 132,
+                "h": 143
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 70,
+                "w": 132,
+                "h": 143
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SE_16": {
+            "frame": {
+                "x": 3445,
+                "y": 0,
+                "w": 113,
+                "h": 141
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 102,
+                "y": 72,
+                "w": 113,
+                "h": 141
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SE_17": {
+            "frame": {
+                "x": 2884,
+                "y": 0,
+                "w": 81,
+                "h": 142
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 116,
+                "y": 71,
+                "w": 81,
+                "h": 142
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SE_18": {
+            "frame": {
+                "x": 3558,
+                "y": 0,
+                "w": 80,
+                "h": 141
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 112,
+                "y": 73,
+                "w": 80,
+                "h": 141
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SE_19": {
+            "frame": {
+                "x": 1788,
+                "y": 192,
+                "w": 93,
+                "h": 139
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 75,
+                "w": 93,
+                "h": 139
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SE_20": {
+            "frame": {
+                "x": 216,
+                "y": 333,
+                "w": 99,
+                "h": 137
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 77,
+                "w": 99,
+                "h": 137
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SE_21": {
+            "frame": {
+                "x": 3137,
+                "y": 333,
+                "w": 99,
+                "h": 134
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 79,
+                "w": 99,
+                "h": 134
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SE_22": {
+            "frame": {
+                "x": 3236,
+                "y": 333,
+                "w": 98,
+                "h": 134
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 79,
+                "w": 98,
+                "h": 134
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SE_23": {
+            "frame": {
+                "x": 3334,
+                "y": 333,
+                "w": 97,
+                "h": 134
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 79,
+                "w": 97,
+                "h": 134
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_E_01": {
+            "frame": {
+                "x": 315,
+                "y": 333,
+                "w": 65,
+                "h": 137
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 78,
+                "w": 65,
+                "h": 137
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_E_02": {
+            "frame": {
+                "x": 2863,
+                "y": 192,
+                "w": 67,
+                "h": 138
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 89,
+                "y": 77,
+                "w": 67,
+                "h": 138
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_E_03": {
+            "frame": {
+                "x": 659,
+                "y": 192,
+                "w": 78,
+                "h": 140
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 76,
+                "w": 78,
+                "h": 140
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_E_04": {
+            "frame": {
+                "x": 3638,
+                "y": 0,
+                "w": 96,
+                "h": 141
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 74,
+                "w": 96,
+                "h": 141
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_E_05": {
+            "frame": {
+                "x": 2965,
+                "y": 0,
+                "w": 108,
+                "h": 142
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 71,
+                "y": 73,
+                "w": 108,
+                "h": 142
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_E_06": {
+            "frame": {
+                "x": 692,
+                "y": 0,
+                "w": 106,
+                "h": 168
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 59,
+                "y": 44,
+                "w": 106,
+                "h": 168
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_E_07": {
+            "frame": {
+                "x": 2805,
+                "y": 333,
+                "w": 130,
+                "h": 135
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 73,
+                "y": 73,
+                "w": 130,
+                "h": 135
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_E_08": {
+            "frame": {
+                "x": 235,
+                "y": 600,
+                "w": 130,
+                "h": 119
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 53,
+                "y": 90,
+                "w": 130,
+                "h": 119
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_E_09": {
+            "frame": {
+                "x": 1680,
+                "y": 600,
+                "w": 110,
+                "h": 116
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 54,
+                "y": 93,
+                "w": 110,
+                "h": 116
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_E_10": {
+            "frame": {
+                "x": 1322,
+                "y": 600,
+                "w": 111,
+                "h": 117
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 53,
+                "y": 92,
+                "w": 111,
+                "h": 117
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_E_11": {
+            "frame": {
+                "x": 825,
+                "y": 600,
+                "w": 110,
+                "h": 118
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 54,
+                "y": 91,
+                "w": 110,
+                "h": 118
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_E_12": {
+            "frame": {
+                "x": 935,
+                "y": 600,
+                "w": 110,
+                "h": 118
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 54,
+                "y": 91,
+                "w": 110,
+                "h": 118
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_E_13": {
+            "frame": {
+                "x": 3785,
+                "y": 470,
+                "w": 109,
+                "h": 120
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 54,
+                "y": 89,
+                "w": 109,
+                "h": 120
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_E_14": {
+            "frame": {
+                "x": 0,
+                "y": 470,
+                "w": 131,
+                "h": 130
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 55,
+                "y": 79,
+                "w": 131,
+                "h": 130
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_E_15": {
+            "frame": {
+                "x": 1671,
+                "y": 0,
+                "w": 125,
+                "h": 154
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 63,
+                "y": 56,
+                "w": 125,
+                "h": 154
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_E_16": {
+            "frame": {
+                "x": 737,
+                "y": 192,
+                "w": 113,
+                "h": 140
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 74,
+                "y": 71,
+                "w": 113,
+                "h": 140
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_E_17": {
+            "frame": {
+                "x": 3734,
+                "y": 0,
+                "w": 95,
+                "h": 141
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 89,
+                "y": 70,
+                "w": 95,
+                "h": 141
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_E_18": {
+            "frame": {
+                "x": 850,
+                "y": 192,
+                "w": 82,
+                "h": 140
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 72,
+                "w": 82,
+                "h": 140
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_E_19": {
+            "frame": {
+                "x": 1881,
+                "y": 192,
+                "w": 63,
+                "h": 139
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 98,
+                "y": 75,
+                "w": 63,
+                "h": 139
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_E_20": {
+            "frame": {
+                "x": 2930,
+                "y": 192,
+                "w": 65,
+                "h": 138
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 77,
+                "w": 65,
+                "h": 138
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_E_21": {
+            "frame": {
+                "x": 380,
+                "y": 333,
+                "w": 68,
+                "h": 137
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 78,
+                "w": 68,
+                "h": 137
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_E_22": {
+            "frame": {
+                "x": 448,
+                "y": 333,
+                "w": 68,
+                "h": 137
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 78,
+                "w": 68,
+                "h": 137
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_E_23": {
+            "frame": {
+                "x": 516,
+                "y": 333,
+                "w": 66,
+                "h": 137
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 78,
+                "w": 66,
+                "h": 137
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NE_01": {
+            "frame": {
+                "x": 2995,
+                "y": 192,
+                "w": 82,
+                "h": 138
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 80,
+                "w": 82,
+                "h": 138
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NE_02": {
+            "frame": {
+                "x": 1944,
+                "y": 192,
+                "w": 82,
+                "h": 139
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 79,
+                "w": 82,
+                "h": 139
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NE_03": {
+            "frame": {
+                "x": 932,
+                "y": 192,
+                "w": 79,
+                "h": 140
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 78,
+                "w": 79,
+                "h": 140
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NE_04": {
+            "frame": {
+                "x": 3829,
+                "y": 0,
+                "w": 74,
+                "h": 141
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 77,
+                "w": 74,
+                "h": 141
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NE_05": {
+            "frame": {
+                "x": 3903,
+                "y": 0,
+                "w": 61,
+                "h": 141
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 77,
+                "w": 61,
+                "h": 141
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NE_06": {
+            "frame": {
+                "x": 1358,
+                "y": 0,
+                "w": 55,
+                "h": 159
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 52,
+                "w": 55,
+                "h": 159
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NE_07": {
+            "frame": {
+                "x": 1413,
+                "y": 0,
+                "w": 148,
+                "h": 155
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 44,
+                "y": 62,
+                "w": 148,
+                "h": 155
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NE_08": {
+            "frame": {
+                "x": 506,
+                "y": 470,
+                "w": 73,
+                "h": 127
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 64,
+                "y": 93,
+                "w": 73,
+                "h": 127
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NE_09": {
+            "frame": {
+                "x": 2406,
+                "y": 470,
+                "w": 106,
+                "h": 122
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 31,
+                "y": 98,
+                "w": 106,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NE_10": {
+            "frame": {
+                "x": 2512,
+                "y": 470,
+                "w": 108,
+                "h": 122
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 29,
+                "y": 98,
+                "w": 108,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NE_11": {
+            "frame": {
+                "x": 1852,
+                "y": 470,
+                "w": 107,
+                "h": 123
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 30,
+                "y": 97,
+                "w": 107,
+                "h": 123
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NE_12": {
+            "frame": {
+                "x": 906,
+                "y": 470,
+                "w": 103,
+                "h": 124
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 34,
+                "y": 96,
+                "w": 103,
+                "h": 124
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NE_13": {
+            "frame": {
+                "x": 579,
+                "y": 470,
+                "w": 93,
+                "h": 127
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 43,
+                "y": 93,
+                "w": 93,
+                "h": 127
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NE_14": {
+            "frame": {
+                "x": 3964,
+                "y": 0,
+                "w": 80,
+                "h": 141
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 54,
+                "y": 78,
+                "w": 80,
+                "h": 141
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NE_15": {
+            "frame": {
+                "x": 1052,
+                "y": 0,
+                "w": 95,
+                "h": 163
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 42,
+                "y": 53,
+                "w": 95,
+                "h": 163
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NE_16": {
+            "frame": {
+                "x": 582,
+                "y": 333,
+                "w": 106,
+                "h": 137
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 46,
+                "y": 74,
+                "w": 106,
+                "h": 137
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NE_17": {
+            "frame": {
+                "x": 2026,
+                "y": 192,
+                "w": 96,
+                "h": 139
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 61,
+                "y": 73,
+                "w": 96,
+                "h": 139
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NE_18": {
+            "frame": {
+                "x": 1011,
+                "y": 192,
+                "w": 88,
+                "h": 140
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 72,
+                "y": 74,
+                "w": 88,
+                "h": 140
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NE_19": {
+            "frame": {
+                "x": 2122,
+                "y": 192,
+                "w": 91,
+                "h": 139
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 77,
+                "w": 91,
+                "h": 139
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NE_20": {
+            "frame": {
+                "x": 3077,
+                "y": 192,
+                "w": 85,
+                "h": 138
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 79,
+                "w": 85,
+                "h": 138
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NE_21": {
+            "frame": {
+                "x": 3162,
+                "y": 192,
+                "w": 81,
+                "h": 138
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 80,
+                "w": 81,
+                "h": 138
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NE_22": {
+            "frame": {
+                "x": 3243,
+                "y": 192,
+                "w": 80,
+                "h": 138
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 80,
+                "w": 80,
+                "h": 138
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NE_23": {
+            "frame": {
+                "x": 3323,
+                "y": 192,
+                "w": 81,
+                "h": 138
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 80,
+                "w": 81,
+                "h": 138
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_N_01": {
+            "frame": {
+                "x": 688,
+                "y": 333,
+                "w": 107,
+                "h": 137
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 63,
+                "y": 83,
+                "w": 107,
+                "h": 137
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_N_02": {
+            "frame": {
+                "x": 3404,
+                "y": 192,
+                "w": 117,
+                "h": 138
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 64,
+                "y": 82,
+                "w": 117,
+                "h": 138
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_N_03": {
+            "frame": {
+                "x": 2213,
+                "y": 192,
+                "w": 122,
+                "h": 139
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 67,
+                "y": 81,
+                "w": 122,
+                "h": 139
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_N_04": {
+            "frame": {
+                "x": 2335,
+                "y": 192,
+                "w": 113,
+                "h": 139
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 71,
+                "y": 81,
+                "w": 113,
+                "h": 139
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_N_05": {
+            "frame": {
+                "x": 2024,
+                "y": 0,
+                "w": 108,
+                "h": 148
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 72,
+                "y": 72,
+                "w": 108,
+                "h": 148
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_N_06": {
+            "frame": {
+                "x": 962,
+                "y": 0,
+                "w": 90,
+                "h": 165
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 53,
+                "y": 54,
+                "w": 90,
+                "h": 165
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_N_07": {
+            "frame": {
+                "x": 798,
+                "y": 0,
+                "w": 94,
+                "h": 168
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 50,
+                "y": 56,
+                "w": 94,
+                "h": 168
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_N_08": {
+            "frame": {
+                "x": 298,
+                "y": 470,
+                "w": 113,
+                "h": 128
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 11,
+                "y": 101,
+                "w": 113,
+                "h": 128
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_N_09": {
+            "frame": {
+                "x": 2620,
+                "y": 470,
+                "w": 143,
+                "h": 122
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 7,
+                "y": 107,
+                "w": 143,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_N_10": {
+            "frame": {
+                "x": 1959,
+                "y": 470,
+                "w": 145,
+                "h": 123
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 6,
+                "y": 106,
+                "w": 145,
+                "h": 123
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_N_11": {
+            "frame": {
+                "x": 1009,
+                "y": 470,
+                "w": 144,
+                "h": 124
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 5,
+                "y": 105,
+                "w": 144,
+                "h": 124
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_N_12": {
+            "frame": {
+                "x": 1153,
+                "y": 470,
+                "w": 138,
+                "h": 124
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 2,
+                "y": 104,
+                "w": 138,
+                "h": 124
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_N_13": {
+            "frame": {
+                "x": 781,
+                "y": 470,
+                "w": 125,
+                "h": 126
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 102,
+                "w": 125,
+                "h": 126
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_N_14": {
+            "frame": {
+                "x": 3431,
+                "y": 333,
+                "w": 109,
+                "h": 134
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 13,
+                "y": 93,
+                "w": 109,
+                "h": 134
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_N_15": {
+            "frame": {
+                "x": 1147,
+                "y": 0,
+                "w": 70,
+                "h": 161
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 51,
+                "y": 62,
+                "w": 70,
+                "h": 161
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_N_16": {
+            "frame": {
+                "x": 3521,
+                "y": 192,
+                "w": 72,
+                "h": 138
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 49,
+                "y": 80,
+                "w": 72,
+                "h": 138
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_N_17": {
+            "frame": {
+                "x": 795,
+                "y": 333,
+                "w": 85,
+                "h": 137
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 47,
+                "y": 78,
+                "w": 85,
+                "h": 137
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_N_18": {
+            "frame": {
+                "x": 880,
+                "y": 333,
+                "w": 94,
+                "h": 137
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 53,
+                "y": 79,
+                "w": 94,
+                "h": 137
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_N_19": {
+            "frame": {
+                "x": 974,
+                "y": 333,
+                "w": 94,
+                "h": 137
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 60,
+                "y": 80,
+                "w": 94,
+                "h": 137
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_N_20": {
+            "frame": {
+                "x": 1901,
+                "y": 333,
+                "w": 103,
+                "h": 136
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 64,
+                "y": 82,
+                "w": 103,
+                "h": 136
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_N_21": {
+            "frame": {
+                "x": 3593,
+                "y": 192,
+                "w": 105,
+                "h": 138
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 66,
+                "y": 82,
+                "w": 105,
+                "h": 138
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_N_22": {
+            "frame": {
+                "x": 1068,
+                "y": 333,
+                "w": 106,
+                "h": 137
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 65,
+                "y": 83,
+                "w": 106,
+                "h": 137
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_N_23": {
+            "frame": {
+                "x": 1174,
+                "y": 333,
+                "w": 107,
+                "h": 137
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 64,
+                "y": 83,
+                "w": 107,
+                "h": 137
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NW_01": {
+            "frame": {
+                "x": 2004,
+                "y": 333,
+                "w": 96,
+                "h": 136
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 67,
+                "y": 86,
+                "w": 96,
+                "h": 136
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NW_02": {
+            "frame": {
+                "x": 1281,
+                "y": 333,
+                "w": 104,
+                "h": 137
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 68,
+                "y": 85,
+                "w": 104,
+                "h": 137
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NW_03": {
+            "frame": {
+                "x": 2448,
+                "y": 192,
+                "w": 122,
+                "h": 139
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 65,
+                "y": 83,
+                "w": 122,
+                "h": 139
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NW_04": {
+            "frame": {
+                "x": 3073,
+                "y": 0,
+                "w": 136,
+                "h": 142
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 59,
+                "y": 80,
+                "w": 136,
+                "h": 142
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NW_05": {
+            "frame": {
+                "x": 1217,
+                "y": 0,
+                "w": 141,
+                "h": 160
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 56,
+                "y": 62,
+                "w": 141,
+                "h": 160
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NW_06": {
+            "frame": {
+                "x": 388,
+                "y": 0,
+                "w": 136,
+                "h": 176
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 51,
+                "y": 48,
+                "w": 136,
+                "h": 176
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NW_07": {
+            "frame": {
+                "x": 892,
+                "y": 0,
+                "w": 70,
+                "h": 168
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 59,
+                "w": 70,
+                "h": 168
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NW_08": {
+            "frame": {
+                "x": 3894,
+                "y": 470,
+                "w": 166,
+                "h": 120
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 8,
+                "y": 108,
+                "w": 166,
+                "h": 120
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NW_09": {
+            "frame": {
+                "x": 2049,
+                "y": 600,
+                "w": 128,
+                "h": 114
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 52,
+                "y": 114,
+                "w": 128,
+                "h": 114
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NW_10": {
+            "frame": {
+                "x": 1921,
+                "y": 600,
+                "w": 128,
+                "h": 115
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 53,
+                "y": 113,
+                "w": 128,
+                "h": 115
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NW_11": {
+            "frame": {
+                "x": 1790,
+                "y": 600,
+                "w": 131,
+                "h": 116
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 50,
+                "y": 112,
+                "w": 131,
+                "h": 116
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NW_12": {
+            "frame": {
+                "x": 1433,
+                "y": 600,
+                "w": 136,
+                "h": 117
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 44,
+                "y": 111,
+                "w": 136,
+                "h": 117
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NW_13": {
+            "frame": {
+                "x": 365,
+                "y": 600,
+                "w": 143,
+                "h": 119
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 31,
+                "y": 109,
+                "w": 143,
+                "h": 119
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NW_14": {
+            "frame": {
+                "x": 1291,
+                "y": 470,
+                "w": 167,
+                "h": 124
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 5,
+                "y": 103,
+                "w": 167,
+                "h": 124
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NW_15": {
+            "frame": {
+                "x": 2205,
+                "y": 0,
+                "w": 134,
+                "h": 144
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 32,
+                "y": 79,
+                "w": 134,
+                "h": 144
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NW_16": {
+            "frame": {
+                "x": 3705,
+                "y": 333,
+                "w": 114,
+                "h": 133
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 40,
+                "y": 86,
+                "w": 114,
+                "h": 133
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NW_17": {
+            "frame": {
+                "x": 2100,
+                "y": 333,
+                "w": 81,
+                "h": 136
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 59,
+                "y": 82,
+                "w": 81,
+                "h": 136
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NW_18": {
+            "frame": {
+                "x": 3698,
+                "y": 192,
+                "w": 80,
+                "h": 138
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 64,
+                "y": 82,
+                "w": 80,
+                "h": 138
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NW_19": {
+            "frame": {
+                "x": 3778,
+                "y": 192,
+                "w": 93,
+                "h": 138
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 64,
+                "y": 83,
+                "w": 93,
+                "h": 138
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NW_20": {
+            "frame": {
+                "x": 3871,
+                "y": 192,
+                "w": 99,
+                "h": 138
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 66,
+                "y": 84,
+                "w": 99,
+                "h": 138
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NW_21": {
+            "frame": {
+                "x": 1385,
+                "y": 333,
+                "w": 99,
+                "h": 137
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 67,
+                "y": 85,
+                "w": 99,
+                "h": 137
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NW_22": {
+            "frame": {
+                "x": 1484,
+                "y": 333,
+                "w": 98,
+                "h": 137
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 67,
+                "y": 85,
+                "w": 98,
+                "h": 137
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_NW_23": {
+            "frame": {
+                "x": 1582,
+                "y": 333,
+                "w": 97,
+                "h": 137
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 67,
+                "y": 85,
+                "w": 97,
+                "h": 137
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_W_01": {
+            "frame": {
+                "x": 1099,
+                "y": 192,
+                "w": 65,
+                "h": 140
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 100,
+                "y": 86,
+                "w": 65,
+                "h": 140
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_W_02": {
+            "frame": {
+                "x": 0,
+                "y": 192,
+                "w": 68,
+                "h": 141
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 85,
+                "w": 68,
+                "h": 141
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_W_03": {
+            "frame": {
+                "x": 2471,
+                "y": 0,
+                "w": 78,
+                "h": 143
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 83,
+                "w": 78,
+                "h": 143
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_W_04": {
+            "frame": {
+                "x": 1928,
+                "y": 0,
+                "w": 96,
+                "h": 150
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 76,
+                "w": 96,
+                "h": 150
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_W_05": {
+            "frame": {
+                "x": 524,
+                "y": 0,
+                "w": 108,
+                "h": 172
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 77,
+                "y": 54,
+                "w": 108,
+                "h": 172
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_W_06": {
+            "frame": {
+                "x": 146,
+                "y": 0,
+                "w": 106,
+                "h": 187
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 38,
+                "w": 106,
+                "h": 187
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_W_07": {
+            "frame": {
+                "x": 1796,
+                "y": 0,
+                "w": 132,
+                "h": 153
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 51,
+                "y": 69,
+                "w": 132,
+                "h": 153
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_W_08": {
+            "frame": {
+                "x": 2528,
+                "y": 600,
+                "w": 129,
+                "h": 110
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 73,
+                "y": 110,
+                "w": 129,
+                "h": 110
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_W_09": {
+            "frame": {
+                "x": 1045,
+                "y": 600,
+                "w": 111,
+                "h": 118
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 109,
+                "w": 111,
+                "h": 118
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_W_10": {
+            "frame": {
+                "x": 1569,
+                "y": 600,
+                "w": 111,
+                "h": 117
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 108,
+                "w": 111,
+                "h": 117
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_W_11": {
+            "frame": {
+                "x": 2308,
+                "y": 600,
+                "w": 110,
+                "h": 113
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 108,
+                "w": 110,
+                "h": 113
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_W_12": {
+            "frame": {
+                "x": 2418,
+                "y": 600,
+                "w": 110,
+                "h": 111
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 109,
+                "w": 110,
+                "h": 111
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_W_13": {
+            "frame": {
+                "x": 2657,
+                "y": 600,
+                "w": 109,
+                "h": 108
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 111,
+                "w": 109,
+                "h": 108
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_W_14": {
+            "frame": {
+                "x": 2177,
+                "y": 600,
+                "w": 131,
+                "h": 114
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 70,
+                "y": 105,
+                "w": 131,
+                "h": 114
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_W_15": {
+            "frame": {
+                "x": 1458,
+                "y": 470,
+                "w": 125,
+                "h": 124
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 68,
+                "y": 94,
+                "w": 125,
+                "h": 124
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_W_16": {
+            "frame": {
+                "x": 3889,
+                "y": 333,
+                "w": 113,
+                "h": 131
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 69,
+                "y": 87,
+                "w": 113,
+                "h": 131
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_W_17": {
+            "frame": {
+                "x": 3540,
+                "y": 333,
+                "w": 95,
+                "h": 134
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 72,
+                "y": 83,
+                "w": 95,
+                "h": 134
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_W_18": {
+            "frame": {
+                "x": 1164,
+                "y": 192,
+                "w": 82,
+                "h": 140
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 77,
+                "y": 83,
+                "w": 82,
+                "h": 140
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_W_19": {
+            "frame": {
+                "x": 68,
+                "y": 192,
+                "w": 63,
+                "h": 141
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 95,
+                "y": 84,
+                "w": 63,
+                "h": 141
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_W_20": {
+            "frame": {
+                "x": 131,
+                "y": 192,
+                "w": 65,
+                "h": 141
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 98,
+                "y": 85,
+                "w": 65,
+                "h": 141
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_W_21": {
+            "frame": {
+                "x": 196,
+                "y": 192,
+                "w": 68,
+                "h": 141
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 85,
+                "w": 68,
+                "h": 141
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_W_22": {
+            "frame": {
+                "x": 1246,
+                "y": 192,
+                "w": 68,
+                "h": 140
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 98,
+                "y": 86,
+                "w": 68,
+                "h": 140
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_W_23": {
+            "frame": {
+                "x": 1314,
+                "y": 192,
+                "w": 66,
+                "h": 140
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 86,
+                "w": 66,
+                "h": 140
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SW_01": {
+            "frame": {
+                "x": 2570,
+                "y": 192,
+                "w": 82,
+                "h": 139
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 85,
+                "w": 82,
+                "h": 139
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SW_02": {
+            "frame": {
+                "x": 264,
+                "y": 192,
+                "w": 82,
+                "h": 141
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 83,
+                "w": 82,
+                "h": 141
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SW_03": {
+            "frame": {
+                "x": 2549,
+                "y": 0,
+                "w": 79,
+                "h": 143
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 89,
+                "y": 81,
+                "w": 79,
+                "h": 143
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SW_04": {
+            "frame": {
+                "x": 2132,
+                "y": 0,
+                "w": 73,
+                "h": 147
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 77,
+                "w": 73,
+                "h": 147
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SW_05": {
+            "frame": {
+                "x": 632,
+                "y": 0,
+                "w": 60,
+                "h": 169
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 106,
+                "y": 55,
+                "w": 60,
+                "h": 169
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SW_06": {
+            "frame": {
+                "x": 0,
+                "y": 0,
+                "w": 55,
+                "h": 192
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 116,
+                "y": 29,
+                "w": 55,
+                "h": 192
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SW_07": {
+            "frame": {
+                "x": 3209,
+                "y": 0,
+                "w": 150,
+                "h": 142
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 62,
+                "y": 81,
+                "w": 150,
+                "h": 142
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SW_08": {
+            "frame": {
+                "x": 1156,
+                "y": 600,
+                "w": 73,
+                "h": 118
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 119,
+                "y": 105,
+                "w": 73,
+                "h": 118
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SW_09": {
+            "frame": {
+                "x": 508,
+                "y": 600,
+                "w": 106,
+                "h": 119
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 119,
+                "y": 104,
+                "w": 106,
+                "h": 119
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SW_10": {
+            "frame": {
+                "x": 614,
+                "y": 600,
+                "w": 108,
+                "h": 119
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 119,
+                "y": 104,
+                "w": 108,
+                "h": 119
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SW_11": {
+            "frame": {
+                "x": 0,
+                "y": 600,
+                "w": 107,
+                "h": 120
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 119,
+                "y": 103,
+                "w": 107,
+                "h": 120
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SW_12": {
+            "frame": {
+                "x": 722,
+                "y": 600,
+                "w": 103,
+                "h": 119
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 119,
+                "y": 104,
+                "w": 103,
+                "h": 119
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SW_13": {
+            "frame": {
+                "x": 1229,
+                "y": 600,
+                "w": 93,
+                "h": 118
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 120,
+                "y": 105,
+                "w": 93,
+                "h": 118
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SW_14": {
+            "frame": {
+                "x": 3289,
+                "y": 470,
+                "w": 80,
+                "h": 121
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 122,
+                "y": 101,
+                "w": 80,
+                "h": 121
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SW_15": {
+            "frame": {
+                "x": 411,
+                "y": 470,
+                "w": 95,
+                "h": 128
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 119,
+                "y": 92,
+                "w": 95,
+                "h": 128
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SW_16": {
+            "frame": {
+                "x": 2935,
+                "y": 333,
+                "w": 106,
+                "h": 135
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 104,
+                "y": 84,
+                "w": 106,
+                "h": 135
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SW_17": {
+            "frame": {
+                "x": 3970,
+                "y": 192,
+                "w": 96,
+                "h": 138
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 100,
+                "y": 80,
+                "w": 96,
+                "h": 138
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SW_18": {
+            "frame": {
+                "x": 2652,
+                "y": 192,
+                "w": 88,
+                "h": 139
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 80,
+                "w": 88,
+                "h": 139
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SW_19": {
+            "frame": {
+                "x": 346,
+                "y": 192,
+                "w": 92,
+                "h": 141
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 82,
+                "w": 92,
+                "h": 141
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SW_20": {
+            "frame": {
+                "x": 438,
+                "y": 192,
+                "w": 85,
+                "h": 141
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 89,
+                "y": 83,
+                "w": 85,
+                "h": 141
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SW_21": {
+            "frame": {
+                "x": 1380,
+                "y": 192,
+                "w": 81,
+                "h": 140
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 84,
+                "w": 81,
+                "h": 140
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SW_22": {
+            "frame": {
+                "x": 1461,
+                "y": 192,
+                "w": 80,
+                "h": 140
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 84,
+                "w": 80,
+                "h": 140
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_attack_SW_23": {
+            "frame": {
+                "x": 1541,
+                "y": 192,
+                "w": 81,
+                "h": 140
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 84,
+                "w": 81,
+                "h": 140
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        }
+    },
+    "meta": {
+        "app": "https://pixelspritefx.com",
+        "version": "1.0",
+        "image": "attack.png",
+        "format": "RGBA8888",
+        "size": {
+            "w": 4066,
+            "h": 720
+        },
+        "scale": "1"
+    }
+}

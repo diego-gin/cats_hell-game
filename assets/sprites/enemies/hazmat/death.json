@@ -1,0 +1,4175 @@
+{
+    "frames": {
+        "hazmat_death_S_01": {
+            "frame": {
+                "x": 409,
+                "y": 0,
+                "w": 50,
+                "h": 120
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 120,
+                "y": 58,
+                "w": 50,
+                "h": 120
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_S_02": {
+            "frame": {
+                "x": 553,
+                "y": 0,
+                "w": 50,
+                "h": 119
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 120,
+                "y": 59,
+                "w": 50,
+                "h": 119
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_S_03": {
+            "frame": {
+                "x": 935,
+                "y": 0,
+                "w": 52,
+                "h": 115
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 118,
+                "y": 63,
+                "w": 52,
+                "h": 115
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_S_04": {
+            "frame": {
+                "x": 1479,
+                "y": 0,
+                "w": 54,
+                "h": 112
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 116,
+                "y": 66,
+                "w": 54,
+                "h": 112
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_S_05": {
+            "frame": {
+                "x": 1851,
+                "y": 0,
+                "w": 55,
+                "h": 110
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 115,
+                "y": 68,
+                "w": 55,
+                "h": 110
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_S_06": {
+            "frame": {
+                "x": 2809,
+                "y": 0,
+                "w": 55,
+                "h": 107
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 115,
+                "y": 71,
+                "w": 55,
+                "h": 107
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_S_07": {
+            "frame": {
+                "x": 3547,
+                "y": 0,
+                "w": 56,
+                "h": 106
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 114,
+                "y": 72,
+                "w": 56,
+                "h": 106
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_S_08": {
+            "frame": {
+                "x": 0,
+                "y": 123,
+                "w": 58,
+                "h": 104
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 113,
+                "y": 74,
+                "w": 58,
+                "h": 104
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_S_09": {
+            "frame": {
+                "x": 58,
+                "y": 123,
+                "w": 56,
+                "h": 104
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 115,
+                "y": 74,
+                "w": 56,
+                "h": 104
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_S_10": {
+            "frame": {
+                "x": 114,
+                "y": 123,
+                "w": 56,
+                "h": 104
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 117,
+                "y": 73,
+                "w": 56,
+                "h": 104
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_S_11": {
+            "frame": {
+                "x": 170,
+                "y": 123,
+                "w": 57,
+                "h": 104
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 116,
+                "y": 73,
+                "w": 57,
+                "h": 104
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_S_12": {
+            "frame": {
+                "x": 227,
+                "y": 123,
+                "w": 55,
+                "h": 104
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 115,
+                "y": 73,
+                "w": 55,
+                "h": 104
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_S_13": {
+            "frame": {
+                "x": 811,
+                "y": 123,
+                "w": 57,
+                "h": 101
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 113,
+                "y": 76,
+                "w": 57,
+                "h": 101
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_S_14": {
+            "frame": {
+                "x": 1593,
+                "y": 123,
+                "w": 63,
+                "h": 92
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 109,
+                "y": 87,
+                "w": 63,
+                "h": 92
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_S_15": {
+            "frame": {
+                "x": 1818,
+                "y": 123,
+                "w": 71,
+                "h": 90
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 104,
+                "y": 90,
+                "w": 71,
+                "h": 90
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_S_16": {
+            "frame": {
+                "x": 1101,
+                "y": 123,
+                "w": 77,
+                "h": 98
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 100,
+                "y": 76,
+                "w": 77,
+                "h": 98
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_S_17": {
+            "frame": {
+                "x": 2831,
+                "y": 123,
+                "w": 80,
+                "h": 83
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 87,
+                "w": 80,
+                "h": 83
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_S_18": {
+            "frame": {
+                "x": 2316,
+                "y": 227,
+                "w": 103,
+                "h": 62
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 73,
+                "y": 108,
+                "w": 103,
+                "h": 62
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_S_19": {
+            "frame": {
+                "x": 1600,
+                "y": 303,
+                "w": 118,
+                "h": 49
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 58,
+                "y": 121,
+                "w": 118,
+                "h": 49
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_S_20": {
+            "frame": {
+                "x": 1818,
+                "y": 303,
+                "w": 118,
+                "h": 48
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 59,
+                "y": 123,
+                "w": 118,
+                "h": 48
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_S_21": {
+            "frame": {
+                "x": 952,
+                "y": 303,
+                "w": 121,
+                "h": 50
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 58,
+                "y": 121,
+                "w": 121,
+                "h": 50
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_S_22": {
+            "frame": {
+                "x": 101,
+                "y": 303,
+                "w": 121,
+                "h": 51
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 58,
+                "y": 126,
+                "w": 121,
+                "h": 51
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_S_23": {
+            "frame": {
+                "x": 2177,
+                "y": 303,
+                "w": 121,
+                "h": 45
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 58,
+                "y": 133,
+                "w": 121,
+                "h": 45
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_S_24": {
+            "frame": {
+                "x": 1073,
+                "y": 303,
+                "w": 121,
+                "h": 50
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 59,
+                "y": 134,
+                "w": 121,
+                "h": 50
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_S_25": {
+            "frame": {
+                "x": 222,
+                "y": 303,
+                "w": 120,
+                "h": 51
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 60,
+                "y": 133,
+                "w": 120,
+                "h": 51
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_S_26": {
+            "frame": {
+                "x": 342,
+                "y": 303,
+                "w": 121,
+                "h": 51
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 59,
+                "y": 132,
+                "w": 121,
+                "h": 51
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SE_01": {
+            "frame": {
+                "x": 459,
+                "y": 0,
+                "w": 51,
+                "h": 120
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 111,
+                "y": 56,
+                "w": 51,
+                "h": 120
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SE_02": {
+            "frame": {
+                "x": 603,
+                "y": 0,
+                "w": 54,
+                "h": 119
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 108,
+                "y": 57,
+                "w": 54,
+                "h": 119
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SE_03": {
+            "frame": {
+                "x": 987,
+                "y": 0,
+                "w": 57,
+                "h": 115
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 105,
+                "y": 61,
+                "w": 57,
+                "h": 115
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SE_04": {
+            "frame": {
+                "x": 1533,
+                "y": 0,
+                "w": 58,
+                "h": 112
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 105,
+                "y": 64,
+                "w": 58,
+                "h": 112
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SE_05": {
+            "frame": {
+                "x": 1906,
+                "y": 0,
+                "w": 58,
+                "h": 110
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 105,
+                "y": 66,
+                "w": 58,
+                "h": 110
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SE_06": {
+            "frame": {
+                "x": 2365,
+                "y": 0,
+                "w": 58,
+                "h": 108
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 105,
+                "y": 68,
+                "w": 58,
+                "h": 108
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SE_07": {
+            "frame": {
+                "x": 3603,
+                "y": 0,
+                "w": 57,
+                "h": 106
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 106,
+                "y": 70,
+                "w": 57,
+                "h": 106
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SE_08": {
+            "frame": {
+                "x": 3828,
+                "y": 0,
+                "w": 57,
+                "h": 105
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 106,
+                "y": 71,
+                "w": 57,
+                "h": 105
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SE_09": {
+            "frame": {
+                "x": 282,
+                "y": 123,
+                "w": 57,
+                "h": 104
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 106,
+                "y": 72,
+                "w": 57,
+                "h": 104
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SE_10": {
+            "frame": {
+                "x": 339,
+                "y": 123,
+                "w": 55,
+                "h": 104
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 108,
+                "y": 72,
+                "w": 55,
+                "h": 104
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SE_11": {
+            "frame": {
+                "x": 3885,
+                "y": 0,
+                "w": 54,
+                "h": 105
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 109,
+                "y": 72,
+                "w": 54,
+                "h": 105
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SE_12": {
+            "frame": {
+                "x": 394,
+                "y": 123,
+                "w": 61,
+                "h": 104
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 102,
+                "y": 73,
+                "w": 61,
+                "h": 104
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SE_13": {
+            "frame": {
+                "x": 1178,
+                "y": 123,
+                "w": 70,
+                "h": 98
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 79,
+                "w": 70,
+                "h": 98
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SE_14": {
+            "frame": {
+                "x": 2505,
+                "y": 123,
+                "w": 88,
+                "h": 84
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 80,
+                "y": 92,
+                "w": 88,
+                "h": 84
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SE_15": {
+            "frame": {
+                "x": 2999,
+                "y": 123,
+                "w": 109,
+                "h": 81
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 63,
+                "y": 92,
+                "w": 109,
+                "h": 81
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SE_16": {
+            "frame": {
+                "x": 2158,
+                "y": 123,
+                "w": 120,
+                "h": 87
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 52,
+                "y": 86,
+                "w": 120,
+                "h": 87
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SE_17": {
+            "frame": {
+                "x": 93,
+                "y": 227,
+                "w": 133,
+                "h": 75
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 36,
+                "y": 98,
+                "w": 133,
+                "h": 75
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SE_18": {
+            "frame": {
+                "x": 3621,
+                "y": 227,
+                "w": 158,
+                "h": 52
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 10,
+                "y": 121,
+                "w": 158,
+                "h": 52
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SE_19": {
+            "frame": {
+                "x": 463,
+                "y": 303,
+                "w": 165,
+                "h": 51
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 2,
+                "y": 122,
+                "w": 165,
+                "h": 51
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SE_20": {
+            "frame": {
+                "x": 1194,
+                "y": 303,
+                "w": 165,
+                "h": 50
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 2,
+                "y": 124,
+                "w": 165,
+                "h": 50
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SE_21": {
+            "frame": {
+                "x": 2298,
+                "y": 303,
+                "w": 165,
+                "h": 44
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 3,
+                "y": 130,
+                "w": 165,
+                "h": 44
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SE_22": {
+            "frame": {
+                "x": 801,
+                "y": 355,
+                "w": 169,
+                "h": 34
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 140,
+                "w": 169,
+                "h": 34
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SE_23": {
+            "frame": {
+                "x": 1479,
+                "y": 355,
+                "w": 171,
+                "h": 29
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 145,
+                "w": 171,
+                "h": 29
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SE_24": {
+            "frame": {
+                "x": 3767,
+                "y": 303,
+                "w": 170,
+                "h": 36
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 1,
+                "y": 145,
+                "w": 170,
+                "h": 36
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SE_25": {
+            "frame": {
+                "x": 0,
+                "y": 355,
+                "w": 171,
+                "h": 36
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 145,
+                "w": 171,
+                "h": 36
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SE_26": {
+            "frame": {
+                "x": 477,
+                "y": 355,
+                "w": 170,
+                "h": 35
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 1,
+                "y": 146,
+                "w": 170,
+                "h": 35
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_E_01": {
+            "frame": {
+                "x": 0,
+                "y": 0,
+                "w": 46,
+                "h": 123
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 105,
+                "y": 55,
+                "w": 46,
+                "h": 123
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_E_02": {
+            "frame": {
+                "x": 175,
+                "y": 0,
+                "w": 45,
+                "h": 121
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 101,
+                "y": 57,
+                "w": 45,
+                "h": 121
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_E_03": {
+            "frame": {
+                "x": 848,
+                "y": 0,
+                "w": 42,
+                "h": 117
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 100,
+                "y": 61,
+                "w": 42,
+                "h": 117
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_E_04": {
+            "frame": {
+                "x": 1044,
+                "y": 0,
+                "w": 41,
+                "h": 115
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 100,
+                "y": 63,
+                "w": 41,
+                "h": 115
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_E_05": {
+            "frame": {
+                "x": 1591,
+                "y": 0,
+                "w": 43,
+                "h": 112
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 100,
+                "y": 66,
+                "w": 43,
+                "h": 112
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_E_06": {
+            "frame": {
+                "x": 1964,
+                "y": 0,
+                "w": 43,
+                "h": 110
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 101,
+                "y": 68,
+                "w": 43,
+                "h": 110
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_E_07": {
+            "frame": {
+                "x": 2162,
+                "y": 0,
+                "w": 46,
+                "h": 109
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 100,
+                "y": 69,
+                "w": 46,
+                "h": 109
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_E_08": {
+            "frame": {
+                "x": 2864,
+                "y": 0,
+                "w": 47,
+                "h": 107
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 100,
+                "y": 71,
+                "w": 47,
+                "h": 107
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_E_09": {
+            "frame": {
+                "x": 2911,
+                "y": 0,
+                "w": 47,
+                "h": 107
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 100,
+                "y": 71,
+                "w": 47,
+                "h": 107
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_E_10": {
+            "frame": {
+                "x": 2958,
+                "y": 0,
+                "w": 47,
+                "h": 107
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 98,
+                "y": 71,
+                "w": 47,
+                "h": 107
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_E_11": {
+            "frame": {
+                "x": 3939,
+                "y": 0,
+                "w": 47,
+                "h": 105
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 73,
+                "w": 47,
+                "h": 105
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_E_12": {
+            "frame": {
+                "x": 678,
+                "y": 123,
+                "w": 51,
+                "h": 102
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 77,
+                "w": 51,
+                "h": 102
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_E_13": {
+            "frame": {
+                "x": 1362,
+                "y": 123,
+                "w": 60,
+                "h": 94
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 80,
+                "y": 85,
+                "w": 60,
+                "h": 94
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_E_14": {
+            "frame": {
+                "x": 3576,
+                "y": 123,
+                "w": 75,
+                "h": 78
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 68,
+                "y": 96,
+                "w": 75,
+                "h": 78
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_E_15": {
+            "frame": {
+                "x": 2593,
+                "y": 123,
+                "w": 92,
+                "h": 84
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 53,
+                "y": 95,
+                "w": 92,
+                "h": 84
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_E_16": {
+            "frame": {
+                "x": 3108,
+                "y": 123,
+                "w": 106,
+                "h": 81
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 42,
+                "y": 99,
+                "w": 106,
+                "h": 81
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_E_17": {
+            "frame": {
+                "x": 1945,
+                "y": 227,
+                "w": 114,
+                "h": 63
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 26,
+                "y": 118,
+                "w": 114,
+                "h": 63
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_E_18": {
+            "frame": {
+                "x": 2059,
+                "y": 227,
+                "w": 126,
+                "h": 63
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 12,
+                "y": 120,
+                "w": 126,
+                "h": 63
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_E_19": {
+            "frame": {
+                "x": 2185,
+                "y": 227,
+                "w": 131,
+                "h": 63
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 7,
+                "y": 121,
+                "w": 131,
+                "h": 63
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_E_20": {
+            "frame": {
+                "x": 1692,
+                "y": 227,
+                "w": 132,
+                "h": 65
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 8,
+                "y": 124,
+                "w": 132,
+                "h": 65
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_E_21": {
+            "frame": {
+                "x": 3301,
+                "y": 227,
+                "w": 133,
+                "h": 55
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 9,
+                "y": 129,
+                "w": 133,
+                "h": 55
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_E_22": {
+            "frame": {
+                "x": 1936,
+                "y": 303,
+                "w": 141,
+                "h": 48
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 7,
+                "y": 137,
+                "w": 141,
+                "h": 48
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_E_23": {
+            "frame": {
+                "x": 2995,
+                "y": 303,
+                "w": 151,
+                "h": 39
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 5,
+                "y": 148,
+                "w": 151,
+                "h": 39
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_E_24": {
+            "frame": {
+                "x": 3146,
+                "y": 303,
+                "w": 155,
+                "h": 39
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 4,
+                "y": 149,
+                "w": 155,
+                "h": 39
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_E_25": {
+            "frame": {
+                "x": 3301,
+                "y": 303,
+                "w": 155,
+                "h": 39
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 4,
+                "y": 149,
+                "w": 155,
+                "h": 39
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_E_26": {
+            "frame": {
+                "x": 3456,
+                "y": 303,
+                "w": 156,
+                "h": 38
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 3,
+                "y": 149,
+                "w": 156,
+                "h": 38
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NE_01": {
+            "frame": {
+                "x": 46,
+                "y": 0,
+                "w": 42,
+                "h": 123
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 57,
+                "w": 42,
+                "h": 123
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NE_02": {
+            "frame": {
+                "x": 510,
+                "y": 0,
+                "w": 43,
+                "h": 120
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 60,
+                "w": 43,
+                "h": 120
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NE_03": {
+            "frame": {
+                "x": 890,
+                "y": 0,
+                "w": 45,
+                "h": 117
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 63,
+                "w": 45,
+                "h": 117
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NE_04": {
+            "frame": {
+                "x": 1085,
+                "y": 0,
+                "w": 48,
+                "h": 115
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 65,
+                "w": 48,
+                "h": 115
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NE_05": {
+            "frame": {
+                "x": 1331,
+                "y": 0,
+                "w": 51,
+                "h": 113
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 67,
+                "w": 51,
+                "h": 113
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NE_06": {
+            "frame": {
+                "x": 1743,
+                "y": 0,
+                "w": 53,
+                "h": 111
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 69,
+                "w": 53,
+                "h": 111
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NE_07": {
+            "frame": {
+                "x": 2208,
+                "y": 0,
+                "w": 55,
+                "h": 109
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 71,
+                "w": 55,
+                "h": 109
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NE_08": {
+            "frame": {
+                "x": 2423,
+                "y": 0,
+                "w": 56,
+                "h": 108
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 72,
+                "w": 56,
+                "h": 108
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NE_09": {
+            "frame": {
+                "x": 2479,
+                "y": 0,
+                "w": 58,
+                "h": 108
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 72,
+                "w": 58,
+                "h": 108
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NE_10": {
+            "frame": {
+                "x": 3986,
+                "y": 0,
+                "w": 57,
+                "h": 105
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 74,
+                "w": 57,
+                "h": 105
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NE_11": {
+            "frame": {
+                "x": 455,
+                "y": 123,
+                "w": 55,
+                "h": 104
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 76,
+                "w": 55,
+                "h": 104
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NE_12": {
+            "frame": {
+                "x": 985,
+                "y": 123,
+                "w": 56,
+                "h": 99
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 81,
+                "w": 56,
+                "h": 99
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NE_13": {
+            "frame": {
+                "x": 1889,
+                "y": 123,
+                "w": 57,
+                "h": 89
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 91,
+                "w": 57,
+                "h": 89
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NE_14": {
+            "frame": {
+                "x": 3651,
+                "y": 123,
+                "w": 59,
+                "h": 78
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 79,
+                "y": 97,
+                "w": 59,
+                "h": 78
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NE_15": {
+            "frame": {
+                "x": 2093,
+                "y": 123,
+                "w": 65,
+                "h": 88
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 98,
+                "w": 65,
+                "h": 88
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NE_16": {
+            "frame": {
+                "x": 3922,
+                "y": 123,
+                "w": 82,
+                "h": 76
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 63,
+                "y": 111,
+                "w": 82,
+                "h": 76
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NE_17": {
+            "frame": {
+                "x": 1256,
+                "y": 227,
+                "w": 87,
+                "h": 70
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 55,
+                "y": 119,
+                "w": 87,
+                "h": 70
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NE_18": {
+            "frame": {
+                "x": 226,
+                "y": 227,
+                "w": 91,
+                "h": 75
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 50,
+                "y": 119,
+                "w": 91,
+                "h": 75
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NE_19": {
+            "frame": {
+                "x": 0,
+                "y": 227,
+                "w": 93,
+                "h": 76
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 48,
+                "y": 120,
+                "w": 93,
+                "h": 76
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NE_20": {
+            "frame": {
+                "x": 3829,
+                "y": 123,
+                "w": 93,
+                "h": 77
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 48,
+                "y": 123,
+                "w": 93,
+                "h": 77
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NE_21": {
+            "frame": {
+                "x": 1343,
+                "y": 227,
+                "w": 94,
+                "h": 67
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 49,
+                "y": 127,
+                "w": 94,
+                "h": 67
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NE_22": {
+            "frame": {
+                "x": 2676,
+                "y": 227,
+                "w": 97,
+                "h": 61
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 49,
+                "y": 134,
+                "w": 97,
+                "h": 61
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NE_23": {
+            "frame": {
+                "x": 3779,
+                "y": 227,
+                "w": 100,
+                "h": 52
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 49,
+                "y": 147,
+                "w": 100,
+                "h": 52
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NE_24": {
+            "frame": {
+                "x": 628,
+                "y": 303,
+                "w": 101,
+                "h": 51
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 49,
+                "y": 150,
+                "w": 101,
+                "h": 51
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NE_25": {
+            "frame": {
+                "x": 1718,
+                "y": 303,
+                "w": 100,
+                "h": 49
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 50,
+                "y": 151,
+                "w": 100,
+                "h": 49
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NE_26": {
+            "frame": {
+                "x": 2077,
+                "y": 303,
+                "w": 100,
+                "h": 48
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 50,
+                "y": 151,
+                "w": 100,
+                "h": 48
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_N_01": {
+            "frame": {
+                "x": 220,
+                "y": 0,
+                "w": 50,
+                "h": 121
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 60,
+                "w": 50,
+                "h": 121
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_N_02": {
+            "frame": {
+                "x": 657,
+                "y": 0,
+                "w": 50,
+                "h": 118
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 63,
+                "w": 50,
+                "h": 118
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_N_03": {
+            "frame": {
+                "x": 1133,
+                "y": 0,
+                "w": 52,
+                "h": 115
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 66,
+                "w": 52,
+                "h": 115
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_N_04": {
+            "frame": {
+                "x": 1382,
+                "y": 0,
+                "w": 54,
+                "h": 113
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 68,
+                "w": 54,
+                "h": 113
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_N_05": {
+            "frame": {
+                "x": 1796,
+                "y": 0,
+                "w": 55,
+                "h": 111
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 70,
+                "w": 55,
+                "h": 111
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_N_06": {
+            "frame": {
+                "x": 2263,
+                "y": 0,
+                "w": 55,
+                "h": 109
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 72,
+                "w": 55,
+                "h": 109
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_N_07": {
+            "frame": {
+                "x": 2537,
+                "y": 0,
+                "w": 56,
+                "h": 108
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 73,
+                "w": 56,
+                "h": 108
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_N_08": {
+            "frame": {
+                "x": 3005,
+                "y": 0,
+                "w": 58,
+                "h": 107
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 74,
+                "w": 58,
+                "h": 107
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_N_09": {
+            "frame": {
+                "x": 3660,
+                "y": 0,
+                "w": 56,
+                "h": 106
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 75,
+                "w": 56,
+                "h": 106
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_N_10": {
+            "frame": {
+                "x": 510,
+                "y": 123,
+                "w": 56,
+                "h": 104
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 76,
+                "w": 56,
+                "h": 104
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_N_11": {
+            "frame": {
+                "x": 868,
+                "y": 123,
+                "w": 56,
+                "h": 101
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 79,
+                "w": 56,
+                "h": 101
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_N_12": {
+            "frame": {
+                "x": 1248,
+                "y": 123,
+                "w": 55,
+                "h": 95
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 84,
+                "w": 55,
+                "h": 95
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_N_13": {
+            "frame": {
+                "x": 2685,
+                "y": 123,
+                "w": 57,
+                "h": 84
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 95,
+                "w": 57,
+                "h": 84
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_N_14": {
+            "frame": {
+                "x": 3513,
+                "y": 123,
+                "w": 63,
+                "h": 79
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 99,
+                "w": 63,
+                "h": 79
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_N_15": {
+            "frame": {
+                "x": 1946,
+                "y": 123,
+                "w": 72,
+                "h": 89
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 80,
+                "y": 100,
+                "w": 72,
+                "h": 89
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_N_16": {
+            "frame": {
+                "x": 3214,
+                "y": 123,
+                "w": 77,
+                "h": 81
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 79,
+                "y": 109,
+                "w": 77,
+                "h": 81
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_N_17": {
+            "frame": {
+                "x": 317,
+                "y": 227,
+                "w": 80,
+                "h": 75
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 80,
+                "y": 118,
+                "w": 80,
+                "h": 75
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_N_18": {
+            "frame": {
+                "x": 3410,
+                "y": 123,
+                "w": 103,
+                "h": 80
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 80,
+                "y": 117,
+                "w": 103,
+                "h": 80
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_N_19": {
+            "frame": {
+                "x": 3291,
+                "y": 123,
+                "w": 119,
+                "h": 81
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 80,
+                "y": 118,
+                "w": 119,
+                "h": 81
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_N_20": {
+            "frame": {
+                "x": 3710,
+                "y": 123,
+                "w": 119,
+                "h": 78
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 79,
+                "y": 121,
+                "w": 119,
+                "h": 78
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_N_21": {
+            "frame": {
+                "x": 837,
+                "y": 227,
+                "w": 120,
+                "h": 73
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 77,
+                "y": 125,
+                "w": 120,
+                "h": 73
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_N_22": {
+            "frame": {
+                "x": 1824,
+                "y": 227,
+                "w": 121,
+                "h": 65
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 77,
+                "y": 132,
+                "w": 121,
+                "h": 65
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_N_23": {
+            "frame": {
+                "x": 729,
+                "y": 303,
+                "w": 122,
+                "h": 51
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 146,
+                "w": 122,
+                "h": 51
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_N_24": {
+            "frame": {
+                "x": 2753,
+                "y": 303,
+                "w": 121,
+                "h": 41
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 156,
+                "w": 121,
+                "h": 41
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_N_25": {
+            "frame": {
+                "x": 2874,
+                "y": 303,
+                "w": 121,
+                "h": 41
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 156,
+                "w": 121,
+                "h": 41
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_N_26": {
+            "frame": {
+                "x": 2463,
+                "y": 303,
+                "w": 121,
+                "h": 42
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 155,
+                "w": 121,
+                "h": 42
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NW_01": {
+            "frame": {
+                "x": 270,
+                "y": 0,
+                "w": 51,
+                "h": 121
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 63,
+                "w": 51,
+                "h": 121
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NW_02": {
+            "frame": {
+                "x": 707,
+                "y": 0,
+                "w": 54,
+                "h": 118
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 65,
+                "w": 54,
+                "h": 118
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NW_03": {
+            "frame": {
+                "x": 1185,
+                "y": 0,
+                "w": 56,
+                "h": 115
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 68,
+                "w": 56,
+                "h": 115
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NW_04": {
+            "frame": {
+                "x": 1634,
+                "y": 0,
+                "w": 58,
+                "h": 112
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 71,
+                "w": 58,
+                "h": 112
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NW_05": {
+            "frame": {
+                "x": 2007,
+                "y": 0,
+                "w": 58,
+                "h": 110
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 73,
+                "w": 58,
+                "h": 110
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NW_06": {
+            "frame": {
+                "x": 2593,
+                "y": 0,
+                "w": 58,
+                "h": 108
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 75,
+                "w": 58,
+                "h": 108
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NW_07": {
+            "frame": {
+                "x": 3063,
+                "y": 0,
+                "w": 57,
+                "h": 107
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 76,
+                "w": 57,
+                "h": 107
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NW_08": {
+            "frame": {
+                "x": 3120,
+                "y": 0,
+                "w": 57,
+                "h": 107
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 77,
+                "w": 57,
+                "h": 107
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NW_09": {
+            "frame": {
+                "x": 3716,
+                "y": 0,
+                "w": 57,
+                "h": 106
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 78,
+                "w": 57,
+                "h": 106
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NW_10": {
+            "frame": {
+                "x": 3773,
+                "y": 0,
+                "w": 55,
+                "h": 106
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 78,
+                "w": 55,
+                "h": 106
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NW_11": {
+            "frame": {
+                "x": 566,
+                "y": 123,
+                "w": 54,
+                "h": 104
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 80,
+                "w": 54,
+                "h": 104
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NW_12": {
+            "frame": {
+                "x": 924,
+                "y": 123,
+                "w": 61,
+                "h": 100
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 84,
+                "w": 61,
+                "h": 100
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NW_13": {
+            "frame": {
+                "x": 1656,
+                "y": 123,
+                "w": 70,
+                "h": 91
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 93,
+                "w": 70,
+                "h": 91
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NW_14": {
+            "frame": {
+                "x": 2742,
+                "y": 123,
+                "w": 89,
+                "h": 84
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 101,
+                "w": 89,
+                "h": 84
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NW_15": {
+            "frame": {
+                "x": 2278,
+                "y": 123,
+                "w": 108,
+                "h": 87
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 99,
+                "w": 108,
+                "h": 87
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NW_16": {
+            "frame": {
+                "x": 2386,
+                "y": 123,
+                "w": 119,
+                "h": 86
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 101,
+                "w": 119,
+                "h": 86
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NW_17": {
+            "frame": {
+                "x": 957,
+                "y": 227,
+                "w": 133,
+                "h": 72
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 117,
+                "w": 133,
+                "h": 72
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NW_18": {
+            "frame": {
+                "x": 397,
+                "y": 227,
+                "w": 159,
+                "h": 75
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 116,
+                "w": 159,
+                "h": 75
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NW_19": {
+            "frame": {
+                "x": 670,
+                "y": 227,
+                "w": 167,
+                "h": 74
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 89,
+                "y": 117,
+                "w": 167,
+                "h": 74
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NW_20": {
+            "frame": {
+                "x": 1090,
+                "y": 227,
+                "w": 166,
+                "h": 71
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 89,
+                "y": 120,
+                "w": 166,
+                "h": 71
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NW_21": {
+            "frame": {
+                "x": 1437,
+                "y": 227,
+                "w": 164,
+                "h": 66
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 124,
+                "w": 164,
+                "h": 66
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NW_22": {
+            "frame": {
+                "x": 3002,
+                "y": 227,
+                "w": 166,
+                "h": 57
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 132,
+                "w": 166,
+                "h": 57
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NW_23": {
+            "frame": {
+                "x": 2584,
+                "y": 303,
+                "w": 169,
+                "h": 42
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 148,
+                "w": 169,
+                "h": 42
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NW_24": {
+            "frame": {
+                "x": 1138,
+                "y": 355,
+                "w": 171,
+                "h": 31
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 159,
+                "w": 171,
+                "h": 31
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NW_25": {
+            "frame": {
+                "x": 1309,
+                "y": 355,
+                "w": 170,
+                "h": 31
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 159,
+                "w": 170,
+                "h": 31
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_NW_26": {
+            "frame": {
+                "x": 970,
+                "y": 355,
+                "w": 168,
+                "h": 33
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 158,
+                "w": 168,
+                "h": 33
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_W_01": {
+            "frame": {
+                "x": 88,
+                "y": 0,
+                "w": 46,
+                "h": 123
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 105,
+                "y": 63,
+                "w": 46,
+                "h": 123
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_W_02": {
+            "frame": {
+                "x": 321,
+                "y": 0,
+                "w": 45,
+                "h": 121
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 110,
+                "y": 65,
+                "w": 45,
+                "h": 121
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_W_03": {
+            "frame": {
+                "x": 761,
+                "y": 0,
+                "w": 43,
+                "h": 118
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 113,
+                "y": 68,
+                "w": 43,
+                "h": 118
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_W_04": {
+            "frame": {
+                "x": 1241,
+                "y": 0,
+                "w": 42,
+                "h": 115
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 114,
+                "y": 71,
+                "w": 42,
+                "h": 115
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_W_05": {
+            "frame": {
+                "x": 1436,
+                "y": 0,
+                "w": 43,
+                "h": 113
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 113,
+                "y": 73,
+                "w": 43,
+                "h": 113
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_W_06": {
+            "frame": {
+                "x": 2065,
+                "y": 0,
+                "w": 44,
+                "h": 110
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 111,
+                "y": 76,
+                "w": 44,
+                "h": 110
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_W_07": {
+            "frame": {
+                "x": 2318,
+                "y": 0,
+                "w": 47,
+                "h": 109
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 109,
+                "y": 77,
+                "w": 47,
+                "h": 109
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_W_08": {
+            "frame": {
+                "x": 2651,
+                "y": 0,
+                "w": 48,
+                "h": 108
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 108,
+                "y": 78,
+                "w": 48,
+                "h": 108
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_W_09": {
+            "frame": {
+                "x": 3177,
+                "y": 0,
+                "w": 48,
+                "h": 107
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 109,
+                "y": 79,
+                "w": 48,
+                "h": 107
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_W_10": {
+            "frame": {
+                "x": 3225,
+                "y": 0,
+                "w": 47,
+                "h": 107
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 111,
+                "y": 79,
+                "w": 47,
+                "h": 107
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_W_11": {
+            "frame": {
+                "x": 3272,
+                "y": 0,
+                "w": 48,
+                "h": 107
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 112,
+                "y": 79,
+                "w": 48,
+                "h": 107
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_W_12": {
+            "frame": {
+                "x": 4043,
+                "y": 0,
+                "w": 51,
+                "h": 105
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 115,
+                "y": 81,
+                "w": 51,
+                "h": 105
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_W_13": {
+            "frame": {
+                "x": 1041,
+                "y": 123,
+                "w": 60,
+                "h": 99
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 116,
+                "y": 87,
+                "w": 60,
+                "h": 99
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_W_14": {
+            "frame": {
+                "x": 2018,
+                "y": 123,
+                "w": 75,
+                "h": 89
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 113,
+                "y": 99,
+                "w": 75,
+                "h": 89
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_W_15": {
+            "frame": {
+                "x": 1726,
+                "y": 123,
+                "w": 92,
+                "h": 91
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 111,
+                "y": 96,
+                "w": 92,
+                "h": 91
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_W_16": {
+            "frame": {
+                "x": 1422,
+                "y": 123,
+                "w": 106,
+                "h": 94
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 108,
+                "y": 88,
+                "w": 106,
+                "h": 94
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_W_17": {
+            "frame": {
+                "x": 556,
+                "y": 227,
+                "w": 114,
+                "h": 75
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 116,
+                "y": 104,
+                "w": 114,
+                "h": 75
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_W_18": {
+            "frame": {
+                "x": 2419,
+                "y": 227,
+                "w": 126,
+                "h": 62
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 118,
+                "y": 117,
+                "w": 126,
+                "h": 62
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_W_19": {
+            "frame": {
+                "x": 2545,
+                "y": 227,
+                "w": 131,
+                "h": 62
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 118,
+                "y": 118,
+                "w": 131,
+                "h": 62
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_W_20": {
+            "frame": {
+                "x": 2773,
+                "y": 227,
+                "w": 132,
+                "h": 61
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 116,
+                "y": 120,
+                "w": 132,
+                "h": 61
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_W_21": {
+            "frame": {
+                "x": 3168,
+                "y": 227,
+                "w": 133,
+                "h": 56
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 114,
+                "y": 125,
+                "w": 133,
+                "h": 56
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_W_22": {
+            "frame": {
+                "x": 1359,
+                "y": 303,
+                "w": 141,
+                "h": 50
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 108,
+                "y": 135,
+                "w": 141,
+                "h": 50
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_W_23": {
+            "frame": {
+                "x": 171,
+                "y": 355,
+                "w": 151,
+                "h": 36
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 100,
+                "y": 150,
+                "w": 151,
+                "h": 36
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_W_24": {
+            "frame": {
+                "x": 647,
+                "y": 355,
+                "w": 154,
+                "h": 35
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 151,
+                "w": 154,
+                "h": 35
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_W_25": {
+            "frame": {
+                "x": 322,
+                "y": 355,
+                "w": 155,
+                "h": 36
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 151,
+                "w": 155,
+                "h": 36
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_W_26": {
+            "frame": {
+                "x": 3612,
+                "y": 303,
+                "w": 155,
+                "h": 37
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 150,
+                "w": 155,
+                "h": 37
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SW_01": {
+            "frame": {
+                "x": 134,
+                "y": 0,
+                "w": 41,
+                "h": 123
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 128,
+                "y": 61,
+                "w": 41,
+                "h": 123
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SW_02": {
+            "frame": {
+                "x": 366,
+                "y": 0,
+                "w": 43,
+                "h": 121
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 128,
+                "y": 63,
+                "w": 43,
+                "h": 121
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SW_03": {
+            "frame": {
+                "x": 804,
+                "y": 0,
+                "w": 44,
+                "h": 118
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 127,
+                "y": 66,
+                "w": 44,
+                "h": 118
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SW_04": {
+            "frame": {
+                "x": 1283,
+                "y": 0,
+                "w": 48,
+                "h": 115
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 124,
+                "y": 69,
+                "w": 48,
+                "h": 115
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SW_05": {
+            "frame": {
+                "x": 1692,
+                "y": 0,
+                "w": 51,
+                "h": 112
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 121,
+                "y": 72,
+                "w": 51,
+                "h": 112
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SW_06": {
+            "frame": {
+                "x": 2109,
+                "y": 0,
+                "w": 53,
+                "h": 110
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 119,
+                "y": 74,
+                "w": 53,
+                "h": 110
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SW_07": {
+            "frame": {
+                "x": 2699,
+                "y": 0,
+                "w": 55,
+                "h": 108
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 118,
+                "y": 76,
+                "w": 55,
+                "h": 108
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SW_08": {
+            "frame": {
+                "x": 3320,
+                "y": 0,
+                "w": 56,
+                "h": 107
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 117,
+                "y": 77,
+                "w": 56,
+                "h": 107
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SW_09": {
+            "frame": {
+                "x": 3376,
+                "y": 0,
+                "w": 58,
+                "h": 107
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 116,
+                "y": 77,
+                "w": 58,
+                "h": 107
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SW_10": {
+            "frame": {
+                "x": 3434,
+                "y": 0,
+                "w": 57,
+                "h": 107
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 117,
+                "y": 77,
+                "w": 57,
+                "h": 107
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SW_11": {
+            "frame": {
+                "x": 2754,
+                "y": 0,
+                "w": 55,
+                "h": 108
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 119,
+                "y": 76,
+                "w": 55,
+                "h": 108
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SW_12": {
+            "frame": {
+                "x": 3491,
+                "y": 0,
+                "w": 56,
+                "h": 107
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 119,
+                "y": 76,
+                "w": 56,
+                "h": 107
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SW_13": {
+            "frame": {
+                "x": 620,
+                "y": 123,
+                "w": 58,
+                "h": 103
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 117,
+                "y": 80,
+                "w": 58,
+                "h": 103
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SW_14": {
+            "frame": {
+                "x": 1303,
+                "y": 123,
+                "w": 59,
+                "h": 95
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 118,
+                "y": 90,
+                "w": 59,
+                "h": 95
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SW_15": {
+            "frame": {
+                "x": 1528,
+                "y": 123,
+                "w": 65,
+                "h": 94
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 116,
+                "y": 92,
+                "w": 65,
+                "h": 94
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SW_16": {
+            "frame": {
+                "x": 729,
+                "y": 123,
+                "w": 82,
+                "h": 102
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 111,
+                "y": 79,
+                "w": 82,
+                "h": 102
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SW_17": {
+            "frame": {
+                "x": 2911,
+                "y": 123,
+                "w": 88,
+                "h": 82
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 114,
+                "y": 90,
+                "w": 88,
+                "h": 82
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SW_18": {
+            "frame": {
+                "x": 1601,
+                "y": 227,
+                "w": 91,
+                "h": 66
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 115,
+                "y": 106,
+                "w": 91,
+                "h": 66
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SW_19": {
+            "frame": {
+                "x": 3528,
+                "y": 227,
+                "w": 93,
+                "h": 54
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 115,
+                "y": 119,
+                "w": 93,
+                "h": 54
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SW_20": {
+            "frame": {
+                "x": 3879,
+                "y": 227,
+                "w": 94,
+                "h": 52
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 114,
+                "y": 122,
+                "w": 94,
+                "h": 52
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SW_21": {
+            "frame": {
+                "x": 3434,
+                "y": 227,
+                "w": 94,
+                "h": 55
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 113,
+                "y": 119,
+                "w": 94,
+                "h": 55
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SW_22": {
+            "frame": {
+                "x": 2905,
+                "y": 227,
+                "w": 97,
+                "h": 59
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 110,
+                "y": 125,
+                "w": 97,
+                "h": 59
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SW_23": {
+            "frame": {
+                "x": 1500,
+                "y": 303,
+                "w": 100,
+                "h": 50
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 107,
+                "y": 134,
+                "w": 100,
+                "h": 50
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SW_24": {
+            "frame": {
+                "x": 851,
+                "y": 303,
+                "w": 101,
+                "h": 51
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 106,
+                "y": 134,
+                "w": 101,
+                "h": 51
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SW_25": {
+            "frame": {
+                "x": 3973,
+                "y": 227,
+                "w": 100,
+                "h": 52
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 106,
+                "y": 133,
+                "w": 100,
+                "h": 52
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "hazmat_death_SW_26": {
+            "frame": {
+                "x": 0,
+                "y": 303,
+                "w": 101,
+                "h": 52
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 105,
+                "y": 133,
+                "w": 101,
+                "h": 52
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        }
+    },
+    "meta": {
+        "app": "https://pixelspritefx.com",
+        "version": "1.0",
+        "image": "death.png",
+        "format": "RGBA8888",
+        "size": {
+            "w": 4094,
+            "h": 391
+        },
+        "scale": "1"
+    }
+}

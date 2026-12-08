@@ -1,0 +1,1935 @@
+{
+    "frames": {
+        "cat_walk_S_01": {
+            "frame": {
+                "x": 2998,
+                "y": 390,
+                "w": 148,
+                "h": 168
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 43,
+                "y": 50,
+                "w": 148,
+                "h": 168
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_S_02": {
+            "frame": {
+                "x": 3319,
+                "y": 390,
+                "w": 155,
+                "h": 167
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 42,
+                "y": 50,
+                "w": 155,
+                "h": 167
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_S_03": {
+            "frame": {
+                "x": 178,
+                "y": 564,
+                "w": 165,
+                "h": 164
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 40,
+                "y": 51,
+                "w": 165,
+                "h": 164
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_S_04": {
+            "frame": {
+                "x": 746,
+                "y": 564,
+                "w": 164,
+                "h": 162
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 40,
+                "y": 52,
+                "w": 164,
+                "h": 162
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_S_05": {
+            "frame": {
+                "x": 343,
+                "y": 564,
+                "w": 152,
+                "h": 164
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 41,
+                "y": 51,
+                "w": 152,
+                "h": 164
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_S_06": {
+            "frame": {
+                "x": 910,
+                "y": 564,
+                "w": 141,
+                "h": 162
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 43,
+                "y": 50,
+                "w": 141,
+                "h": 162
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_S_07": {
+            "frame": {
+                "x": 1408,
+                "y": 564,
+                "w": 141,
+                "h": 160
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 44,
+                "y": 50,
+                "w": 141,
+                "h": 160
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_S_08": {
+            "frame": {
+                "x": 1696,
+                "y": 564,
+                "w": 139,
+                "h": 159
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 46,
+                "y": 51,
+                "w": 139,
+                "h": 159
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_S_09": {
+            "frame": {
+                "x": 1835,
+                "y": 564,
+                "w": 137,
+                "h": 159
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 47,
+                "y": 51,
+                "w": 137,
+                "h": 159
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_S_10": {
+            "frame": {
+                "x": 2225,
+                "y": 390,
+                "w": 135,
+                "h": 171
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 48,
+                "y": 51,
+                "w": 135,
+                "h": 171
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_S_11": {
+            "frame": {
+                "x": 3880,
+                "y": 199,
+                "w": 134,
+                "h": 174
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 47,
+                "y": 51,
+                "w": 134,
+                "h": 174
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_S_12": {
+            "frame": {
+                "x": 2360,
+                "y": 390,
+                "w": 135,
+                "h": 171
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 45,
+                "y": 50,
+                "w": 135,
+                "h": 171
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_SE_01": {
+            "frame": {
+                "x": 3857,
+                "y": 390,
+                "w": 76,
+                "h": 165
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 55,
+                "w": 76,
+                "h": 165
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_SE_02": {
+            "frame": {
+                "x": 495,
+                "y": 564,
+                "w": 74,
+                "h": 164
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 55,
+                "w": 74,
+                "h": 164
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_SE_03": {
+            "frame": {
+                "x": 1549,
+                "y": 564,
+                "w": 73,
+                "h": 160
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 57,
+                "w": 73,
+                "h": 160
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_SE_04": {
+            "frame": {
+                "x": 2828,
+                "y": 564,
+                "w": 72,
+                "h": 158
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 57,
+                "w": 72,
+                "h": 158
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_SE_05": {
+            "frame": {
+                "x": 1622,
+                "y": 564,
+                "w": 74,
+                "h": 160
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 56,
+                "w": 74,
+                "h": 160
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_SE_06": {
+            "frame": {
+                "x": 3206,
+                "y": 564,
+                "w": 79,
+                "h": 157
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 55,
+                "w": 79,
+                "h": 157
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_SE_07": {
+            "frame": {
+                "x": 1972,
+                "y": 564,
+                "w": 88,
+                "h": 159
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 55,
+                "w": 88,
+                "h": 159
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_SE_08": {
+            "frame": {
+                "x": 2900,
+                "y": 564,
+                "w": 93,
+                "h": 158
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 79,
+                "y": 55,
+                "w": 93,
+                "h": 158
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_SE_09": {
+            "frame": {
+                "x": 3285,
+                "y": 564,
+                "w": 94,
+                "h": 157
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 79,
+                "y": 56,
+                "w": 94,
+                "h": 157
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_SE_10": {
+            "frame": {
+                "x": 3146,
+                "y": 390,
+                "w": 92,
+                "h": 168
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 56,
+                "w": 92,
+                "h": 168
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_SE_11": {
+            "frame": {
+                "x": 2728,
+                "y": 390,
+                "w": 87,
+                "h": 170
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 56,
+                "w": 87,
+                "h": 170
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_SE_12": {
+            "frame": {
+                "x": 3238,
+                "y": 390,
+                "w": 81,
+                "h": 168
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 89,
+                "y": 55,
+                "w": 81,
+                "h": 168
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_E_01": {
+            "frame": {
+                "x": 0,
+                "y": 564,
+                "w": 178,
+                "h": 165
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 53,
+                "y": 50,
+                "w": 178,
+                "h": 165
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_E_02": {
+            "frame": {
+                "x": 569,
+                "y": 564,
+                "w": 177,
+                "h": 163
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 53,
+                "y": 51,
+                "w": 177,
+                "h": 163
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_E_03": {
+            "frame": {
+                "x": 1051,
+                "y": 564,
+                "w": 177,
+                "h": 161
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 52,
+                "y": 52,
+                "w": 177,
+                "h": 161
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_E_04": {
+            "frame": {
+                "x": 2060,
+                "y": 564,
+                "w": 178,
+                "h": 159
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 51,
+                "y": 53,
+                "w": 178,
+                "h": 159
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_E_05": {
+            "frame": {
+                "x": 1228,
+                "y": 564,
+                "w": 180,
+                "h": 161
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 49,
+                "y": 52,
+                "w": 180,
+                "h": 161
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_E_06": {
+            "frame": {
+                "x": 2238,
+                "y": 564,
+                "w": 183,
+                "h": 159
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 48,
+                "y": 51,
+                "w": 183,
+                "h": 159
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_E_07": {
+            "frame": {
+                "x": 2421,
+                "y": 564,
+                "w": 196,
+                "h": 159
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 36,
+                "y": 50,
+                "w": 196,
+                "h": 159
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_E_08": {
+            "frame": {
+                "x": 2617,
+                "y": 564,
+                "w": 211,
+                "h": 159
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 23,
+                "y": 50,
+                "w": 211,
+                "h": 159
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_E_09": {
+            "frame": {
+                "x": 2993,
+                "y": 564,
+                "w": 213,
+                "h": 158
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 22,
+                "y": 50,
+                "w": 213,
+                "h": 158
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_E_10": {
+            "frame": {
+                "x": 3654,
+                "y": 390,
+                "w": 203,
+                "h": 166
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 32,
+                "y": 51,
+                "w": 203,
+                "h": 166
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_E_11": {
+            "frame": {
+                "x": 2815,
+                "y": 390,
+                "w": 183,
+                "h": 169
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 51,
+                "y": 50,
+                "w": 183,
+                "h": 169
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_E_12": {
+            "frame": {
+                "x": 3474,
+                "y": 390,
+                "w": 180,
+                "h": 167
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 53,
+                "y": 50,
+                "w": 180,
+                "h": 167
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_NE_01": {
+            "frame": {
+                "x": 1204,
+                "y": 199,
+                "w": 215,
+                "h": 178
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 41,
+                "y": 40,
+                "w": 215,
+                "h": 178
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_NE_02": {
+            "frame": {
+                "x": 1419,
+                "y": 199,
+                "w": 218,
+                "h": 178
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 38,
+                "y": 40,
+                "w": 218,
+                "h": 178
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_NE_03": {
+            "frame": {
+                "x": 2537,
+                "y": 199,
+                "w": 231,
+                "h": 177
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 25,
+                "y": 42,
+                "w": 231,
+                "h": 177
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_NE_04": {
+            "frame": {
+                "x": 1637,
+                "y": 199,
+                "w": 229,
+                "h": 178
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 27,
+                "y": 42,
+                "w": 229,
+                "h": 178
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_NE_05": {
+            "frame": {
+                "x": 2768,
+                "y": 199,
+                "w": 220,
+                "h": 177
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 36,
+                "y": 41,
+                "w": 220,
+                "h": 177
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_NE_06": {
+            "frame": {
+                "x": 2988,
+                "y": 199,
+                "w": 221,
+                "h": 177
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 35,
+                "y": 40,
+                "w": 221,
+                "h": 177
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_NE_07": {
+            "frame": {
+                "x": 3209,
+                "y": 199,
+                "w": 221,
+                "h": 177
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 34,
+                "y": 39,
+                "w": 221,
+                "h": 177
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_NE_08": {
+            "frame": {
+                "x": 1866,
+                "y": 199,
+                "w": 233,
+                "h": 178
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 22,
+                "y": 39,
+                "w": 233,
+                "h": 178
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_NE_09": {
+            "frame": {
+                "x": 3430,
+                "y": 199,
+                "w": 234,
+                "h": 177
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 21,
+                "y": 40,
+                "w": 234,
+                "h": 177
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_NE_10": {
+            "frame": {
+                "x": 2099,
+                "y": 199,
+                "w": 222,
+                "h": 178
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 33,
+                "y": 40,
+                "w": 222,
+                "h": 178
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_NE_11": {
+            "frame": {
+                "x": 2321,
+                "y": 199,
+                "w": 216,
+                "h": 178
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 39,
+                "y": 40,
+                "w": 216,
+                "h": 178
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_NE_12": {
+            "frame": {
+                "x": 990,
+                "y": 199,
+                "w": 214,
+                "h": 179
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 41,
+                "y": 39,
+                "w": 214,
+                "h": 179
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_N_01": {
+            "frame": {
+                "x": 1119,
+                "y": 0,
+                "w": 148,
+                "h": 193
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 65,
+                "y": 32,
+                "w": 148,
+                "h": 193
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_N_02": {
+            "frame": {
+                "x": 1267,
+                "y": 0,
+                "w": 155,
+                "h": 193
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 59,
+                "y": 32,
+                "w": 155,
+                "h": 193
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_N_03": {
+            "frame": {
+                "x": 1422,
+                "y": 0,
+                "w": 165,
+                "h": 193
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 51,
+                "y": 34,
+                "w": 165,
+                "h": 193
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_N_04": {
+            "frame": {
+                "x": 1587,
+                "y": 0,
+                "w": 164,
+                "h": 193
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 52,
+                "y": 34,
+                "w": 164,
+                "h": 193
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_N_05": {
+            "frame": {
+                "x": 1751,
+                "y": 0,
+                "w": 152,
+                "h": 193
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 63,
+                "y": 33,
+                "w": 152,
+                "h": 193
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_N_06": {
+            "frame": {
+                "x": 2309,
+                "y": 0,
+                "w": 141,
+                "h": 192
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 72,
+                "y": 32,
+                "w": 141,
+                "h": 192
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_N_07": {
+            "frame": {
+                "x": 2450,
+                "y": 0,
+                "w": 141,
+                "h": 192
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 71,
+                "y": 32,
+                "w": 141,
+                "h": 192
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_N_08": {
+            "frame": {
+                "x": 2591,
+                "y": 0,
+                "w": 139,
+                "h": 192
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 71,
+                "y": 32,
+                "w": 139,
+                "h": 192
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_N_09": {
+            "frame": {
+                "x": 1903,
+                "y": 0,
+                "w": 137,
+                "h": 193
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 72,
+                "y": 32,
+                "w": 137,
+                "h": 193
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_N_10": {
+            "frame": {
+                "x": 983,
+                "y": 0,
+                "w": 136,
+                "h": 194
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 73,
+                "y": 32,
+                "w": 136,
+                "h": 194
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_N_11": {
+            "frame": {
+                "x": 2040,
+                "y": 0,
+                "w": 134,
+                "h": 193
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 32,
+                "w": 134,
+                "h": 193
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_N_12": {
+            "frame": {
+                "x": 2174,
+                "y": 0,
+                "w": 135,
+                "h": 193
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 32,
+                "w": 135,
+                "h": 193
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_NW_01": {
+            "frame": {
+                "x": 0,
+                "y": 0,
+                "w": 76,
+                "h": 199
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 27,
+                "w": 76,
+                "h": 199
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_NW_02": {
+            "frame": {
+                "x": 76,
+                "y": 0,
+                "w": 74,
+                "h": 199
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 89,
+                "y": 28,
+                "w": 74,
+                "h": 199
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_NW_03": {
+            "frame": {
+                "x": 150,
+                "y": 0,
+                "w": 73,
+                "h": 199
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 29,
+                "w": 73,
+                "h": 199
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_NW_04": {
+            "frame": {
+                "x": 223,
+                "y": 0,
+                "w": 72,
+                "h": 199
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 30,
+                "w": 72,
+                "h": 199
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_NW_05": {
+            "frame": {
+                "x": 295,
+                "y": 0,
+                "w": 74,
+                "h": 199
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 29,
+                "w": 74,
+                "h": 199
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_NW_06": {
+            "frame": {
+                "x": 369,
+                "y": 0,
+                "w": 79,
+                "h": 199
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 89,
+                "y": 27,
+                "w": 79,
+                "h": 199
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_NW_07": {
+            "frame": {
+                "x": 448,
+                "y": 0,
+                "w": 88,
+                "h": 199
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 27,
+                "w": 88,
+                "h": 199
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_NW_08": {
+            "frame": {
+                "x": 890,
+                "y": 0,
+                "w": 93,
+                "h": 198
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 28,
+                "w": 93,
+                "h": 198
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_NW_09": {
+            "frame": {
+                "x": 536,
+                "y": 0,
+                "w": 94,
+                "h": 199
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 28,
+                "w": 94,
+                "h": 199
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_NW_10": {
+            "frame": {
+                "x": 630,
+                "y": 0,
+                "w": 92,
+                "h": 199
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 28,
+                "w": 92,
+                "h": 199
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_NW_11": {
+            "frame": {
+                "x": 722,
+                "y": 0,
+                "w": 87,
+                "h": 199
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 28,
+                "w": 87,
+                "h": 199
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_NW_12": {
+            "frame": {
+                "x": 809,
+                "y": 0,
+                "w": 81,
+                "h": 199
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 27,
+                "w": 81,
+                "h": 199
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_W_01": {
+            "frame": {
+                "x": 3088,
+                "y": 0,
+                "w": 178,
+                "h": 191
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 25,
+                "y": 31,
+                "w": 178,
+                "h": 191
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_W_02": {
+            "frame": {
+                "x": 3266,
+                "y": 0,
+                "w": 177,
+                "h": 191
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 26,
+                "y": 31,
+                "w": 177,
+                "h": 191
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_W_03": {
+            "frame": {
+                "x": 3443,
+                "y": 0,
+                "w": 177,
+                "h": 191
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 27,
+                "y": 32,
+                "w": 177,
+                "h": 191
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_W_04": {
+            "frame": {
+                "x": 2730,
+                "y": 0,
+                "w": 178,
+                "h": 192
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 27,
+                "y": 32,
+                "w": 178,
+                "h": 192
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_W_05": {
+            "frame": {
+                "x": 2908,
+                "y": 0,
+                "w": 180,
+                "h": 192
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 27,
+                "y": 31,
+                "w": 180,
+                "h": 192
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_W_06": {
+            "frame": {
+                "x": 3620,
+                "y": 0,
+                "w": 183,
+                "h": 191
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 25,
+                "y": 30,
+                "w": 183,
+                "h": 191
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_W_07": {
+            "frame": {
+                "x": 3803,
+                "y": 0,
+                "w": 196,
+                "h": 191
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 24,
+                "y": 30,
+                "w": 196,
+                "h": 191
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_W_08": {
+            "frame": {
+                "x": 363,
+                "y": 199,
+                "w": 211,
+                "h": 190
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 22,
+                "y": 31,
+                "w": 211,
+                "h": 190
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_W_09": {
+            "frame": {
+                "x": 574,
+                "y": 199,
+                "w": 213,
+                "h": 190
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 21,
+                "y": 32,
+                "w": 213,
+                "h": 190
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_W_10": {
+            "frame": {
+                "x": 787,
+                "y": 199,
+                "w": 203,
+                "h": 190
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 21,
+                "y": 32,
+                "w": 203,
+                "h": 190
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_W_11": {
+            "frame": {
+                "x": 0,
+                "y": 199,
+                "w": 183,
+                "h": 191
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 22,
+                "y": 31,
+                "w": 183,
+                "h": 191
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_W_12": {
+            "frame": {
+                "x": 183,
+                "y": 199,
+                "w": 180,
+                "h": 191
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 23,
+                "y": 31,
+                "w": 180,
+                "h": 191
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_SW_01": {
+            "frame": {
+                "x": 678,
+                "y": 390,
+                "w": 215,
+                "h": 173
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 40,
+                "w": 215,
+                "h": 173
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_SW_02": {
+            "frame": {
+                "x": 0,
+                "y": 390,
+                "w": 218,
+                "h": 174
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 40,
+                "w": 218,
+                "h": 174
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_SW_03": {
+            "frame": {
+                "x": 218,
+                "y": 390,
+                "w": 231,
+                "h": 174
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 41,
+                "w": 231,
+                "h": 174
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_SW_04": {
+            "frame": {
+                "x": 449,
+                "y": 390,
+                "w": 229,
+                "h": 174
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 41,
+                "w": 229,
+                "h": 174
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_SW_05": {
+            "frame": {
+                "x": 893,
+                "y": 390,
+                "w": 220,
+                "h": 173
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 41,
+                "w": 220,
+                "h": 173
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_SW_06": {
+            "frame": {
+                "x": 1549,
+                "y": 390,
+                "w": 221,
+                "h": 172
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 40,
+                "w": 221,
+                "h": 172
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_SW_07": {
+            "frame": {
+                "x": 1770,
+                "y": 390,
+                "w": 221,
+                "h": 172
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 1,
+                "y": 40,
+                "w": 221,
+                "h": 172
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_SW_08": {
+            "frame": {
+                "x": 2495,
+                "y": 390,
+                "w": 233,
+                "h": 171
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 1,
+                "y": 41,
+                "w": 233,
+                "h": 171
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_SW_09": {
+            "frame": {
+                "x": 1991,
+                "y": 390,
+                "w": 234,
+                "h": 172
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 1,
+                "y": 41,
+                "w": 234,
+                "h": 172
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_SW_10": {
+            "frame": {
+                "x": 1113,
+                "y": 390,
+                "w": 222,
+                "h": 173
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 1,
+                "y": 41,
+                "w": 222,
+                "h": 173
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_SW_11": {
+            "frame": {
+                "x": 3664,
+                "y": 199,
+                "w": 216,
+                "h": 175
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 1,
+                "y": 41,
+                "w": 216,
+                "h": 175
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_walk_SW_12": {
+            "frame": {
+                "x": 1335,
+                "y": 390,
+                "w": 214,
+                "h": 173
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 1,
+                "y": 40,
+                "w": 214,
+                "h": 173
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        }
+    },
+    "meta": {
+        "app": "https://pixelspritefx.com",
+        "version": "1.0",
+        "image": "walk.png",
+        "format": "RGBA8888",
+        "size": {
+            "w": 4014,
+            "h": 729
+        },
+        "scale": "1"
+    }
+}

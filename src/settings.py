@@ -19,6 +19,12 @@ class RenderSettings:
     # Colors
     SKY_COLOR = (110, 155, 190)
 
+    # Shadow
+    SHADOW_RADIUS = 0.25
+    SHADOW_OPACITY = 0.55
+    SHADOW_SOFTNESS = 0.5
+    SHADOW_OFFSET = 0.002
+
 
 class PlayerSettings:
     # Movement
@@ -29,7 +35,7 @@ class PlayerSettings:
     STEP_HEIGHT = 0.1
 
     # Camera
-    CAMERA_HEIGHT = 0.5
+    CAMERA_HEIGHT = 0.75
     MAX_PITCH = 85.0
     MOUSE_SENSITIVITY = 0.003
     MOUSE_SENSITIVITY_Y = 0.12
@@ -39,7 +45,7 @@ class PlayerSettings:
     JUMP_SPEED = 3.5
 
     # Crouch
-    CROUCH_HEIGHT = 0.25
+    CROUCH_HEIGHT = 0.40
     CROUCH_SPEED = 1.5
     CROUCH_TRANSITION_SPEED = 2.0
 
@@ -48,6 +54,14 @@ class PlayerSettings:
     SPRINT_DURATION = 2.0
     SPRINT_DECAY_DURATION = 1.0
     STAMINA_RECOVERY_TIME = 4.0
+
+
+class EnemySettings:
+    SCALE = 0.6
+
+
+class AnimationSettings:
+    FPS = 12
 
 
 class UISettings:

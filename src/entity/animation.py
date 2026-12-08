@@ -1,0 +1,191 @@
+
+import math
+import json
+
+from pathlib import Path
+
+from settings import AnimationSettings
+from settings import EnemySettings
+
+
+def prepare_frame(properties, atlas_size):
+    frame = properties["frame"]
+    source = properties["sourceSize"]
+    offset = properties["spriteSourceSize"]
+
+    atlas_width, atlas_height = atlas_size
+
+    x = frame["x"]
+    y = frame["y"]
+    width = frame["w"]
+    height = frame["h"]
+
+    u_min = x / atlas_width
+    u_max = (x + width) / atlas_width
+
+    v_min = 1.0 - (y + height) / atlas_height
+    v_max = 1.0 - y / atlas_height
+
+    source_width = source["w"]
+    source_height = source["h"]
+
+    left = offset["x"] / source_width
+    right = (offset["x"] + offset["w"]) / source_width
+
+    top = offset["y"] / source_height
+    bottom = (offset["y"] + offset["h"]) / source_height
+
+    return {
+        "uv": (u_min, v_min, u_max, v_max),
+        "bounds": (left, top, right, bottom),
+    }
+
+
+def load_animation(path):
+    path = Path(path)
+
+    with path.open(encoding="utf-8") as file:
+        data = json.load(file)
+
+    size = data["meta"]["size"]
+    atlas_size = (size["w"], size["h"])
+
+    directions = {}
+
+    for name, properties in data["frames"].items():
+        _, direction, frame_number = name.rsplit("_", 2)
+
+        frame = prepare_frame(properties, atlas_size)
+
+        if direction not in directions:
+            directions[direction] = {}
+
+        directions[direction][int(frame_number)] = frame
+
+    for direction, frames in directions.items():
+        directions[direction] = [
+            frames[number] for number in sorted(frames)
+        ]
+
+    return {
+        "size": atlas_size,
+        "directions": directions,
+    }
+
+
+def load_character_settings():
+    directory = Path(__file__).resolve().parents[2]
+    path = directory / "data" / "characters.json"
+
+    with path.open(encoding="utf-8") as file:
+        settings = json.load(file)
+
+    settings["enemy_scale"] = EnemySettings.SCALE
+
+    return settings
+
+
+def load_animation_settings():
+    directory = Path(__file__).resolve().parents[2]
+    path = directory / "data" / "animations.json"
+
+    with path.open(encoding="utf-8") as file:
+        return json.load(file)
+
+
+def get_reference_height(animation):
+    frames = animation["directions"]["S"]
+
+    heights = []
+
+    for frame in frames:
+        _, top, _, bottom = frame["bounds"]
+
+        height = bottom - top
+
+        heights.append(height)
+
+    return max(heights)
+
+
+def calculate_base_scale(height, reference_animation):
+    reference_height = get_reference_height(
+        reference_animation
+    )
+
+    return height / reference_height
+
+
+def calculate_render_scale(base_scale, animation_scale, global_scale):
+    return base_scale * animation_scale * global_scale
+
+
+def get_animation_direction(position, angle, camera_position):
+    x, y, _ = position
+    camera_x, camera_y, _ = camera_position
+
+    dx = camera_x - x
+    dy = camera_y - y
+
+    observer_angle = math.atan2(dy, dx)
+
+    relative_angle = observer_angle - angle
+    relative_angle %= math.tau
+
+    directions = (
+        "S", "SE", "E", "NE",
+        "N", "NW", "W", "SW",
+    )
+
+    sector = math.tau / len(directions)
+
+    index = int((relative_angle + sector / 2) / sector)
+    index %= len(directions)
+
+    return directions[index]
+
+
+class Animation:
+    def __init__(self, data, settings):
+        self.directions = data["directions"]
+
+        self.fps = settings.get(
+            "fps", AnimationSettings.FPS
+        )
+
+        self.loop = settings.get("loop", True)
+
+        self.frame_count = len(self.directions["S"])
+
+        self.elapsed_time = 0.0
+        self.frame_index = 0
+        self.finished = False
+
+
+    def reset(self):
+        self.elapsed_time = 0.0
+        self.frame_index = 0
+        self.finished = False
+
+
+    def update(self, dt):
+        if self.finished:
+            return
+
+        self.elapsed_time += dt
+
+        frame_index = int(self.elapsed_time * self.fps)
+
+        if self.loop:
+            self.frame_index = frame_index % self.frame_count
+
+        elif frame_index >= self.frame_count:
+            self.frame_index = self.frame_count - 1
+            self.finished = True
+
+        else:
+            self.frame_index = frame_index
+
+
+    def get_frame(self, direction):
+        return self.directions[direction][self.frame_index]

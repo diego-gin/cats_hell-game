@@ -1,0 +1,175 @@
+{
+    "frames": {
+        "g-man_still_S": {
+            "frame": {
+                "x": 150,
+                "y": 0,
+                "w": 90,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 2,
+                "w": 90,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_still_SE": {
+            "frame": {
+                "x": 240,
+                "y": 0,
+                "w": 74,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 2,
+                "w": 74,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_still_E": {
+            "frame": {
+                "x": 314,
+                "y": 0,
+                "w": 40,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 108,
+                "y": 1,
+                "w": 40,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_still_NE": {
+            "frame": {
+                "x": 0,
+                "y": 0,
+                "w": 76,
+                "h": 254
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 1,
+                "w": 76,
+                "h": 254
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_still_N": {
+            "frame": {
+                "x": 354,
+                "y": 0,
+                "w": 90,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 1,
+                "w": 90,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_still_NW": {
+            "frame": {
+                "x": 76,
+                "y": 0,
+                "w": 74,
+                "h": 254
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 89,
+                "y": 1,
+                "w": 74,
+                "h": 254
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_still_W": {
+            "frame": {
+                "x": 444,
+                "y": 0,
+                "w": 40,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 108,
+                "y": 1,
+                "w": 40,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_still_SW": {
+            "frame": {
+                "x": 484,
+                "y": 0,
+                "w": 76,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 2,
+                "w": 76,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        }
+    },
+    "meta": {
+        "app": "https://pixelspritefx.com",
+        "version": "1.0",
+        "image": "still.png",
+        "format": "RGBA8888",
+        "size": {
+            "w": 560,
+            "h": 254
+        },
+        "scale": "1"
+    }
+}

@@ -1,0 +1,2735 @@
+{
+    "frames": {
+        "woman_attack_S_01": {
+            "frame": {
+                "x": 3213,
+                "y": 0,
+                "w": 84,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 5,
+                "w": 84,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_S_02": {
+            "frame": {
+                "x": 3297,
+                "y": 0,
+                "w": 90,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 80,
+                "y": 5,
+                "w": 90,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_S_03": {
+            "frame": {
+                "x": 1791,
+                "y": 490,
+                "w": 89,
+                "h": 234
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 8,
+                "w": 89,
+                "h": 234
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_S_04": {
+            "frame": {
+                "x": 2869,
+                "y": 490,
+                "w": 99,
+                "h": 231
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 14,
+                "w": 99,
+                "h": 231
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_S_05": {
+            "frame": {
+                "x": 590,
+                "y": 490,
+                "w": 108,
+                "h": 235
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 17,
+                "w": 108,
+                "h": 235
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_S_06": {
+            "frame": {
+                "x": 2773,
+                "y": 249,
+                "w": 98,
+                "h": 238
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 14,
+                "w": 98,
+                "h": 238
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_S_07": {
+            "frame": {
+                "x": 1880,
+                "y": 490,
+                "w": 120,
+                "h": 234
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 18,
+                "w": 120,
+                "h": 234
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_S_08": {
+            "frame": {
+                "x": 3925,
+                "y": 249,
+                "w": 102,
+                "h": 236
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 16,
+                "w": 102,
+                "h": 236
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_S_09": {
+            "frame": {
+                "x": 1812,
+                "y": 249,
+                "w": 98,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 13,
+                "w": 98,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_S_10": {
+            "frame": {
+                "x": 698,
+                "y": 490,
+                "w": 94,
+                "h": 235
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 10,
+                "w": 94,
+                "h": 235
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_S_11": {
+            "frame": {
+                "x": 2000,
+                "y": 490,
+                "w": 89,
+                "h": 234
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 7,
+                "w": 89,
+                "h": 234
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_S_12": {
+            "frame": {
+                "x": 1910,
+                "y": 249,
+                "w": 85,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 4,
+                "w": 85,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_S_13": {
+            "frame": {
+                "x": 506,
+                "y": 0,
+                "w": 85,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 1,
+                "w": 85,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_S_14": {
+            "frame": {
+                "x": 275,
+                "y": 0,
+                "w": 85,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 0,
+                "w": 85,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_S_15": {
+            "frame": {
+                "x": 591,
+                "y": 0,
+                "w": 85,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 1,
+                "w": 85,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_S_16": {
+            "frame": {
+                "x": 1762,
+                "y": 0,
+                "w": 85,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 3,
+                "w": 85,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_S_17": {
+            "frame": {
+                "x": 2352,
+                "y": 0,
+                "w": 84,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 4,
+                "w": 84,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SE_01": {
+            "frame": {
+                "x": 2871,
+                "y": 249,
+                "w": 103,
+                "h": 238
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 77,
+                "y": 6,
+                "w": 103,
+                "h": 238
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SE_02": {
+            "frame": {
+                "x": 3407,
+                "y": 249,
+                "w": 102,
+                "h": 237
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 7,
+                "w": 102,
+                "h": 237
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SE_03": {
+            "frame": {
+                "x": 0,
+                "y": 490,
+                "w": 112,
+                "h": 236
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 77,
+                "y": 8,
+                "w": 112,
+                "h": 236
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SE_04": {
+            "frame": {
+                "x": 2089,
+                "y": 490,
+                "w": 147,
+                "h": 233
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 11,
+                "w": 147,
+                "h": 233
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SE_05": {
+            "frame": {
+                "x": 2968,
+                "y": 490,
+                "w": 157,
+                "h": 231
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 13,
+                "w": 157,
+                "h": 231
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SE_06": {
+            "frame": {
+                "x": 2236,
+                "y": 490,
+                "w": 132,
+                "h": 233
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 11,
+                "w": 132,
+                "h": 233
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SE_07": {
+            "frame": {
+                "x": 3125,
+                "y": 490,
+                "w": 171,
+                "h": 231
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 74,
+                "y": 13,
+                "w": 171,
+                "h": 231
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SE_08": {
+            "frame": {
+                "x": 2729,
+                "y": 490,
+                "w": 140,
+                "h": 232
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 12,
+                "w": 140,
+                "h": 232
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SE_09": {
+            "frame": {
+                "x": 2368,
+                "y": 490,
+                "w": 131,
+                "h": 233
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 11,
+                "w": 131,
+                "h": 233
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SE_10": {
+            "frame": {
+                "x": 792,
+                "y": 490,
+                "w": 121,
+                "h": 235
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 77,
+                "y": 9,
+                "w": 121,
+                "h": 235
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SE_11": {
+            "frame": {
+                "x": 3509,
+                "y": 249,
+                "w": 110,
+                "h": 237
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 77,
+                "y": 7,
+                "w": 110,
+                "h": 237
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SE_12": {
+            "frame": {
+                "x": 1995,
+                "y": 249,
+                "w": 104,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 77,
+                "y": 5,
+                "w": 104,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SE_13": {
+            "frame": {
+                "x": 3387,
+                "y": 0,
+                "w": 102,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 3,
+                "w": 102,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SE_14": {
+            "frame": {
+                "x": 3489,
+                "y": 0,
+                "w": 102,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 3,
+                "w": 102,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SE_15": {
+            "frame": {
+                "x": 3591,
+                "y": 0,
+                "w": 102,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 3,
+                "w": 102,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SE_16": {
+            "frame": {
+                "x": 353,
+                "y": 249,
+                "w": 102,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 77,
+                "y": 4,
+                "w": 102,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SE_17": {
+            "frame": {
+                "x": 2099,
+                "y": 249,
+                "w": 102,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 77,
+                "y": 5,
+                "w": 102,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_E_01": {
+            "frame": {
+                "x": 2436,
+                "y": 0,
+                "w": 86,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 6,
+                "w": 86,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_E_02": {
+            "frame": {
+                "x": 455,
+                "y": 249,
+                "w": 76,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 8,
+                "w": 76,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_E_03": {
+            "frame": {
+                "x": 531,
+                "y": 249,
+                "w": 83,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 8,
+                "w": 83,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_E_04": {
+            "frame": {
+                "x": 614,
+                "y": 249,
+                "w": 113,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 8,
+                "w": 113,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_E_05": {
+            "frame": {
+                "x": 727,
+                "y": 249,
+                "w": 120,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 8,
+                "w": 120,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_E_06": {
+            "frame": {
+                "x": 847,
+                "y": 249,
+                "w": 97,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 8,
+                "w": 97,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_E_07": {
+            "frame": {
+                "x": 3693,
+                "y": 0,
+                "w": 126,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 7,
+                "w": 126,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_E_08": {
+            "frame": {
+                "x": 3819,
+                "y": 0,
+                "w": 100,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 7,
+                "w": 100,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_E_09": {
+            "frame": {
+                "x": 944,
+                "y": 249,
+                "w": 98,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 8,
+                "w": 98,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_E_10": {
+            "frame": {
+                "x": 1042,
+                "y": 249,
+                "w": 89,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 8,
+                "w": 89,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_E_11": {
+            "frame": {
+                "x": 3919,
+                "y": 0,
+                "w": 86,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 7,
+                "w": 86,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_E_12": {
+            "frame": {
+                "x": 2522,
+                "y": 0,
+                "w": 82,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 6,
+                "w": 82,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_E_13": {
+            "frame": {
+                "x": 2604,
+                "y": 0,
+                "w": 79,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 6,
+                "w": 79,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_E_14": {
+            "frame": {
+                "x": 1847,
+                "y": 0,
+                "w": 80,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 5,
+                "w": 80,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_E_15": {
+            "frame": {
+                "x": 2683,
+                "y": 0,
+                "w": 79,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 6,
+                "w": 79,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_E_16": {
+            "frame": {
+                "x": 2762,
+                "y": 0,
+                "w": 81,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 6,
+                "w": 81,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_E_17": {
+            "frame": {
+                "x": 2843,
+                "y": 0,
+                "w": 83,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 6,
+                "w": 83,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NE_01": {
+            "frame": {
+                "x": 1046,
+                "y": 0,
+                "w": 73,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 6,
+                "w": 73,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NE_02": {
+            "frame": {
+                "x": 4005,
+                "y": 0,
+                "w": 68,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 8,
+                "w": 68,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NE_03": {
+            "frame": {
+                "x": 1927,
+                "y": 0,
+                "w": 67,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 98,
+                "y": 7,
+                "w": 67,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NE_04": {
+            "frame": {
+                "x": 1994,
+                "y": 0,
+                "w": 67,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 5,
+                "w": 67,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NE_05": {
+            "frame": {
+                "x": 2926,
+                "y": 0,
+                "w": 68,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 4,
+                "w": 68,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NE_06": {
+            "frame": {
+                "x": 2061,
+                "y": 0,
+                "w": 70,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 100,
+                "y": 5,
+                "w": 70,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NE_07": {
+            "frame": {
+                "x": 2994,
+                "y": 0,
+                "w": 68,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 4,
+                "w": 68,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NE_08": {
+            "frame": {
+                "x": 1119,
+                "y": 0,
+                "w": 74,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 98,
+                "y": 4,
+                "w": 74,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NE_09": {
+            "frame": {
+                "x": 360,
+                "y": 0,
+                "w": 73,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 101,
+                "y": 4,
+                "w": 73,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NE_10": {
+            "frame": {
+                "x": 676,
+                "y": 0,
+                "w": 72,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 5,
+                "w": 72,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NE_11": {
+            "frame": {
+                "x": 1193,
+                "y": 0,
+                "w": 71,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 98,
+                "y": 6,
+                "w": 71,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NE_12": {
+            "frame": {
+                "x": 1264,
+                "y": 0,
+                "w": 69,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 6,
+                "w": 69,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NE_13": {
+            "frame": {
+                "x": 1333,
+                "y": 0,
+                "w": 68,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 95,
+                "y": 6,
+                "w": 68,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NE_14": {
+            "frame": {
+                "x": 1401,
+                "y": 0,
+                "w": 67,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 95,
+                "y": 6,
+                "w": 67,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NE_15": {
+            "frame": {
+                "x": 1468,
+                "y": 0,
+                "w": 69,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 6,
+                "w": 69,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NE_16": {
+            "frame": {
+                "x": 1537,
+                "y": 0,
+                "w": 71,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 6,
+                "w": 71,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NE_17": {
+            "frame": {
+                "x": 1608,
+                "y": 0,
+                "w": 73,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 6,
+                "w": 73,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_N_01": {
+            "frame": {
+                "x": 1131,
+                "y": 249,
+                "w": 84,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 6,
+                "w": 84,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_N_02": {
+            "frame": {
+                "x": 2201,
+                "y": 249,
+                "w": 90,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 7,
+                "w": 90,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_N_03": {
+            "frame": {
+                "x": 2291,
+                "y": 249,
+                "w": 89,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 7,
+                "w": 89,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_N_04": {
+            "frame": {
+                "x": 2974,
+                "y": 249,
+                "w": 99,
+                "h": 238
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 73,
+                "y": 5,
+                "w": 99,
+                "h": 238
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_N_05": {
+            "frame": {
+                "x": 913,
+                "y": 490,
+                "w": 108,
+                "h": 235
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 65,
+                "y": 5,
+                "w": 108,
+                "h": 235
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_N_06": {
+            "frame": {
+                "x": 3073,
+                "y": 249,
+                "w": 98,
+                "h": 238
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 74,
+                "y": 5,
+                "w": 98,
+                "h": 238
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_N_07": {
+            "frame": {
+                "x": 1021,
+                "y": 490,
+                "w": 120,
+                "h": 235
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 55,
+                "y": 5,
+                "w": 120,
+                "h": 235
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_N_08": {
+            "frame": {
+                "x": 3619,
+                "y": 249,
+                "w": 102,
+                "h": 237
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 70,
+                "y": 5,
+                "w": 102,
+                "h": 237
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_N_09": {
+            "frame": {
+                "x": 0,
+                "y": 249,
+                "w": 98,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 74,
+                "y": 5,
+                "w": 98,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_N_10": {
+            "frame": {
+                "x": 98,
+                "y": 249,
+                "w": 94,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 5,
+                "w": 94,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_N_11": {
+            "frame": {
+                "x": 1215,
+                "y": 249,
+                "w": 89,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 6,
+                "w": 89,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_N_12": {
+            "frame": {
+                "x": 1304,
+                "y": 249,
+                "w": 85,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 6,
+                "w": 85,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_N_13": {
+            "frame": {
+                "x": 1389,
+                "y": 249,
+                "w": 85,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 6,
+                "w": 85,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_N_14": {
+            "frame": {
+                "x": 1474,
+                "y": 249,
+                "w": 85,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 6,
+                "w": 85,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_N_15": {
+            "frame": {
+                "x": 1559,
+                "y": 249,
+                "w": 85,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 6,
+                "w": 85,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_N_16": {
+            "frame": {
+                "x": 1644,
+                "y": 249,
+                "w": 84,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 6,
+                "w": 84,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_N_17": {
+            "frame": {
+                "x": 1728,
+                "y": 249,
+                "w": 84,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 6,
+                "w": 84,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NW_01": {
+            "frame": {
+                "x": 112,
+                "y": 490,
+                "w": 104,
+                "h": 236
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 6,
+                "w": 104,
+                "h": 236
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NW_02": {
+            "frame": {
+                "x": 1141,
+                "y": 490,
+                "w": 102,
+                "h": 235
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 7,
+                "w": 102,
+                "h": 235
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NW_03": {
+            "frame": {
+                "x": 3541,
+                "y": 490,
+                "w": 112,
+                "h": 230
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 67,
+                "y": 8,
+                "w": 112,
+                "h": 230
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NW_04": {
+            "frame": {
+                "x": 470,
+                "y": 726,
+                "w": 147,
+                "h": 227
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 34,
+                "y": 9,
+                "w": 147,
+                "h": 227
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NW_05": {
+            "frame": {
+                "x": 0,
+                "y": 726,
+                "w": 159,
+                "h": 229
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 23,
+                "y": 10,
+                "w": 159,
+                "h": 229
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NW_06": {
+            "frame": {
+                "x": 3653,
+                "y": 490,
+                "w": 132,
+                "h": 230
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 49,
+                "y": 9,
+                "w": 132,
+                "h": 230
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NW_07": {
+            "frame": {
+                "x": 299,
+                "y": 726,
+                "w": 171,
+                "h": 228
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 11,
+                "y": 11,
+                "w": 171,
+                "h": 228
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NW_08": {
+            "frame": {
+                "x": 159,
+                "y": 726,
+                "w": 140,
+                "h": 229
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 41,
+                "y": 10,
+                "w": 140,
+                "h": 229
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NW_09": {
+            "frame": {
+                "x": 3296,
+                "y": 490,
+                "w": 131,
+                "h": 231
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 49,
+                "y": 8,
+                "w": 131,
+                "h": 231
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NW_10": {
+            "frame": {
+                "x": 3785,
+                "y": 490,
+                "w": 121,
+                "h": 230
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 58,
+                "y": 7,
+                "w": 121,
+                "h": 230
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NW_11": {
+            "frame": {
+                "x": 3906,
+                "y": 490,
+                "w": 110,
+                "h": 230
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 69,
+                "y": 7,
+                "w": 110,
+                "h": 230
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NW_12": {
+            "frame": {
+                "x": 2499,
+                "y": 490,
+                "w": 104,
+                "h": 233
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 6,
+                "w": 104,
+                "h": 233
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NW_13": {
+            "frame": {
+                "x": 216,
+                "y": 490,
+                "w": 102,
+                "h": 236
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 6,
+                "w": 102,
+                "h": 236
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NW_14": {
+            "frame": {
+                "x": 3721,
+                "y": 249,
+                "w": 102,
+                "h": 237
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 5,
+                "w": 102,
+                "h": 237
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NW_15": {
+            "frame": {
+                "x": 3823,
+                "y": 249,
+                "w": 102,
+                "h": 237
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 5,
+                "w": 102,
+                "h": 237
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NW_16": {
+            "frame": {
+                "x": 318,
+                "y": 490,
+                "w": 102,
+                "h": 236
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 77,
+                "y": 6,
+                "w": 102,
+                "h": 236
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_NW_17": {
+            "frame": {
+                "x": 420,
+                "y": 490,
+                "w": 102,
+                "h": 236
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 77,
+                "y": 6,
+                "w": 102,
+                "h": 236
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_W_01": {
+            "frame": {
+                "x": 192,
+                "y": 249,
+                "w": 85,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 6,
+                "w": 85,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_W_02": {
+            "frame": {
+                "x": 277,
+                "y": 249,
+                "w": 76,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 6,
+                "w": 76,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_W_03": {
+            "frame": {
+                "x": 1243,
+                "y": 490,
+                "w": 85,
+                "h": 235
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 79,
+                "y": 8,
+                "w": 85,
+                "h": 235
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_W_04": {
+            "frame": {
+                "x": 3427,
+                "y": 490,
+                "w": 114,
+                "h": 231
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 49,
+                "y": 13,
+                "w": 114,
+                "h": 231
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_W_05": {
+            "frame": {
+                "x": 1328,
+                "y": 490,
+                "w": 120,
+                "h": 235
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 42,
+                "y": 15,
+                "w": 120,
+                "h": 235
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_W_06": {
+            "frame": {
+                "x": 3171,
+                "y": 249,
+                "w": 97,
+                "h": 238
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 66,
+                "y": 12,
+                "w": 97,
+                "h": 238
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_W_07": {
+            "frame": {
+                "x": 2603,
+                "y": 490,
+                "w": 126,
+                "h": 233
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 36,
+                "y": 17,
+                "w": 126,
+                "h": 233
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_W_08": {
+            "frame": {
+                "x": 1448,
+                "y": 490,
+                "w": 101,
+                "h": 235
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 62,
+                "y": 15,
+                "w": 101,
+                "h": 235
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_W_09": {
+            "frame": {
+                "x": 2380,
+                "y": 249,
+                "w": 98,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 66,
+                "y": 11,
+                "w": 98,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_W_10": {
+            "frame": {
+                "x": 1549,
+                "y": 490,
+                "w": 89,
+                "h": 235
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 9,
+                "w": 89,
+                "h": 235
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_W_11": {
+            "frame": {
+                "x": 1638,
+                "y": 490,
+                "w": 86,
+                "h": 235
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 7,
+                "w": 86,
+                "h": 235
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_W_12": {
+            "frame": {
+                "x": 2478,
+                "y": 249,
+                "w": 82,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 5,
+                "w": 82,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_W_13": {
+            "frame": {
+                "x": 2131,
+                "y": 0,
+                "w": 79,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 4,
+                "w": 79,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_W_14": {
+            "frame": {
+                "x": 748,
+                "y": 0,
+                "w": 80,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 3,
+                "w": 80,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_W_15": {
+            "frame": {
+                "x": 828,
+                "y": 0,
+                "w": 79,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 3,
+                "w": 79,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_W_16": {
+            "frame": {
+                "x": 1681,
+                "y": 0,
+                "w": 81,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 4,
+                "w": 81,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_W_17": {
+            "frame": {
+                "x": 3062,
+                "y": 0,
+                "w": 82,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 5,
+                "w": 82,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SW_01": {
+            "frame": {
+                "x": 907,
+                "y": 0,
+                "w": 71,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 5,
+                "w": 71,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SW_02": {
+            "frame": {
+                "x": 978,
+                "y": 0,
+                "w": 68,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 5,
+                "w": 68,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SW_03": {
+            "frame": {
+                "x": 2560,
+                "y": 249,
+                "w": 67,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 8,
+                "w": 67,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SW_04": {
+            "frame": {
+                "x": 1724,
+                "y": 490,
+                "w": 67,
+                "h": 235
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 15,
+                "w": 67,
+                "h": 235
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SW_05": {
+            "frame": {
+                "x": 3268,
+                "y": 249,
+                "w": 68,
+                "h": 238
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 18,
+                "w": 68,
+                "h": 238
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SW_06": {
+            "frame": {
+                "x": 3144,
+                "y": 0,
+                "w": 69,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 14,
+                "w": 69,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SW_07": {
+            "frame": {
+                "x": 522,
+                "y": 490,
+                "w": 68,
+                "h": 236
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 20,
+                "w": 68,
+                "h": 236
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SW_08": {
+            "frame": {
+                "x": 2627,
+                "y": 249,
+                "w": 74,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 17,
+                "w": 74,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SW_09": {
+            "frame": {
+                "x": 2210,
+                "y": 0,
+                "w": 73,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 13,
+                "w": 73,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SW_10": {
+            "frame": {
+                "x": 2701,
+                "y": 249,
+                "w": 72,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 10,
+                "w": 72,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SW_11": {
+            "frame": {
+                "x": 3336,
+                "y": 249,
+                "w": 71,
+                "h": 238
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 7,
+                "w": 71,
+                "h": 238
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SW_12": {
+            "frame": {
+                "x": 2283,
+                "y": 0,
+                "w": 69,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 4,
+                "w": 69,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SW_13": {
+            "frame": {
+                "x": 136,
+                "y": 0,
+                "w": 68,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 2,
+                "w": 68,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SW_14": {
+            "frame": {
+                "x": 0,
+                "y": 0,
+                "w": 67,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 1,
+                "w": 67,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SW_15": {
+            "frame": {
+                "x": 67,
+                "y": 0,
+                "w": 69,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 1,
+                "w": 69,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SW_16": {
+            "frame": {
+                "x": 204,
+                "y": 0,
+                "w": 71,
+                "h": 247
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 3,
+                "w": 71,
+                "h": 247
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_attack_SW_17": {
+            "frame": {
+                "x": 433,
+                "y": 0,
+                "w": 73,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 4,
+                "w": 73,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        }
+    },
+    "meta": {
+        "app": "https://pixelspritefx.com",
+        "version": "1.0",
+        "image": "attack.png",
+        "format": "RGBA8888",
+        "size": {
+            "w": 4073,
+            "h": 955
+        },
+        "scale": "1"
+    }
+}

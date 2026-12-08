@@ -1,0 +1,3215 @@
+{
+    "frames": {
+        "woman_idle_S_01": {
+            "frame": {
+                "x": 1267,
+                "y": 502,
+                "w": 82,
+                "h": 247
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 2,
+                "w": 82,
+                "h": 247
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_S_02": {
+            "frame": {
+                "x": 1349,
+                "y": 502,
+                "w": 82,
+                "h": 247
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 2,
+                "w": 82,
+                "h": 247
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_S_03": {
+            "frame": {
+                "x": 1431,
+                "y": 502,
+                "w": 82,
+                "h": 247
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 2,
+                "w": 82,
+                "h": 247
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_S_04": {
+            "frame": {
+                "x": 1513,
+                "y": 502,
+                "w": 82,
+                "h": 247
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 2,
+                "w": 82,
+                "h": 247
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_S_05": {
+            "frame": {
+                "x": 2005,
+                "y": 502,
+                "w": 82,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 3,
+                "w": 82,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_S_06": {
+            "frame": {
+                "x": 2087,
+                "y": 502,
+                "w": 82,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 3,
+                "w": 82,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_S_07": {
+            "frame": {
+                "x": 2415,
+                "y": 502,
+                "w": 82,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 4,
+                "w": 82,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_S_08": {
+            "frame": {
+                "x": 2497,
+                "y": 502,
+                "w": 82,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 4,
+                "w": 82,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_S_09": {
+            "frame": {
+                "x": 2825,
+                "y": 502,
+                "w": 82,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 5,
+                "w": 82,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_S_10": {
+            "frame": {
+                "x": 2907,
+                "y": 502,
+                "w": 82,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 5,
+                "w": 82,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_S_11": {
+            "frame": {
+                "x": 2989,
+                "y": 502,
+                "w": 82,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 5,
+                "w": 82,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_S_12": {
+            "frame": {
+                "x": 3071,
+                "y": 502,
+                "w": 82,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 5,
+                "w": 82,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_S_13": {
+            "frame": {
+                "x": 2579,
+                "y": 502,
+                "w": 82,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 4,
+                "w": 82,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_S_14": {
+            "frame": {
+                "x": 2661,
+                "y": 502,
+                "w": 82,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 4,
+                "w": 82,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_S_15": {
+            "frame": {
+                "x": 2743,
+                "y": 502,
+                "w": 82,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 4,
+                "w": 82,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_S_16": {
+            "frame": {
+                "x": 2169,
+                "y": 502,
+                "w": 82,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 3,
+                "w": 82,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_S_17": {
+            "frame": {
+                "x": 2251,
+                "y": 502,
+                "w": 82,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 3,
+                "w": 82,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_S_18": {
+            "frame": {
+                "x": 2333,
+                "y": 502,
+                "w": 82,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 3,
+                "w": 82,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_S_19": {
+            "frame": {
+                "x": 1595,
+                "y": 502,
+                "w": 82,
+                "h": 247
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 2,
+                "w": 82,
+                "h": 247
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_S_20": {
+            "frame": {
+                "x": 1677,
+                "y": 502,
+                "w": 82,
+                "h": 247
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 2,
+                "w": 82,
+                "h": 247
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SE_01": {
+            "frame": {
+                "x": 1251,
+                "y": 0,
+                "w": 69,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 1,
+                "w": 69,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SE_02": {
+            "frame": {
+                "x": 1320,
+                "y": 0,
+                "w": 69,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 1,
+                "w": 69,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SE_03": {
+            "frame": {
+                "x": 1389,
+                "y": 0,
+                "w": 69,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 1,
+                "w": 69,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SE_04": {
+            "frame": {
+                "x": 660,
+                "y": 252,
+                "w": 69,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 2,
+                "w": 69,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SE_05": {
+            "frame": {
+                "x": 729,
+                "y": 252,
+                "w": 69,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 2,
+                "w": 69,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SE_06": {
+            "frame": {
+                "x": 798,
+                "y": 252,
+                "w": 69,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 2,
+                "w": 69,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SE_07": {
+            "frame": {
+                "x": 2664,
+                "y": 252,
+                "w": 69,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 3,
+                "w": 69,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SE_08": {
+            "frame": {
+                "x": 2733,
+                "y": 252,
+                "w": 69,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 3,
+                "w": 69,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SE_09": {
+            "frame": {
+                "x": 2802,
+                "y": 252,
+                "w": 69,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 3,
+                "w": 69,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SE_10": {
+            "frame": {
+                "x": 2871,
+                "y": 252,
+                "w": 69,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 3,
+                "w": 69,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SE_11": {
+            "frame": {
+                "x": 2940,
+                "y": 252,
+                "w": 69,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 3,
+                "w": 69,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SE_12": {
+            "frame": {
+                "x": 3009,
+                "y": 252,
+                "w": 69,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 3,
+                "w": 69,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SE_13": {
+            "frame": {
+                "x": 3078,
+                "y": 252,
+                "w": 69,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 3,
+                "w": 69,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SE_14": {
+            "frame": {
+                "x": 3147,
+                "y": 252,
+                "w": 69,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 3,
+                "w": 69,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SE_15": {
+            "frame": {
+                "x": 3216,
+                "y": 252,
+                "w": 69,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 3,
+                "w": 69,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SE_16": {
+            "frame": {
+                "x": 867,
+                "y": 252,
+                "w": 69,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 2,
+                "w": 69,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SE_17": {
+            "frame": {
+                "x": 936,
+                "y": 252,
+                "w": 69,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 2,
+                "w": 69,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SE_18": {
+            "frame": {
+                "x": 1005,
+                "y": 252,
+                "w": 69,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 2,
+                "w": 69,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SE_19": {
+            "frame": {
+                "x": 1458,
+                "y": 0,
+                "w": 69,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 1,
+                "w": 69,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SE_20": {
+            "frame": {
+                "x": 1527,
+                "y": 0,
+                "w": 69,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 1,
+                "w": 69,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_E_01": {
+            "frame": {
+                "x": 1596,
+                "y": 0,
+                "w": 63,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 0,
+                "w": 63,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_E_02": {
+            "frame": {
+                "x": 1659,
+                "y": 0,
+                "w": 63,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 0,
+                "w": 63,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_E_03": {
+            "frame": {
+                "x": 1722,
+                "y": 0,
+                "w": 63,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 0,
+                "w": 63,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_E_04": {
+            "frame": {
+                "x": 1074,
+                "y": 252,
+                "w": 63,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 1,
+                "w": 63,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_E_05": {
+            "frame": {
+                "x": 1137,
+                "y": 252,
+                "w": 63,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 1,
+                "w": 63,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_E_06": {
+            "frame": {
+                "x": 1200,
+                "y": 252,
+                "w": 63,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 1,
+                "w": 63,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_E_07": {
+            "frame": {
+                "x": 1263,
+                "y": 252,
+                "w": 63,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 1,
+                "w": 63,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_E_08": {
+            "frame": {
+                "x": 3285,
+                "y": 252,
+                "w": 63,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 2,
+                "w": 63,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_E_09": {
+            "frame": {
+                "x": 3348,
+                "y": 252,
+                "w": 64,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 2,
+                "w": 64,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_E_10": {
+            "frame": {
+                "x": 3412,
+                "y": 252,
+                "w": 64,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 2,
+                "w": 64,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_E_11": {
+            "frame": {
+                "x": 3476,
+                "y": 252,
+                "w": 65,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 2,
+                "w": 65,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_E_12": {
+            "frame": {
+                "x": 3541,
+                "y": 252,
+                "w": 65,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 2,
+                "w": 65,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_E_13": {
+            "frame": {
+                "x": 3606,
+                "y": 252,
+                "w": 64,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 2,
+                "w": 64,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_E_14": {
+            "frame": {
+                "x": 3670,
+                "y": 252,
+                "w": 63,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 2,
+                "w": 63,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_E_15": {
+            "frame": {
+                "x": 1326,
+                "y": 252,
+                "w": 63,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 1,
+                "w": 63,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_E_16": {
+            "frame": {
+                "x": 1389,
+                "y": 252,
+                "w": 63,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 1,
+                "w": 63,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_E_17": {
+            "frame": {
+                "x": 1452,
+                "y": 252,
+                "w": 63,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 1,
+                "w": 63,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_E_18": {
+            "frame": {
+                "x": 1515,
+                "y": 252,
+                "w": 63,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 1,
+                "w": 63,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_E_19": {
+            "frame": {
+                "x": 1578,
+                "y": 252,
+                "w": 63,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 1,
+                "w": 63,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_E_20": {
+            "frame": {
+                "x": 1785,
+                "y": 0,
+                "w": 63,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 0,
+                "w": 63,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NE_01": {
+            "frame": {
+                "x": 1848,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NE_02": {
+            "frame": {
+                "x": 1915,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NE_03": {
+            "frame": {
+                "x": 1982,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NE_04": {
+            "frame": {
+                "x": 2049,
+                "y": 0,
+                "w": 68,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 0,
+                "w": 68,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NE_05": {
+            "frame": {
+                "x": 2117,
+                "y": 0,
+                "w": 68,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 0,
+                "w": 68,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NE_06": {
+            "frame": {
+                "x": 2185,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NE_07": {
+            "frame": {
+                "x": 2252,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NE_08": {
+            "frame": {
+                "x": 2319,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NE_09": {
+            "frame": {
+                "x": 2386,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NE_10": {
+            "frame": {
+                "x": 2453,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NE_11": {
+            "frame": {
+                "x": 2520,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NE_12": {
+            "frame": {
+                "x": 2587,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NE_13": {
+            "frame": {
+                "x": 2654,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NE_14": {
+            "frame": {
+                "x": 2721,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NE_15": {
+            "frame": {
+                "x": 2788,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NE_16": {
+            "frame": {
+                "x": 2855,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NE_17": {
+            "frame": {
+                "x": 2922,
+                "y": 0,
+                "w": 68,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 0,
+                "w": 68,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NE_18": {
+            "frame": {
+                "x": 2990,
+                "y": 0,
+                "w": 68,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 0,
+                "w": 68,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NE_19": {
+            "frame": {
+                "x": 3058,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NE_20": {
+            "frame": {
+                "x": 3125,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 0,
+                "w": 67,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_N_01": {
+            "frame": {
+                "x": 3733,
+                "y": 252,
+                "w": 82,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 1,
+                "w": 82,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_N_02": {
+            "frame": {
+                "x": 3815,
+                "y": 252,
+                "w": 82,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 1,
+                "w": 82,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_N_03": {
+            "frame": {
+                "x": 3897,
+                "y": 252,
+                "w": 82,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 1,
+                "w": 82,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_N_04": {
+            "frame": {
+                "x": 3979,
+                "y": 252,
+                "w": 82,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 1,
+                "w": 82,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_N_05": {
+            "frame": {
+                "x": 0,
+                "y": 502,
+                "w": 82,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 1,
+                "w": 82,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_N_06": {
+            "frame": {
+                "x": 82,
+                "y": 502,
+                "w": 82,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 1,
+                "w": 82,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_N_07": {
+            "frame": {
+                "x": 164,
+                "y": 502,
+                "w": 82,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 1,
+                "w": 82,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_N_08": {
+            "frame": {
+                "x": 246,
+                "y": 502,
+                "w": 82,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 1,
+                "w": 82,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_N_09": {
+            "frame": {
+                "x": 328,
+                "y": 502,
+                "w": 82,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 1,
+                "w": 82,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_N_10": {
+            "frame": {
+                "x": 1759,
+                "y": 502,
+                "w": 82,
+                "h": 247
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 2,
+                "w": 82,
+                "h": 247
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_N_11": {
+            "frame": {
+                "x": 1841,
+                "y": 502,
+                "w": 82,
+                "h": 247
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 2,
+                "w": 82,
+                "h": 247
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_N_12": {
+            "frame": {
+                "x": 1923,
+                "y": 502,
+                "w": 82,
+                "h": 247
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 2,
+                "w": 82,
+                "h": 247
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_N_13": {
+            "frame": {
+                "x": 410,
+                "y": 502,
+                "w": 82,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 1,
+                "w": 82,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_N_14": {
+            "frame": {
+                "x": 492,
+                "y": 502,
+                "w": 82,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 1,
+                "w": 82,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_N_15": {
+            "frame": {
+                "x": 574,
+                "y": 502,
+                "w": 82,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 1,
+                "w": 82,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_N_16": {
+            "frame": {
+                "x": 656,
+                "y": 502,
+                "w": 82,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 1,
+                "w": 82,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_N_17": {
+            "frame": {
+                "x": 738,
+                "y": 502,
+                "w": 82,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 1,
+                "w": 82,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_N_18": {
+            "frame": {
+                "x": 820,
+                "y": 502,
+                "w": 82,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 1,
+                "w": 82,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_N_19": {
+            "frame": {
+                "x": 902,
+                "y": 502,
+                "w": 82,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 1,
+                "w": 82,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_N_20": {
+            "frame": {
+                "x": 984,
+                "y": 502,
+                "w": 82,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 1,
+                "w": 82,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NW_01": {
+            "frame": {
+                "x": 3192,
+                "y": 0,
+                "w": 69,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 3,
+                "w": 69,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NW_02": {
+            "frame": {
+                "x": 3261,
+                "y": 0,
+                "w": 69,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 3,
+                "w": 69,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NW_03": {
+            "frame": {
+                "x": 3330,
+                "y": 0,
+                "w": 69,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 3,
+                "w": 69,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NW_04": {
+            "frame": {
+                "x": 3399,
+                "y": 0,
+                "w": 69,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 3,
+                "w": 69,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NW_05": {
+            "frame": {
+                "x": 3468,
+                "y": 0,
+                "w": 69,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 3,
+                "w": 69,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NW_06": {
+            "frame": {
+                "x": 3537,
+                "y": 0,
+                "w": 69,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 3,
+                "w": 69,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NW_07": {
+            "frame": {
+                "x": 1641,
+                "y": 252,
+                "w": 69,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 4,
+                "w": 69,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NW_08": {
+            "frame": {
+                "x": 1710,
+                "y": 252,
+                "w": 69,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 4,
+                "w": 69,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NW_09": {
+            "frame": {
+                "x": 1779,
+                "y": 252,
+                "w": 69,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 4,
+                "w": 69,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NW_10": {
+            "frame": {
+                "x": 1848,
+                "y": 252,
+                "w": 69,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 4,
+                "w": 69,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NW_11": {
+            "frame": {
+                "x": 1917,
+                "y": 252,
+                "w": 69,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 4,
+                "w": 69,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NW_12": {
+            "frame": {
+                "x": 1986,
+                "y": 252,
+                "w": 69,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 4,
+                "w": 69,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NW_13": {
+            "frame": {
+                "x": 2055,
+                "y": 252,
+                "w": 69,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 4,
+                "w": 69,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NW_14": {
+            "frame": {
+                "x": 2124,
+                "y": 252,
+                "w": 69,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 4,
+                "w": 69,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NW_15": {
+            "frame": {
+                "x": 2193,
+                "y": 252,
+                "w": 69,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 4,
+                "w": 69,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NW_16": {
+            "frame": {
+                "x": 3606,
+                "y": 0,
+                "w": 69,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 3,
+                "w": 69,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NW_17": {
+            "frame": {
+                "x": 3675,
+                "y": 0,
+                "w": 69,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 3,
+                "w": 69,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NW_18": {
+            "frame": {
+                "x": 3744,
+                "y": 0,
+                "w": 69,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 3,
+                "w": 69,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NW_19": {
+            "frame": {
+                "x": 3813,
+                "y": 0,
+                "w": 69,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 3,
+                "w": 69,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_NW_20": {
+            "frame": {
+                "x": 3882,
+                "y": 0,
+                "w": 69,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 3,
+                "w": 69,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_W_01": {
+            "frame": {
+                "x": 0,
+                "y": 0,
+                "w": 65,
+                "h": 252
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 3,
+                "w": 65,
+                "h": 252
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_W_02": {
+            "frame": {
+                "x": 65,
+                "y": 0,
+                "w": 65,
+                "h": 252
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 3,
+                "w": 65,
+                "h": 252
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_W_03": {
+            "frame": {
+                "x": 195,
+                "y": 0,
+                "w": 65,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 4,
+                "w": 65,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_W_04": {
+            "frame": {
+                "x": 260,
+                "y": 0,
+                "w": 65,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 4,
+                "w": 65,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_W_05": {
+            "frame": {
+                "x": 325,
+                "y": 0,
+                "w": 65,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 4,
+                "w": 65,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_W_06": {
+            "frame": {
+                "x": 390,
+                "y": 0,
+                "w": 65,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 4,
+                "w": 65,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_W_07": {
+            "frame": {
+                "x": 3951,
+                "y": 0,
+                "w": 65,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 5,
+                "w": 65,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_W_08": {
+            "frame": {
+                "x": 4016,
+                "y": 0,
+                "w": 65,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 5,
+                "w": 65,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_W_09": {
+            "frame": {
+                "x": 0,
+                "y": 252,
+                "w": 65,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 5,
+                "w": 65,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_W_10": {
+            "frame": {
+                "x": 65,
+                "y": 252,
+                "w": 65,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 5,
+                "w": 65,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_W_11": {
+            "frame": {
+                "x": 130,
+                "y": 252,
+                "w": 65,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 5,
+                "w": 65,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_W_12": {
+            "frame": {
+                "x": 195,
+                "y": 252,
+                "w": 65,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 5,
+                "w": 65,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_W_13": {
+            "frame": {
+                "x": 260,
+                "y": 252,
+                "w": 65,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 5,
+                "w": 65,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_W_14": {
+            "frame": {
+                "x": 325,
+                "y": 252,
+                "w": 65,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 5,
+                "w": 65,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_W_15": {
+            "frame": {
+                "x": 455,
+                "y": 0,
+                "w": 65,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 4,
+                "w": 65,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_W_16": {
+            "frame": {
+                "x": 520,
+                "y": 0,
+                "w": 65,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 4,
+                "w": 65,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_W_17": {
+            "frame": {
+                "x": 585,
+                "y": 0,
+                "w": 65,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 4,
+                "w": 65,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_W_18": {
+            "frame": {
+                "x": 650,
+                "y": 0,
+                "w": 65,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 4,
+                "w": 65,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_W_19": {
+            "frame": {
+                "x": 715,
+                "y": 0,
+                "w": 65,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 4,
+                "w": 65,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_W_20": {
+            "frame": {
+                "x": 130,
+                "y": 0,
+                "w": 65,
+                "h": 252
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 3,
+                "w": 65,
+                "h": 252
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SW_01": {
+            "frame": {
+                "x": 780,
+                "y": 0,
+                "w": 67,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 3,
+                "w": 67,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SW_02": {
+            "frame": {
+                "x": 847,
+                "y": 0,
+                "w": 67,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 3,
+                "w": 67,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SW_03": {
+            "frame": {
+                "x": 914,
+                "y": 0,
+                "w": 67,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 3,
+                "w": 67,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SW_04": {
+            "frame": {
+                "x": 981,
+                "y": 0,
+                "w": 68,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 3,
+                "w": 68,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SW_05": {
+            "frame": {
+                "x": 390,
+                "y": 252,
+                "w": 68,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 4,
+                "w": 68,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SW_06": {
+            "frame": {
+                "x": 458,
+                "y": 252,
+                "w": 67,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 4,
+                "w": 67,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SW_07": {
+            "frame": {
+                "x": 2262,
+                "y": 252,
+                "w": 67,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 5,
+                "w": 67,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SW_08": {
+            "frame": {
+                "x": 2329,
+                "y": 252,
+                "w": 67,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 5,
+                "w": 67,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SW_09": {
+            "frame": {
+                "x": 2396,
+                "y": 252,
+                "w": 67,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 5,
+                "w": 67,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SW_10": {
+            "frame": {
+                "x": 1066,
+                "y": 502,
+                "w": 67,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 6,
+                "w": 67,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SW_11": {
+            "frame": {
+                "x": 1133,
+                "y": 502,
+                "w": 67,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 6,
+                "w": 67,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SW_12": {
+            "frame": {
+                "x": 1200,
+                "y": 502,
+                "w": 67,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 6,
+                "w": 67,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SW_13": {
+            "frame": {
+                "x": 2463,
+                "y": 252,
+                "w": 67,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 5,
+                "w": 67,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SW_14": {
+            "frame": {
+                "x": 2530,
+                "y": 252,
+                "w": 67,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 5,
+                "w": 67,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SW_15": {
+            "frame": {
+                "x": 2597,
+                "y": 252,
+                "w": 67,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 5,
+                "w": 67,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SW_16": {
+            "frame": {
+                "x": 525,
+                "y": 252,
+                "w": 67,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 4,
+                "w": 67,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SW_17": {
+            "frame": {
+                "x": 592,
+                "y": 252,
+                "w": 68,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 4,
+                "w": 68,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SW_18": {
+            "frame": {
+                "x": 1049,
+                "y": 0,
+                "w": 68,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 3,
+                "w": 68,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SW_19": {
+            "frame": {
+                "x": 1117,
+                "y": 0,
+                "w": 67,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 3,
+                "w": 67,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "woman_idle_SW_20": {
+            "frame": {
+                "x": 1184,
+                "y": 0,
+                "w": 67,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 3,
+                "w": 67,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        }
+    },
+    "meta": {
+        "app": "https://pixelspritefx.com",
+        "version": "1.0",
+        "image": "idle.png",
+        "format": "RGBA8888",
+        "size": {
+            "w": 4081,
+            "h": 750
+        },
+        "scale": "1"
+    }
+}

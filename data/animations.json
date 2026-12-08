@@ -1,0 +1,21 @@
+
+{
+    "woman": {
+        "idle": {
+            "scale_multiplier": 1.0,
+            "loop": true
+        },
+        "walk": {
+            "scale_multiplier": 1.0,
+            "loop": true
+        },
+        "attack": {
+            "scale_multiplier": 1.0,
+            "loop": false
+        },
+        "death": {
+            "scale_multiplier": 1.0,
+            "loop": false
+        }
+    }
+}

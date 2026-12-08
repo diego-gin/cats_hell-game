@@ -1,5 +1,6 @@
 
-import math, pygame
+import math
+import pygame
 
 from settings import PlayerSettings
 
@@ -28,7 +29,7 @@ class Player:
 
         camera_z = self.z + self.camera_height
 
-        return x, y, camera_z        
+        return x, y, camera_z
 
 
     def rotate(self, mouse_dx, mouse_dy):
@@ -159,7 +160,7 @@ class Player:
 
             return PlayerSettings.SPEED + remaining_speed
 
-        return PlayerSettings.SPEED            
+        return PlayerSettings.SPEED
 
 
     def update_crouch(self, dt, keys, get_support_height):

@@ -1,0 +1,1775 @@
+{
+    "frames": {
+        "g-man_attack_S_01": {
+            "frame": {
+                "x": 541,
+                "y": 485,
+                "w": 94,
+                "h": 205
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 47,
+                "w": 94,
+                "h": 205
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_S_02": {
+            "frame": {
+                "x": 300,
+                "y": 485,
+                "w": 92,
+                "h": 207
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 44,
+                "w": 92,
+                "h": 207
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_S_03": {
+            "frame": {
+                "x": 3624,
+                "y": 251,
+                "w": 95,
+                "h": 209
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 42,
+                "w": 95,
+                "h": 209
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_S_04": {
+            "frame": {
+                "x": 1837,
+                "y": 251,
+                "w": 116,
+                "h": 218
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 32,
+                "w": 116,
+                "h": 218
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_S_05": {
+            "frame": {
+                "x": 1323,
+                "y": 251,
+                "w": 103,
+                "h": 223
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 26,
+                "w": 103,
+                "h": 223
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_S_06": {
+            "frame": {
+                "x": 343,
+                "y": 251,
+                "w": 106,
+                "h": 232
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 20,
+                "w": 106,
+                "h": 232
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_S_07": {
+            "frame": {
+                "x": 3376,
+                "y": 0,
+                "w": 106,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 72,
+                "y": 13,
+                "w": 106,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_S_08": {
+            "frame": {
+                "x": 2626,
+                "y": 0,
+                "w": 98,
+                "h": 243
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 77,
+                "y": 8,
+                "w": 98,
+                "h": 243
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_S_09": {
+            "frame": {
+                "x": 1745,
+                "y": 0,
+                "w": 91,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 5,
+                "w": 91,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_S_10": {
+            "frame": {
+                "x": 844,
+                "y": 0,
+                "w": 93,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 4,
+                "w": 93,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_S_11": {
+            "frame": {
+                "x": 74,
+                "y": 0,
+                "w": 98,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 3,
+                "w": 98,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_SE_01": {
+            "frame": {
+                "x": 635,
+                "y": 485,
+                "w": 98,
+                "h": 205
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 47,
+                "w": 98,
+                "h": 205
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_SE_02": {
+            "frame": {
+                "x": 3719,
+                "y": 251,
+                "w": 100,
+                "h": 209
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 73,
+                "y": 43,
+                "w": 100,
+                "h": 209
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_SE_03": {
+            "frame": {
+                "x": 2990,
+                "y": 251,
+                "w": 90,
+                "h": 212
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 40,
+                "w": 90,
+                "h": 212
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_SE_04": {
+            "frame": {
+                "x": 1531,
+                "y": 251,
+                "w": 90,
+                "h": 219
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 32,
+                "w": 90,
+                "h": 219
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_SE_05": {
+            "frame": {
+                "x": 981,
+                "y": 251,
+                "w": 117,
+                "h": 225
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 98,
+                "y": 26,
+                "w": 117,
+                "h": 225
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_SE_06": {
+            "frame": {
+                "x": 557,
+                "y": 251,
+                "w": 108,
+                "h": 231
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 19,
+                "w": 108,
+                "h": 231
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_SE_07": {
+            "frame": {
+                "x": 3689,
+                "y": 0,
+                "w": 107,
+                "h": 237
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 89,
+                "y": 12,
+                "w": 107,
+                "h": 237
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_SE_08": {
+            "frame": {
+                "x": 2724,
+                "y": 0,
+                "w": 106,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 7,
+                "w": 106,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_SE_09": {
+            "frame": {
+                "x": 2225,
+                "y": 0,
+                "w": 106,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 4,
+                "w": 106,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_SE_10": {
+            "frame": {
+                "x": 1281,
+                "y": 0,
+                "w": 104,
+                "h": 247
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 2,
+                "w": 104,
+                "h": 247
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_SE_11": {
+            "frame": {
+                "x": 1385,
+                "y": 0,
+                "w": 99,
+                "h": 247
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 80,
+                "y": 3,
+                "w": 99,
+                "h": 247
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_E_01": {
+            "frame": {
+                "x": 733,
+                "y": 485,
+                "w": 140,
+                "h": 205
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 35,
+                "y": 45,
+                "w": 140,
+                "h": 205
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_E_02": {
+            "frame": {
+                "x": 392,
+                "y": 485,
+                "w": 149,
+                "h": 207
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 32,
+                "y": 43,
+                "w": 149,
+                "h": 207
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_E_03": {
+            "frame": {
+                "x": 3331,
+                "y": 251,
+                "w": 145,
+                "h": 210
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 39,
+                "y": 40,
+                "w": 145,
+                "h": 210
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_E_04": {
+            "frame": {
+                "x": 1621,
+                "y": 251,
+                "w": 105,
+                "h": 219
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 79,
+                "y": 31,
+                "w": 105,
+                "h": 219
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_E_05": {
+            "frame": {
+                "x": 773,
+                "y": 251,
+                "w": 105,
+                "h": 226
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 100,
+                "y": 24,
+                "w": 105,
+                "h": 226
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_E_06": {
+            "frame": {
+                "x": 117,
+                "y": 251,
+                "w": 113,
+                "h": 233
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 109,
+                "y": 17,
+                "w": 113,
+                "h": 233
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_E_07": {
+            "frame": {
+                "x": 3160,
+                "y": 0,
+                "w": 99,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 101,
+                "y": 10,
+                "w": 99,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_E_08": {
+            "frame": {
+                "x": 2132,
+                "y": 0,
+                "w": 93,
+                "h": 245
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 95,
+                "y": 5,
+                "w": 93,
+                "h": 245
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_E_09": {
+            "frame": {
+                "x": 937,
+                "y": 0,
+                "w": 94,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 2,
+                "w": 94,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_E_10": {
+            "frame": {
+                "x": 497,
+                "y": 0,
+                "w": 94,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 1,
+                "w": 94,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_E_11": {
+            "frame": {
+                "x": 1031,
+                "y": 0,
+                "w": 91,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 1,
+                "w": 91,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_NE_01": {
+            "frame": {
+                "x": 0,
+                "y": 485,
+                "w": 152,
+                "h": 208
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 30,
+                "y": 44,
+                "w": 152,
+                "h": 208
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_NE_02": {
+            "frame": {
+                "x": 3177,
+                "y": 251,
+                "w": 154,
+                "h": 211
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 28,
+                "y": 41,
+                "w": 154,
+                "h": 211
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_NE_03": {
+            "frame": {
+                "x": 3476,
+                "y": 251,
+                "w": 148,
+                "h": 210
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 35,
+                "y": 37,
+                "w": 148,
+                "h": 210
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_NE_04": {
+            "frame": {
+                "x": 1726,
+                "y": 251,
+                "w": 111,
+                "h": 219
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 29,
+                "w": 111,
+                "h": 219
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_NE_05": {
+            "frame": {
+                "x": 665,
+                "y": 251,
+                "w": 108,
+                "h": 227
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 80,
+                "y": 21,
+                "w": 108,
+                "h": 227
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_NE_06": {
+            "frame": {
+                "x": 3796,
+                "y": 0,
+                "w": 117,
+                "h": 235
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 89,
+                "y": 14,
+                "w": 117,
+                "h": 235
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_NE_07": {
+            "frame": {
+                "x": 2937,
+                "y": 0,
+                "w": 117,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 8,
+                "w": 117,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_NE_08": {
+            "frame": {
+                "x": 1484,
+                "y": 0,
+                "w": 96,
+                "h": 247
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 3,
+                "w": 96,
+                "h": 247
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_NE_09": {
+            "frame": {
+                "x": 591,
+                "y": 0,
+                "w": 71,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 1,
+                "w": 71,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_NE_10": {
+            "frame": {
+                "x": 172,
+                "y": 0,
+                "w": 60,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 0,
+                "w": 60,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_NE_11": {
+            "frame": {
+                "x": 0,
+                "y": 0,
+                "w": 74,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 0,
+                "w": 74,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_N_01": {
+            "frame": {
+                "x": 2751,
+                "y": 251,
+                "w": 94,
+                "h": 213
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 43,
+                "w": 94,
+                "h": 213
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_N_02": {
+            "frame": {
+                "x": 2344,
+                "y": 251,
+                "w": 92,
+                "h": 216
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 40,
+                "w": 92,
+                "h": 216
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_N_03": {
+            "frame": {
+                "x": 2159,
+                "y": 251,
+                "w": 95,
+                "h": 217
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 36,
+                "w": 95,
+                "h": 217
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_N_04": {
+            "frame": {
+                "x": 1953,
+                "y": 251,
+                "w": 116,
+                "h": 218
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 56,
+                "y": 27,
+                "w": 116,
+                "h": 218
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_N_05": {
+            "frame": {
+                "x": 878,
+                "y": 251,
+                "w": 103,
+                "h": 226
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 77,
+                "y": 20,
+                "w": 103,
+                "h": 226
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_N_06": {
+            "frame": {
+                "x": 3913,
+                "y": 0,
+                "w": 106,
+                "h": 234
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 74,
+                "y": 13,
+                "w": 106,
+                "h": 234
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_N_07": {
+            "frame": {
+                "x": 3054,
+                "y": 0,
+                "w": 106,
+                "h": 241
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 7,
+                "w": 106,
+                "h": 241
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_N_08": {
+            "frame": {
+                "x": 1836,
+                "y": 0,
+                "w": 98,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 3,
+                "w": 98,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_N_09": {
+            "frame": {
+                "x": 662,
+                "y": 0,
+                "w": 91,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 1,
+                "w": 91,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_N_10": {
+            "frame": {
+                "x": 232,
+                "y": 0,
+                "w": 93,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 0,
+                "w": 93,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_N_11": {
+            "frame": {
+                "x": 325,
+                "y": 0,
+                "w": 98,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 80,
+                "y": 0,
+                "w": 98,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_NW_01": {
+            "frame": {
+                "x": 3080,
+                "y": 251,
+                "w": 97,
+                "h": 212
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 43,
+                "w": 97,
+                "h": 212
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_NW_02": {
+            "frame": {
+                "x": 2547,
+                "y": 251,
+                "w": 99,
+                "h": 215
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 41,
+                "w": 99,
+                "h": 215
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_NW_03": {
+            "frame": {
+                "x": 2069,
+                "y": 251,
+                "w": 90,
+                "h": 218
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 36,
+                "w": 90,
+                "h": 218
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_NW_04": {
+            "frame": {
+                "x": 2254,
+                "y": 251,
+                "w": 90,
+                "h": 217
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 67,
+                "y": 27,
+                "w": 90,
+                "h": 217
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_NW_05": {
+            "frame": {
+                "x": 1098,
+                "y": 251,
+                "w": 117,
+                "h": 224
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 41,
+                "y": 20,
+                "w": 117,
+                "h": 224
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_NW_06": {
+            "frame": {
+                "x": 449,
+                "y": 251,
+                "w": 108,
+                "h": 232
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 55,
+                "y": 13,
+                "w": 108,
+                "h": 232
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_NW_07": {
+            "frame": {
+                "x": 3581,
+                "y": 0,
+                "w": 108,
+                "h": 238
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 59,
+                "y": 8,
+                "w": 108,
+                "h": 238
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_NW_08": {
+            "frame": {
+                "x": 2830,
+                "y": 0,
+                "w": 107,
+                "h": 242
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 64,
+                "y": 5,
+                "w": 107,
+                "h": 242
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_NW_09": {
+            "frame": {
+                "x": 2331,
+                "y": 0,
+                "w": 106,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 67,
+                "y": 3,
+                "w": 106,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_NW_10": {
+            "frame": {
+                "x": 1934,
+                "y": 0,
+                "w": 104,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 71,
+                "y": 2,
+                "w": 104,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_NW_11": {
+            "frame": {
+                "x": 1122,
+                "y": 0,
+                "w": 99,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 77,
+                "y": 1,
+                "w": 99,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_W_01": {
+            "frame": {
+                "x": 873,
+                "y": 485,
+                "w": 140,
+                "h": 205
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 45,
+                "w": 140,
+                "h": 205
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_W_02": {
+            "frame": {
+                "x": 3819,
+                "y": 251,
+                "w": 149,
+                "h": 209
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 42,
+                "w": 149,
+                "h": 209
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_W_03": {
+            "frame": {
+                "x": 2845,
+                "y": 251,
+                "w": 145,
+                "h": 213
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 72,
+                "y": 37,
+                "w": 145,
+                "h": 213
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_W_04": {
+            "frame": {
+                "x": 2646,
+                "y": 251,
+                "w": 105,
+                "h": 215
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 72,
+                "y": 29,
+                "w": 105,
+                "h": 215
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_W_05": {
+            "frame": {
+                "x": 1426,
+                "y": 251,
+                "w": 105,
+                "h": 223
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 51,
+                "y": 22,
+                "w": 105,
+                "h": 223
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_W_06": {
+            "frame": {
+                "x": 230,
+                "y": 251,
+                "w": 113,
+                "h": 233
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 34,
+                "y": 15,
+                "w": 113,
+                "h": 233
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_W_07": {
+            "frame": {
+                "x": 3482,
+                "y": 0,
+                "w": 99,
+                "h": 239
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 56,
+                "y": 10,
+                "w": 99,
+                "h": 239
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_W_08": {
+            "frame": {
+                "x": 2437,
+                "y": 0,
+                "w": 93,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 68,
+                "y": 6,
+                "w": 93,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_W_09": {
+            "frame": {
+                "x": 2038,
+                "y": 0,
+                "w": 94,
+                "h": 246
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 72,
+                "y": 4,
+                "w": 94,
+                "h": 246
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_W_10": {
+            "frame": {
+                "x": 1580,
+                "y": 0,
+                "w": 94,
+                "h": 247
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 74,
+                "y": 3,
+                "w": 94,
+                "h": 247
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_W_11": {
+            "frame": {
+                "x": 753,
+                "y": 0,
+                "w": 91,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 75,
+                "y": 2,
+                "w": 91,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_SW_01": {
+            "frame": {
+                "x": 1013,
+                "y": 485,
+                "w": 152,
+                "h": 203
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 74,
+                "y": 46,
+                "w": 152,
+                "h": 203
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_SW_02": {
+            "frame": {
+                "x": 1165,
+                "y": 485,
+                "w": 154,
+                "h": 203
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 74,
+                "y": 45,
+                "w": 154,
+                "h": 203
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_SW_03": {
+            "frame": {
+                "x": 152,
+                "y": 485,
+                "w": 148,
+                "h": 208
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 73,
+                "y": 40,
+                "w": 148,
+                "h": 208
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_SW_04": {
+            "frame": {
+                "x": 2436,
+                "y": 251,
+                "w": 111,
+                "h": 216
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 69,
+                "y": 31,
+                "w": 111,
+                "h": 216
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_SW_05": {
+            "frame": {
+                "x": 1215,
+                "y": 251,
+                "w": 108,
+                "h": 224
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 68,
+                "y": 24,
+                "w": 108,
+                "h": 224
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_SW_06": {
+            "frame": {
+                "x": 0,
+                "y": 251,
+                "w": 117,
+                "h": 234
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 50,
+                "y": 18,
+                "w": 117,
+                "h": 234
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_SW_07": {
+            "frame": {
+                "x": 3259,
+                "y": 0,
+                "w": 117,
+                "h": 240
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 45,
+                "y": 12,
+                "w": 117,
+                "h": 240
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_SW_08": {
+            "frame": {
+                "x": 2530,
+                "y": 0,
+                "w": 96,
+                "h": 244
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 67,
+                "y": 8,
+                "w": 96,
+                "h": 244
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_SW_09": {
+            "frame": {
+                "x": 1674,
+                "y": 0,
+                "w": 71,
+                "h": 247
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 5,
+                "w": 71,
+                "h": 247
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_SW_10": {
+            "frame": {
+                "x": 1221,
+                "y": 0,
+                "w": 60,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 4,
+                "w": 60,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_attack_SW_11": {
+            "frame": {
+                "x": 423,
+                "y": 0,
+                "w": 74,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 3,
+                "w": 74,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        }
+    },
+    "meta": {
+        "app": "https://pixelspritefx.com",
+        "version": "1.0",
+        "image": "attack.png",
+        "format": "RGBA8888",
+        "size": {
+            "w": 4019,
+            "h": 693
+        },
+        "scale": "1"
+    }
+}

@@ -1,0 +1,2255 @@
+{
+    "frames": {
+        "g-man_walk_S_01": {
+            "frame": {
+                "x": 1113,
+                "y": 255,
+                "w": 71,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 6,
+                "w": 71,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_S_02": {
+            "frame": {
+                "x": 1184,
+                "y": 255,
+                "w": 71,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 95,
+                "y": 5,
+                "w": 71,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_S_03": {
+            "frame": {
+                "x": 964,
+                "y": 0,
+                "w": 71,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 95,
+                "y": 3,
+                "w": 71,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_S_04": {
+            "frame": {
+                "x": 1035,
+                "y": 0,
+                "w": 71,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 95,
+                "y": 1,
+                "w": 71,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_S_05": {
+            "frame": {
+                "x": 1106,
+                "y": 0,
+                "w": 71,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 0,
+                "w": 71,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_S_06": {
+            "frame": {
+                "x": 73,
+                "y": 255,
+                "w": 71,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 1,
+                "w": 71,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_S_07": {
+            "frame": {
+                "x": 1255,
+                "y": 255,
+                "w": 72,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 3,
+                "w": 72,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_S_08": {
+            "frame": {
+                "x": 1327,
+                "y": 255,
+                "w": 73,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 6,
+                "w": 73,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_S_09": {
+            "frame": {
+                "x": 1400,
+                "y": 255,
+                "w": 73,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 5,
+                "w": 73,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_S_10": {
+            "frame": {
+                "x": 1177,
+                "y": 0,
+                "w": 72,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 3,
+                "w": 72,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_S_11": {
+            "frame": {
+                "x": 1249,
+                "y": 0,
+                "w": 71,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 1,
+                "w": 71,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_S_12": {
+            "frame": {
+                "x": 1320,
+                "y": 0,
+                "w": 71,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 89,
+                "y": 0,
+                "w": 71,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_S_13": {
+            "frame": {
+                "x": 144,
+                "y": 255,
+                "w": 71,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 1,
+                "w": 71,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_S_14": {
+            "frame": {
+                "x": 1473,
+                "y": 255,
+                "w": 72,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 3,
+                "w": 72,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SE_01": {
+            "frame": {
+                "x": 2863,
+                "y": 255,
+                "w": 106,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 5,
+                "w": 106,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SE_02": {
+            "frame": {
+                "x": 3934,
+                "y": 255,
+                "w": 103,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 77,
+                "y": 5,
+                "w": 103,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SE_03": {
+            "frame": {
+                "x": 2730,
+                "y": 0,
+                "w": 98,
+                "h": 252
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 73,
+                "y": 2,
+                "w": 98,
+                "h": 252
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SE_04": {
+            "frame": {
+                "x": 1391,
+                "y": 0,
+                "w": 80,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 82,
+                "y": 0,
+                "w": 80,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SE_05": {
+            "frame": {
+                "x": 1471,
+                "y": 0,
+                "w": 66,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 0,
+                "w": 66,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SE_06": {
+            "frame": {
+                "x": 2828,
+                "y": 0,
+                "w": 72,
+                "h": 252
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 89,
+                "y": 0,
+                "w": 72,
+                "h": 252
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SE_07": {
+            "frame": {
+                "x": 1545,
+                "y": 255,
+                "w": 80,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 3,
+                "w": 80,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SE_08": {
+            "frame": {
+                "x": 1625,
+                "y": 255,
+                "w": 86,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 5,
+                "w": 86,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SE_09": {
+            "frame": {
+                "x": 1711,
+                "y": 255,
+                "w": 82,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 83,
+                "y": 5,
+                "w": 82,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SE_10": {
+            "frame": {
+                "x": 1537,
+                "y": 0,
+                "w": 78,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 2,
+                "w": 78,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SE_11": {
+            "frame": {
+                "x": 1615,
+                "y": 0,
+                "w": 73,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 1,
+                "w": 73,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SE_12": {
+            "frame": {
+                "x": 72,
+                "y": 0,
+                "w": 67,
+                "h": 254
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 0,
+                "w": 67,
+                "h": 254
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SE_13": {
+            "frame": {
+                "x": 2900,
+                "y": 0,
+                "w": 81,
+                "h": 252
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 1,
+                "w": 81,
+                "h": 252
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SE_14": {
+            "frame": {
+                "x": 2969,
+                "y": 255,
+                "w": 95,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 3,
+                "w": 95,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_E_01": {
+            "frame": {
+                "x": 0,
+                "y": 507,
+                "w": 119,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 79,
+                "y": 5,
+                "w": 119,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_E_02": {
+            "frame": {
+                "x": 887,
+                "y": 507,
+                "w": 117,
+                "h": 247
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 71,
+                "y": 5,
+                "w": 117,
+                "h": 247
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_E_03": {
+            "frame": {
+                "x": 1793,
+                "y": 255,
+                "w": 110,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 65,
+                "y": 2,
+                "w": 110,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_E_04": {
+            "frame": {
+                "x": 2981,
+                "y": 0,
+                "w": 85,
+                "h": 252
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 0,
+                "w": 85,
+                "h": 252
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_E_05": {
+            "frame": {
+                "x": 3066,
+                "y": 0,
+                "w": 51,
+                "h": 252
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 103,
+                "y": 0,
+                "w": 51,
+                "h": 252
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_E_06": {
+            "frame": {
+                "x": 3117,
+                "y": 0,
+                "w": 72,
+                "h": 252
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 0,
+                "w": 72,
+                "h": 252
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_E_07": {
+            "frame": {
+                "x": 1903,
+                "y": 255,
+                "w": 104,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 2,
+                "w": 104,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_E_08": {
+            "frame": {
+                "x": 119,
+                "y": 507,
+                "w": 120,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 78,
+                "y": 5,
+                "w": 120,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_E_09": {
+            "frame": {
+                "x": 3064,
+                "y": 255,
+                "w": 118,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 70,
+                "y": 5,
+                "w": 118,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_E_10": {
+            "frame": {
+                "x": 3189,
+                "y": 0,
+                "w": 111,
+                "h": 252
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 64,
+                "y": 2,
+                "w": 111,
+                "h": 252
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_E_11": {
+            "frame": {
+                "x": 1688,
+                "y": 0,
+                "w": 85,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 77,
+                "y": 1,
+                "w": 85,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_E_12": {
+            "frame": {
+                "x": 139,
+                "y": 0,
+                "w": 51,
+                "h": 254
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 103,
+                "y": 0,
+                "w": 51,
+                "h": 254
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_E_13": {
+            "frame": {
+                "x": 1773,
+                "y": 0,
+                "w": 73,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 99,
+                "y": 1,
+                "w": 73,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_E_14": {
+            "frame": {
+                "x": 2007,
+                "y": 255,
+                "w": 104,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 3,
+                "w": 104,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NE_01": {
+            "frame": {
+                "x": 2111,
+                "y": 255,
+                "w": 84,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 5,
+                "w": 84,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NE_02": {
+            "frame": {
+                "x": 2195,
+                "y": 255,
+                "w": 81,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 5,
+                "w": 81,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NE_03": {
+            "frame": {
+                "x": 1846,
+                "y": 0,
+                "w": 78,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 2,
+                "w": 78,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NE_04": {
+            "frame": {
+                "x": 3300,
+                "y": 0,
+                "w": 73,
+                "h": 252
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 87,
+                "y": 0,
+                "w": 73,
+                "h": 252
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NE_05": {
+            "frame": {
+                "x": 1924,
+                "y": 0,
+                "w": 66,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 0,
+                "w": 66,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NE_06": {
+            "frame": {
+                "x": 190,
+                "y": 0,
+                "w": 75,
+                "h": 254
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 0,
+                "w": 75,
+                "h": 254
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NE_07": {
+            "frame": {
+                "x": 2276,
+                "y": 255,
+                "w": 92,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 3,
+                "w": 92,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NE_08": {
+            "frame": {
+                "x": 239,
+                "y": 507,
+                "w": 101,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 5,
+                "w": 101,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NE_09": {
+            "frame": {
+                "x": 3182,
+                "y": 255,
+                "w": 100,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 80,
+                "y": 5,
+                "w": 100,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NE_10": {
+            "frame": {
+                "x": 3373,
+                "y": 0,
+                "w": 95,
+                "h": 252
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 2,
+                "w": 95,
+                "h": 252
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NE_11": {
+            "frame": {
+                "x": 3468,
+                "y": 0,
+                "w": 77,
+                "h": 252
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 1,
+                "w": 77,
+                "h": 252
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NE_12": {
+            "frame": {
+                "x": 265,
+                "y": 0,
+                "w": 66,
+                "h": 254
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 0,
+                "w": 66,
+                "h": 254
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NE_13": {
+            "frame": {
+                "x": 331,
+                "y": 0,
+                "w": 73,
+                "h": 254
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 1,
+                "w": 73,
+                "h": 254
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NE_14": {
+            "frame": {
+                "x": 215,
+                "y": 255,
+                "w": 79,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 3,
+                "w": 79,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_N_01": {
+            "frame": {
+                "x": 3282,
+                "y": 255,
+                "w": 71,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 5,
+                "w": 71,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_N_02": {
+            "frame": {
+                "x": 2368,
+                "y": 255,
+                "w": 71,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 5,
+                "w": 71,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_N_03": {
+            "frame": {
+                "x": 1990,
+                "y": 0,
+                "w": 71,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 3,
+                "w": 71,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_N_04": {
+            "frame": {
+                "x": 294,
+                "y": 255,
+                "w": 71,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 1,
+                "w": 71,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_N_05": {
+            "frame": {
+                "x": 404,
+                "y": 0,
+                "w": 71,
+                "h": 254
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 0,
+                "w": 71,
+                "h": 254
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_N_06": {
+            "frame": {
+                "x": 475,
+                "y": 0,
+                "w": 71,
+                "h": 254
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 1,
+                "w": 71,
+                "h": 254
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_N_07": {
+            "frame": {
+                "x": 365,
+                "y": 255,
+                "w": 72,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 3,
+                "w": 72,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_N_08": {
+            "frame": {
+                "x": 3353,
+                "y": 255,
+                "w": 73,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 95,
+                "y": 5,
+                "w": 73,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_N_09": {
+            "frame": {
+                "x": 2439,
+                "y": 255,
+                "w": 73,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 5,
+                "w": 73,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_N_10": {
+            "frame": {
+                "x": 2061,
+                "y": 0,
+                "w": 72,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 3,
+                "w": 72,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_N_11": {
+            "frame": {
+                "x": 437,
+                "y": 255,
+                "w": 71,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 1,
+                "w": 71,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_N_12": {
+            "frame": {
+                "x": 2133,
+                "y": 0,
+                "w": 71,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 0,
+                "w": 71,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_N_13": {
+            "frame": {
+                "x": 546,
+                "y": 0,
+                "w": 71,
+                "h": 254
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 1,
+                "w": 71,
+                "h": 254
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_N_14": {
+            "frame": {
+                "x": 508,
+                "y": 255,
+                "w": 72,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 3,
+                "w": 72,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NW_01": {
+            "frame": {
+                "x": 340,
+                "y": 507,
+                "w": 106,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 68,
+                "y": 5,
+                "w": 106,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NW_02": {
+            "frame": {
+                "x": 446,
+                "y": 507,
+                "w": 103,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 5,
+                "w": 103,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NW_03": {
+            "frame": {
+                "x": 580,
+                "y": 255,
+                "w": 98,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 2,
+                "w": 98,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NW_04": {
+            "frame": {
+                "x": 2204,
+                "y": 0,
+                "w": 80,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 0,
+                "w": 80,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NW_05": {
+            "frame": {
+                "x": 617,
+                "y": 0,
+                "w": 66,
+                "h": 254
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 100,
+                "y": 0,
+                "w": 66,
+                "h": 254
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NW_06": {
+            "frame": {
+                "x": 0,
+                "y": 0,
+                "w": 72,
+                "h": 255
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 95,
+                "y": 0,
+                "w": 72,
+                "h": 255
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NW_07": {
+            "frame": {
+                "x": 3545,
+                "y": 0,
+                "w": 80,
+                "h": 252
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 2,
+                "w": 80,
+                "h": 252
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NW_08": {
+            "frame": {
+                "x": 3426,
+                "y": 255,
+                "w": 86,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 5,
+                "w": 86,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NW_09": {
+            "frame": {
+                "x": 2512,
+                "y": 255,
+                "w": 82,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 91,
+                "y": 5,
+                "w": 82,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NW_10": {
+            "frame": {
+                "x": 2284,
+                "y": 0,
+                "w": 78,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 2,
+                "w": 78,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NW_11": {
+            "frame": {
+                "x": 678,
+                "y": 255,
+                "w": 73,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 0,
+                "w": 73,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NW_12": {
+            "frame": {
+                "x": 3625,
+                "y": 0,
+                "w": 67,
+                "h": 252
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 102,
+                "y": 0,
+                "w": 67,
+                "h": 252
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NW_13": {
+            "frame": {
+                "x": 2362,
+                "y": 0,
+                "w": 81,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 0,
+                "w": 81,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_NW_14": {
+            "frame": {
+                "x": 751,
+                "y": 255,
+                "w": 95,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 73,
+                "y": 2,
+                "w": 95,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_W_01": {
+            "frame": {
+                "x": 549,
+                "y": 507,
+                "w": 120,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 58,
+                "y": 5,
+                "w": 120,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_W_02": {
+            "frame": {
+                "x": 3512,
+                "y": 255,
+                "w": 117,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 68,
+                "y": 4,
+                "w": 117,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_W_03": {
+            "frame": {
+                "x": 3692,
+                "y": 0,
+                "w": 110,
+                "h": 252
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 2,
+                "w": 110,
+                "h": 252
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_W_04": {
+            "frame": {
+                "x": 683,
+                "y": 0,
+                "w": 85,
+                "h": 254
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 0,
+                "w": 85,
+                "h": 254
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_W_05": {
+            "frame": {
+                "x": 768,
+                "y": 0,
+                "w": 51,
+                "h": 254
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 102,
+                "y": 0,
+                "w": 51,
+                "h": 254
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_W_06": {
+            "frame": {
+                "x": 819,
+                "y": 0,
+                "w": 72,
+                "h": 254
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 0,
+                "w": 72,
+                "h": 254
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_W_07": {
+            "frame": {
+                "x": 846,
+                "y": 255,
+                "w": 104,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 64,
+                "y": 2,
+                "w": 104,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_W_08": {
+            "frame": {
+                "x": 1004,
+                "y": 507,
+                "w": 120,
+                "h": 247
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 58,
+                "y": 5,
+                "w": 120,
+                "h": 247
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_W_09": {
+            "frame": {
+                "x": 669,
+                "y": 507,
+                "w": 118,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 68,
+                "y": 4,
+                "w": 118,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_W_10": {
+            "frame": {
+                "x": 3629,
+                "y": 255,
+                "w": 111,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 81,
+                "y": 2,
+                "w": 111,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_W_11": {
+            "frame": {
+                "x": 950,
+                "y": 255,
+                "w": 84,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 0,
+                "w": 84,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_W_12": {
+            "frame": {
+                "x": 3802,
+                "y": 0,
+                "w": 51,
+                "h": 252
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 102,
+                "y": 0,
+                "w": 51,
+                "h": 252
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_W_13": {
+            "frame": {
+                "x": 3853,
+                "y": 0,
+                "w": 72,
+                "h": 252
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 84,
+                "y": 0,
+                "w": 72,
+                "h": 252
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_W_14": {
+            "frame": {
+                "x": 2594,
+                "y": 255,
+                "w": 104,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 64,
+                "y": 2,
+                "w": 104,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SW_01": {
+            "frame": {
+                "x": 2698,
+                "y": 255,
+                "w": 84,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 86,
+                "y": 5,
+                "w": 84,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SW_02": {
+            "frame": {
+                "x": 2782,
+                "y": 255,
+                "w": 81,
+                "h": 250
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 90,
+                "y": 5,
+                "w": 81,
+                "h": 250
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SW_03": {
+            "frame": {
+                "x": 2443,
+                "y": 0,
+                "w": 78,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 92,
+                "y": 2,
+                "w": 78,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SW_04": {
+            "frame": {
+                "x": 891,
+                "y": 0,
+                "w": 73,
+                "h": 254
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 96,
+                "y": 0,
+                "w": 73,
+                "h": 254
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SW_05": {
+            "frame": {
+                "x": 2521,
+                "y": 0,
+                "w": 66,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 100,
+                "y": 0,
+                "w": 66,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SW_06": {
+            "frame": {
+                "x": 3925,
+                "y": 0,
+                "w": 75,
+                "h": 252
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 88,
+                "y": 0,
+                "w": 75,
+                "h": 252
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SW_07": {
+            "frame": {
+                "x": 3740,
+                "y": 255,
+                "w": 92,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 74,
+                "y": 3,
+                "w": 92,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SW_08": {
+            "frame": {
+                "x": 3832,
+                "y": 255,
+                "w": 102,
+                "h": 249
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 69,
+                "y": 5,
+                "w": 102,
+                "h": 249
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SW_09": {
+            "frame": {
+                "x": 787,
+                "y": 507,
+                "w": 100,
+                "h": 248
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 76,
+                "y": 5,
+                "w": 100,
+                "h": 248
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SW_10": {
+            "frame": {
+                "x": 4000,
+                "y": 0,
+                "w": 95,
+                "h": 252
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 85,
+                "y": 2,
+                "w": 95,
+                "h": 252
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SW_11": {
+            "frame": {
+                "x": 2587,
+                "y": 0,
+                "w": 77,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 94,
+                "y": 0,
+                "w": 77,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SW_12": {
+            "frame": {
+                "x": 2664,
+                "y": 0,
+                "w": 66,
+                "h": 253
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 97,
+                "y": 0,
+                "w": 66,
+                "h": 253
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SW_13": {
+            "frame": {
+                "x": 0,
+                "y": 255,
+                "w": 73,
+                "h": 252
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 93,
+                "y": 0,
+                "w": 73,
+                "h": 252
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "g-man_walk_SW_14": {
+            "frame": {
+                "x": 1034,
+                "y": 255,
+                "w": 79,
+                "h": 251
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 89,
+                "y": 2,
+                "w": 79,
+                "h": 251
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        }
+    },
+    "meta": {
+        "app": "https://pixelspritefx.com",
+        "version": "1.0",
+        "image": "walk.png",
+        "format": "RGBA8888",
+        "size": {
+            "w": 4095,
+            "h": 755
+        },
+        "scale": "1"
+    }
+}

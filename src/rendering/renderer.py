@@ -1,13 +1,30 @@
 
+import math
 import moderngl
 
 from pathlib import Path
 
 from settings import RenderSettings, DisplaySettings
 
+from entity.animation import (
+    load_animation,
+    get_animation_direction,
+    load_character_settings,
+    load_animation_settings,
+    calculate_base_scale,
+    calculate_render_scale,
+    Animation,
+)
+
+from .sprites import (
+    load_sprite_texture,
+    create_billboard,
+)
+
 from .camera import perspective, view_matrix
 from .display import Display
 from .geometry import create_world_geometry
+from .shadows import Shadow
 from .sky import Sky
 from .textures import (
     load_texture_settings,
@@ -26,6 +43,12 @@ class Renderer:
 
     def initialize_gameplay(self):
         self.program = self.load_shaders("world")
+
+        self.sprite_program = self.load_shaders("sprite")
+        self.sprite_program["sprite_texture"].value = 0
+
+        shadow_program = self.load_shaders("shadow")
+        self.shadow = Shadow(self.context, shadow_program,)
 
         self.sky_program = self.load_shaders("sky")
         self.sky = None
@@ -114,6 +137,148 @@ class Renderer:
         self.program["light_color"].value = normalized_color
 
 
+    def load_test_sprite(self):
+        directory = (
+            Path(__file__).resolve().parents[2]
+            / "assets"
+            / "sprites"
+            / "enemies"
+            / "woman"
+        )
+
+        self.sprite_animation = load_animation(
+            directory / "walk.json"
+        )
+
+        settings = load_character_settings()
+
+        character = settings["characters"]["woman"]
+
+        self.sprite_offset_z = character.get("offset_z", 0.0)
+
+        reference_name = character["reference_animation"]
+
+        reference_animation = load_animation(
+            directory / f"{reference_name}.json"
+        )
+
+        base_scale = calculate_base_scale(
+            character["height"],
+            reference_animation,
+        )
+
+        animations = load_animation_settings()
+
+        animation_settings = animations["woman"]["walk"]
+
+        animation_scale = animation_settings.get(
+            "scale_multiplier", 1.0
+        )
+
+        self.test_animation = Animation(
+            self.sprite_animation,
+            animation_settings,
+        )
+        
+        global_scale = settings["enemy_scale"]
+
+        self.sprite_scale = calculate_render_scale(
+            base_scale,
+            animation_scale,
+            global_scale,
+        )
+
+        self.sprite_texture = load_sprite_texture(
+            self.context,
+            directory / "walk.png",
+        )
+
+        self.sprite_buffer = self.context.buffer(
+            reserve=6 * 5 * 4,
+            dynamic=True,
+        )
+
+        self.sprite_vertex_array = self.context.vertex_array(
+            self.sprite_program,
+            [
+                (
+                    self.sprite_buffer,
+                    "3f 2f",
+                    "in_position",
+                    "in_uv",
+                ),
+            ],
+        )
+
+
+    def render_test_shadow(self, view):
+        position = (4.5, 4.5, 0.0)
+
+        radius = RenderSettings.SHADOW_RADIUS
+        opacity = RenderSettings.SHADOW_OPACITY
+
+        self.context.enable(moderngl.BLEND)
+
+        self.context.blend_func = (
+            moderngl.SRC_ALPHA,
+            moderngl.ONE_MINUS_SRC_ALPHA,
+        )
+
+        self.display.framebuffer.depth_mask = False
+
+        self.shadow.render(
+            position,
+            radius,
+            opacity,
+            self.projection,
+            view,
+        )
+
+        self.display.framebuffer.depth_mask = True
+
+        self.context.disable(moderngl.BLEND)
+
+
+    def render_test_sprite(self, view, camera_position):
+        position = (4.5, 4.5, self.sprite_offset_z)
+        size = (self.sprite_scale, self.sprite_scale)
+        entity_angle = 0.0
+
+        direction = get_animation_direction(
+            position,
+            entity_angle,
+            camera_position,
+        )
+
+        frame = self.test_animation.get_frame(direction)
+
+        dx = position[0] - camera_position[0]
+        dy = position[1] - camera_position[1]
+
+        billboard_angle = math.atan2(dy, dx)
+
+        vertices = create_billboard(
+            position,
+            billboard_angle,
+            size,
+            frame,
+        )
+
+        self.sprite_buffer.write(vertices.tobytes())
+
+        self.sprite_program["projection"].write(
+            self.projection.T.tobytes()
+        )
+
+        self.sprite_program["view"].write(
+            view.T.tobytes()
+        )
+
+        self.sprite_texture.use(location=0)
+
+        self.sprite_vertex_array.render(moderngl.TRIANGLES)
+
+
     def load_world(self, obstacles, width, height, fog, sky, lighting):
         geometry = create_world_geometry(
             obstacles, width, height
@@ -147,6 +312,8 @@ class Renderer:
             )
         else:
             self.sky = None
+
+        self.load_test_sprite()   
 
 
     def render_world(self, camera_position, angle, pitch):
@@ -185,6 +352,10 @@ class Renderer:
             texture.use(location=0)
 
             vertex_array.render(moderngl.TRIANGLES)
+
+        self.render_test_shadow(view)
+
+        self.render_test_sprite(view, camera_position)
 
 
     def present(self, canvas, screen_size, gameplay):
