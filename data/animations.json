@@ -7,15 +7,96 @@
         },
         "walk": {
             "scale_multiplier": 1.0,
+            "loop": true,
+            "fps": 22
+        },
+        "attack": {
+            "scale_multiplier": 1.0,
+            "impact_frame": 5,
+            "loop": false
+        },
+        "death": {
+            "scale_multiplier": 1.2,
+            "adaptive_tilt": false,
+            "max_tilt": 75.0,
+            "ground_reference": "last",
+            "blood_pool_offset": -0.3,
+            "offset_z": -0.05,
+            "loop": false
+        }
+    },
+    "hazmat": {
+        "idle": {
+            "scale_multiplier": 1.0,
+            "loop": true
+        },
+        "walk": {
+            "scale_multiplier": 1.0,
+            "loop": true,
+            "fps": 22
+        },
+        "attack": {
+            "scale_multiplier": 1.6,
+            "impact_frame": 5,
+            "loop": false
+        },
+        "death": {
+            "scale_multiplier": 2.0,
+            "adaptive_tilt": false,
+            "max_tilt": 75.0,
+            "ground_reference": "last",
+            "blood_pool_offset": -0.3,
+            "offset_z": -0.10,
+            "loop": false
+        }
+    },
+    "elite": {
+        "idle": {
+            "scale_multiplier": 1.0,
+            "loop": true
+        },
+        "run": {
+            "scale_multiplier": 1.0,
+            "loop": true
+        },
+        "fire": {
+            "scale_multiplier": 1.0,
+            "loop": true
+        },
+        "death": {
+            "scale_multiplier": 2.8,
+            "adaptive_tilt": false,
+            "max_tilt": 75.0,
+            "ground_reference": "last",
+            "blood_pool_offset": -0.3,
+            "offset_z": 0.0,
+            "loop": false
+        }
+    },
+    "gman": {
+        "still": {
+            "scale_multiplier": 1.0,
+            "loop": true
+        },
+        "walk": {
+            "scale_multiplier": 1.0,
             "loop": true
         },
         "attack": {
             "scale_multiplier": 1.0,
+            "impact_frame": 5,
             "loop": false
         },
         "death": {
-            "scale_multiplier": 1.0,
+            "scale_multiplier": 1.7,
+            "adaptive_tilt": false,
+            "max_tilt": 75.0,
+            "ground_reference": "last",
+            "blood_pool_offset": -0.3,
+            "offset_z": -0.05,
             "loop": false
         }
     }
+
+
 }

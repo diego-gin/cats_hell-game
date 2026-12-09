@@ -1,4 +1,7 @@
 
+from settings import PhysicsSettings
+
+
 def closest_point_on_segment(point, start, end):
     segment = end - start
     length_squared = segment.length_squared()
@@ -106,4 +109,46 @@ def get_collision_correction(center, radius, polygon):
     if penetration <= 0:
         return None
 
-    return normal * (penetration + 0.0001)
+    return normal * (penetration + PhysicsSettings.COLLISION_EPSILON)
+
+
+def get_circle_collision_correction(center, radius, other_center, other_radius):
+    offset = center - other_center
+
+    minimum_distance = radius + other_radius
+    distance = offset.length()
+
+    penetration = minimum_distance - distance
+
+    if penetration <= 0:
+        return None
+
+    if distance == 0:
+        normal = offset.copy()
+        normal.x = 1.0
+    else:
+        normal = offset / distance
+
+    correction = penetration + PhysicsSettings.COLLISION_EPSILON
+
+    return normal * correction
+
+
+def get_segment_intersection(start, end, edge_start, edge_end):
+    direction = end - start
+    edge = edge_end - edge_start
+
+    denominator = direction.cross(edge)
+
+    if abs(denominator) < PhysicsSettings.COLLISION_EPSILON:
+        return None
+
+    offset = edge_start - start
+
+    t = offset.cross(edge) / denominator
+    u = offset.cross(direction) / denominator
+
+    if 0.0 <= t <= 1.0 and 0.0 <= u <= 1.0:
+        return t
+
+    return None

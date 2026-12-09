@@ -6,52 +6,76 @@
             "offset_z": 0.0,
             "reference_animation": "walk",
             "animations": {
-                "walk": 1.0,
-                "death": 1.0
+                "move": "walk",
+                "death": "death"
             }
         },
         "woman": {
             "height": 1.65,
-            "offset_z": -0.02,
+            "radius": 0.25,
+            "speed": 1.5,
+            "attack_type": "melee",
+            "attack_damage": 15,
+            "attack_accuracy": 1.0,
+            "attack_rate": 1.0,
+            "offset_z": 0.0,
             "reference_animation": "idle",
             "animations": {
-                "idle": 1.0,
-                "walk": 1.0,
-                "attack": 1.0,
-                "death": 1.0
+                "idle": "idle",
+                "move": "walk",
+                "attack": "attack",
+                "death": "death"
             }
         },
         "hazmat": {
             "height": 1.80,
+            "radius": 0.30,
+            "speed": 1.2,
+            "attack_type": "melee",
+            "attack_damage": 20,
+            "attack_accuracy": 1.0,
+            "attack_rate": 1.0,
             "offset_z": 0.0,
             "reference_animation": "idle",
             "animations": {
-                "idle": 1.0,
-                "walk": 1.0,
-                "attack": 1.0,
-                "death": 1.0
+                "idle": "idle",
+                "move": "walk",
+                "attack": "attack",
+                "death": "death"
             }
         },
         "elite": {
             "height": 1.85,
+            "radius": 0.30,
+            "speed": 2.0,
+            "attack_type": "ranged",
+            "attack_damage": 7,
+            "attack_accuracy": 0.45,
+            "attack_rate": 4.0,
             "offset_z": 0.0,
             "reference_animation": "idle",
             "animations": {
-                "idle": 1.0,
-                "run": 1.0,
-                "fire": 1.0,
-                "death": 1.0
+                "idle": "idle",
+                "move": "run",
+                "attack": "fire",
+                "death": "death"
             }
         },
         "gman": {
             "height": 1.90,
+            "radius": 0.35,
+            "speed": 1.5,
+            "attack_type": "melee",
+            "attack_damage": 30,
+            "attack_accuracy": 1.0,
+            "attack_rate": 0.8,
             "offset_z": 0.0,
             "reference_animation": "still",
             "animations": {
-                "still": 1.0,
-                "walk": 1.0,
-                "attack": 1.0,
-                "death": 1.0
+                "idle": "still",
+                "move": "walk",
+                "attack": "attack",
+                "death": "death"
             }
         }
     }

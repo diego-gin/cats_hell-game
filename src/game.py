@@ -62,9 +62,10 @@ class Game:
 
 
     def load_gameplay(self):
-        from entity.player import Player
         from world import World
-
+        from entity.player import Player
+        from entity.enemy import Enemy
+        
         self.world = World()
         self.player = Player()
 
@@ -79,7 +80,27 @@ class Game:
             self.world.lighting,
         )
 
+        enemy_spawns = [
+            ("woman", (2.5, 5.5, 0.0)),
+            ("hazmat", (5.5, 4.5, 0.0)),
+            ("elite", (7.5, 4.5, 0.0)),
+            ("gman", (5.5, 7.0, 0.0)),
+        ]
 
+        self.enemies = []
+
+        for name, position in enemy_spawns:
+            self.renderer.load_character(name)
+
+            resources = self.renderer.character_resources[name]
+
+            enemy = Enemy(name, position, resources)
+
+            self.enemies.append(enemy)
+
+        self.world.entities = [self.player, *self.enemies,]
+
+        
     def start_game(self):
         if self.world is None:
             self.load_gameplay()
@@ -150,7 +171,38 @@ class Game:
                         self.set_state("paused")
 
                     elif event.key == pygame.K_SPACE:
-                        self.player.jump()                        
+                        self.player.jump()              
+
+
+                    elif event.key == pygame.K_1:
+                        for enemy in self.enemies:
+                            enemy.direction = pygame.Vector2()
+                            enemy.set_animation("idle")
+
+                    elif event.key == pygame.K_2:
+                        for enemy in self.enemies:
+                            enemy.set_animation("idle")
+                            enemy.direction = pygame.Vector2(0, 1)
+
+                    elif event.key == pygame.K_3:
+                        for enemy in self.enemies:
+                            enemy.set_animation("attack")
+
+                    elif event.key == pygame.K_4:
+                        for enemy in self.enemies:
+                            enemy.set_animation("death")
+
+                    elif event.key == pygame.K_5:
+                        self.player.take_damage(10)
+                        print("Health:", self.player.health)
+
+                    elif event.key == pygame.K_6:
+                        self.player.heal(10)
+                        print("Health:", self.player.health)       
+
+
+
+
 
                 elif event.type == pygame.MOUSEMOTION:
                     mouse_dx, mouse_dy = event.rel
@@ -187,7 +239,20 @@ class Game:
                 self.world.get_support_height,
             )
 
-            self.renderer.test_animation.update(dt)    
+            player_body_position = self.player.get_position()
+            player_eye_position = self.player.get_camera_position()
+
+            for enemy in self.enemies:
+                enemy.update(
+                    dt,
+                    self.world.check_collision,
+                    self.world.get_support_height,
+                    player_body_position,
+                    self.player.height,
+                    player_eye_position,
+                    self.world.has_line_of_sight,
+                    self.player.take_damage,
+                )
 
 
     def render_crosshair(self):
@@ -228,6 +293,7 @@ class Game:
                 camera_position,
                 self.player.angle,
                 self.player.pitch,
+                self.enemies,
             )
 
             self.render_crosshair()

@@ -53,24 +53,28 @@ def load_animation(path):
     directions = {}
 
     for name, properties in data["frames"].items():
-        _, direction, frame_number = name.rsplit("_", 2)
+        parts = name.rsplit("_", 2)
+
+        if parts[-1].isdigit():
+            _, direction, frame_number = parts
+            frame_number = int(frame_number)
+        else:
+            direction = parts[-1]
+            frame_number = 0
 
         frame = prepare_frame(properties, atlas_size)
 
         if direction not in directions:
             directions[direction] = {}
 
-        directions[direction][int(frame_number)] = frame
+        directions[direction][frame_number] = frame
 
     for direction, frames in directions.items():
         directions[direction] = [
             frames[number] for number in sorted(frames)
         ]
 
-    return {
-        "size": atlas_size,
-        "directions": directions,
-    }
+    return {"size": atlas_size, "directions": directions,}
 
 
 def load_character_settings():
@@ -106,6 +110,28 @@ def get_reference_height(animation):
         heights.append(height)
 
     return max(heights)
+
+
+def calculate_ground_offsets(animation, scale, reference):
+    ground_offsets = {}
+
+    for direction, frames in animation["directions"].items():
+        if reference == "last":
+            _, _, _, maximum_bottom = frames[-1]["bounds"]
+        else:
+            maximum_bottom = 0.0
+
+            for frame in frames:
+                _, _, _, bottom = frame["bounds"]
+
+                maximum_bottom = max(maximum_bottom, bottom)
+
+        ground_margin = 1.0 - maximum_bottom
+        ground_offset = -ground_margin * scale
+
+        ground_offsets[direction] = ground_offset
+
+    return ground_offsets
 
 
 def calculate_base_scale(height, reference_animation):

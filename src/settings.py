@@ -25,15 +25,27 @@ class RenderSettings:
     SHADOW_SOFTNESS = 0.5
     SHADOW_OFFSET = 0.002
 
+    # Blood
+    BLOOD_POOL_RADIUS = 0.5
+    BLOOD_POOL_GROWTH_TIME = 2.0
+
+
+class PhysicsSettings:
+    GRAVITY = 9.8
+    COLLISION_ITERATIONS = 4
+    COLLISION_EPSILON = 0.0001
+
+    # Movement
+    STEP_HEIGHT = 0.1
+
 
 class PlayerSettings:
+    HEIGHT = 0.90
+
     # Movement
     SPEED = 2.0
     RADIUS = 0.2
-    COLLISION_ITERATIONS = 4
-    COLLISION_EPSILON = 0.0001
-    STEP_HEIGHT = 0.1
-
+    
     # Camera
     CAMERA_HEIGHT = 0.75
     MAX_PITCH = 85.0
@@ -41,7 +53,6 @@ class PlayerSettings:
     MOUSE_SENSITIVITY_Y = 0.12
 
     # Jump
-    GRAVITY = 9.8
     JUMP_SPEED = 3.5
 
     # Crouch
@@ -50,15 +61,34 @@ class PlayerSettings:
     CROUCH_TRANSITION_SPEED = 2.0
 
     # Sprint
+    MAX_STAMINA = 1.0
     SPRINT_SPEED = 5.0
     SPRINT_DURATION = 2.0
     SPRINT_DECAY_DURATION = 1.0
     STAMINA_RECOVERY_TIME = 4.0
 
+    # Combat
+    MAX_HEALTH = 100
+
 
 class EnemySettings:
     SCALE = 0.6
 
+    FIELD_OF_VIEW = 90.0
+    EYE_HEIGHT_RATIO = 0.9
+    DETECTION_RADIUS = 7.0
+
+    MELEE_ATTACK_RADIUS = 0.8
+    MELEE_ATTACK_ANGLE = 90.0
+    RANGED_ATTACK_RADIUS = 5.0
+
+    IDLE_DURATION = (2.0, 4.0)
+    WANDER_DURATION = (0.5, 2.0)
+
+    NAVIGATION_DISTANCE = 0.4
+    NAVIGATION_INTERVAL = 0.4
+    NAVIGATION_ANGLES = (30, -30, 60, -60, 90, -90, 120, -120)
+    
 
 class AnimationSettings:
     FPS = 12

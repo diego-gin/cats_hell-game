@@ -4,24 +4,45 @@ import pygame
 
 from settings import PlayerSettings
 
+from .movement import move_horizontal, move_vertical
+from .weapons import Weapons
+
 
 class Player:
     def __init__(self):
         self.position = pygame.Vector2(2.5, 4.5)
         self.z = 0
+        self.support_height = 0.0
         self.vertical_velocity = 0.0
         self.grounded = True
 
+        self.radius = PlayerSettings.RADIUS
+
+        self.height = PlayerSettings.HEIGHT
+        self.solid = True
+        
         self.camera_height = PlayerSettings.CAMERA_HEIGHT
+
         self.crouching = False
 
-        self.stamina = 1.0
+        self.health = PlayerSettings.MAX_HEALTH
+        self.dead = False
+        
+        self.weapons = Weapons()
+
+        self.stamina = PlayerSettings.MAX_STAMINA
         self.sprinting = False
         self.sprint_decay = 0.0
         self.sprint_requested = False
 
         self.angle = 0.0
         self.pitch = 0.0
+
+
+    def get_position(self):
+        x, y = self.position
+
+        return x, y, self.z
 
 
     def get_camera_position(self):
@@ -44,77 +65,6 @@ class Player:
         )
 
 
-    def try_step(self, position, check_collision, get_support_height):
-        if not self.grounded:
-            return False
-
-        maximum_height = self.z + PlayerSettings.STEP_HEIGHT
-        maximum_height += PlayerSettings.COLLISION_EPSILON
-
-        support_height = get_support_height(
-            position, PlayerSettings.RADIUS, maximum_height
-        )
-
-        if support_height <= self.z:
-            return False
-
-        correction = check_collision(
-            position, PlayerSettings.RADIUS, support_height
-        )
-
-        if correction is not None:
-            return False
-
-        self.position = position
-        self.z = support_height
-
-        return True
-
-
-    def move_horizontal(self, displacement, check_collision, get_support_height):
-        next_position = self.position + displacement
-
-        for _ in range(PlayerSettings.COLLISION_ITERATIONS):
-            correction = check_collision(
-                next_position, PlayerSettings.RADIUS, self.z
-            )
-
-            if correction is None:
-                self.position = next_position
-                return
-
-            if self.try_step(
-                next_position, check_collision, get_support_height
-            ):
-                return
-
-            next_position += correction
-
-        if check_collision(
-            next_position, PlayerSettings.RADIUS, self.z
-        ) is None:
-            self.position = next_position
-
-
-    def move_vertical(self, dt, get_support_height):
-        support_height = get_support_height(
-            self.position, PlayerSettings.RADIUS, self.z
-        )
-
-        self.vertical_velocity -= PlayerSettings.GRAVITY * dt
-
-        next_z = self.z + self.vertical_velocity * dt
-
-        if self.vertical_velocity <= 0 and next_z <= support_height:
-            self.z = support_height
-            self.vertical_velocity = 0.0
-            self.grounded = True
-
-        else:
-            self.z = next_z
-            self.grounded = False
-
-
     def update_sprint(self, dt, keys, moving):
         shift_pressed = keys[pygame.K_LSHIFT]
 
@@ -123,15 +73,18 @@ class Player:
 
         can_sprint = moving and not self.crouching
 
-        if requested and can_sprint and self.stamina >= 1.0:
+        if not shift_pressed or not can_sprint:
+            self.sprinting = False
+            self.sprint_decay = 0.0
+
+        if requested and can_sprint and self.stamina >= PlayerSettings.MAX_STAMINA:
             self.sprinting = True
 
         if self.sprinting:
-            if can_sprint and shift_pressed:
-                consumption = dt / PlayerSettings.SPRINT_DURATION
-                self.stamina = max(0.0, self.stamina - consumption)
+            consumption = PlayerSettings.MAX_STAMINA * dt / PlayerSettings.SPRINT_DURATION
+            self.stamina = max(0.0, self.stamina - consumption)
 
-            if not can_sprint or not shift_pressed or self.stamina <= 0:
+            if self.stamina <= 0:
                 self.sprinting = False
                 self.sprint_decay = PlayerSettings.SPRINT_DECAY_DURATION
 
@@ -139,8 +92,8 @@ class Player:
             self.sprint_decay = max(0.0, self.sprint_decay - dt)
 
         else:
-            recovery = dt / PlayerSettings.STAMINA_RECOVERY_TIME
-            self.stamina = min(1.0, self.stamina + recovery)
+            recovery = PlayerSettings.MAX_STAMINA * dt / PlayerSettings.STAMINA_RECOVERY_TIME
+            self.stamina = min(PlayerSettings.MAX_STAMINA, self.stamina + recovery)
 
 
     def get_movement_speed(self):
@@ -186,6 +139,9 @@ class Player:
                 self.camera_height + transition
             )
 
+        height_difference = PlayerSettings.CAMERA_HEIGHT - self.camera_height
+        self.height = PlayerSettings.HEIGHT - height_difference
+
         if not self.grounded:
             height_difference = previous_height - self.camera_height
 
@@ -196,7 +152,7 @@ class Player:
 
             if height_difference < 0:
                 support_height = get_support_height(
-                    self.position, PlayerSettings.RADIUS, self.z
+                    self.position, self.radius, self.z
                 )
 
                 next_z = max(next_z, support_height)
@@ -210,6 +166,25 @@ class Player:
 
         self.vertical_velocity = PlayerSettings.JUMP_SPEED
         self.grounded = False
+
+
+    def take_damage(self, damage):
+        if self.dead:
+            return
+
+        self.health -= damage
+        self.health = max(0, self.health)
+
+        if self.health == 0:
+            self.dead = True
+
+
+    def heal(self, amount):
+        if self.dead:
+            return
+
+        self.health += amount
+        self.health = min(self.health, PlayerSettings.MAX_HEALTH)
 
 
     def update(self, dt, keys, check_collision, get_support_height):
@@ -246,10 +221,11 @@ class Player:
             speed = self.get_movement_speed()
             displacement = direction * speed * dt
 
-            self.move_horizontal(
+            move_horizontal(
+                self,
                 displacement,
                 check_collision,
                 get_support_height,
             )
 
-        self.move_vertical(dt, get_support_height)
+        move_vertical(self, dt, get_support_height)
