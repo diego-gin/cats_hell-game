@@ -1,5 +1,20 @@
 
 {
+    "cat": {
+        "walk": {
+            "scale_multiplier": 1.0,
+            "loop": true
+        },
+        "death": {
+            "scale_multiplier": 0.8,
+            "loop": false,
+            "ground_reference": "last",
+            "offset_z": 0.0,
+            "blood_pool_offset_x": 0.3,
+            "blood_pool_offset_y": -0.1,
+            "blood_pool_radius": 0.3
+        }
+    },
     "woman": {
         "idle": {
             "scale_multiplier": 1.0,
@@ -8,19 +23,26 @@
         "walk": {
             "scale_multiplier": 1.0,
             "loop": true,
-            "fps": 22
+            "fps": 22,
+            "sound_frames": {
+                "walk": [2, 6]
+            }
         },
         "attack": {
             "scale_multiplier": 1.0,
             "impact_frame": 5,
-            "loop": false
+            "loop": false,
+            "sound_frames": {
+                "attack": [5]
+            }
         },
         "death": {
             "scale_multiplier": 1.2,
             "adaptive_tilt": false,
             "max_tilt": 75.0,
             "ground_reference": "last",
-            "blood_pool_offset": -0.3,
+            "blood_pool_offset_x": 0.0,
+            "blood_pool_offset_y": -0.3,
             "offset_z": -0.05,
             "loop": false
         }
@@ -38,14 +60,18 @@
         "attack": {
             "scale_multiplier": 1.6,
             "impact_frame": 5,
-            "loop": false
+            "loop": false,
+            "sound_frames": {
+                "attack": [5]
+            }
         },
         "death": {
             "scale_multiplier": 2.0,
             "adaptive_tilt": false,
             "max_tilt": 75.0,
             "ground_reference": "last",
-            "blood_pool_offset": -0.3,
+            "blood_pool_offset_x": 0.0,
+            "blood_pool_offset_y": -0.3,
             "offset_z": -0.10,
             "loop": false
         }
@@ -68,7 +94,8 @@
             "adaptive_tilt": false,
             "max_tilt": 75.0,
             "ground_reference": "last",
-            "blood_pool_offset": -0.3,
+            "blood_pool_offset_x": 0.0,
+            "blood_pool_offset_y": -0.3,
             "offset_z": 0.0,
             "loop": false
         }
@@ -85,14 +112,18 @@
         "attack": {
             "scale_multiplier": 1.0,
             "impact_frame": 5,
-            "loop": false
+            "loop": false,
+            "sound_frames": {
+                "attack": [5]
+            }
         },
         "death": {
             "scale_multiplier": 1.7,
             "adaptive_tilt": false,
             "max_tilt": 75.0,
             "ground_reference": "last",
-            "blood_pool_offset": -0.3,
+            "blood_pool_offset_x": 0.0,
+            "blood_pool_offset_y": -0.3,
             "offset_z": -0.05,
             "loop": false
         }

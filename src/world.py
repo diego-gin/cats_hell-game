@@ -21,10 +21,7 @@ class World:
 
         self.sky = "city_dusk"
 
-        self.lighting = {
-            "luminosity": 0.65,
-            "light_color": (255, 208, 160),
-        }
+        self.lighting = {"luminosity": 0.65, "light_color": (255, 208, 160),}
 
         self.fog = {
             "enabled": True,
@@ -38,10 +35,7 @@ class World:
     def create_obstacle(self, points, height):
         polygon = tuple(pygame.Vector2(point) for point in points)
 
-        return {
-            "polygon": polygon,
-            "height": height,
-        }
+        return {"polygon": polygon, "height": height,}
 
 
     def create_obstacles(self):
@@ -96,9 +90,7 @@ class World:
 
             polygon = obstacle["polygon"]
 
-            correction = get_collision_correction(
-                position, radius, polygon
-            )
+            correction = get_collision_correction(position, radius, polygon)
 
             if correction is not None:
                 return correction
@@ -107,9 +99,7 @@ class World:
 
 
     def check_collision(self, entity, position, radius, z):
-        correction = self.check_obstacle_collision(
-            position, radius, z
-        )
+        correction = self.check_obstacle_collision(position, radius, z)
 
         if correction is not None:
             return correction
@@ -117,9 +107,7 @@ class World:
         if not entity.solid:
             return None
 
-        return self.check_entity_collision(
-            entity, position, radius, z
-        )
+        return self.check_entity_collision(entity, position, radius, z)
 
 
     def check_entity_collision(self, entity, position, radius, z):
@@ -182,9 +170,7 @@ class World:
                 )
 
                 if intersection is not None:
-                    intersection_z = (
-                        start_z + height_difference * intersection
-                    )
+                    intersection_z = (start_z + height_difference * intersection)
 
                     if 0.0 <= intersection_z <= height:
                         return False

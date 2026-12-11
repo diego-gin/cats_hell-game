@@ -45,6 +45,7 @@ class PlayerSettings:
     # Movement
     SPEED = 2.0
     RADIUS = 0.2
+    STEP_DISTANCE = 0.5
     
     # Camera
     CAMERA_HEIGHT = 0.75
@@ -94,21 +95,96 @@ class AnimationSettings:
     FPS = 12
 
 
+class DeathSettings:
+    SPRITE_ANGLE_OFFSET = -45.0
+
+    # Camera
+    CAMERA_DURATION = 2.0
+    CAMERA_DISTANCE = 1.5
+    CAMERA_HEIGHT = 1.2
+    CAMERA_ANGLE_OFFSET = 0.0
+    CAMERA_YAW_OFFSET = -5.0
+    CAMERA_PITCH_OFFSET = 8.0
+    CAMERA_COLLISION_STEP = 0.05
+
+
+class LoadingSettings:
+    DURATION = 4.0
+    FONT_SIZE = 18
+    TEXT_COLOR = (220, 220, 220)
+    BACKGROUND_COLOR = (20, 20, 20)
+
+
+class AudioSettings:
+    FREQUENCY = 44100
+    SAMPLE_SIZE = -16
+    CHANNELS = 2
+    BUFFER_SIZE = 512
+
+    # Mixer channels
+    MIXER_CHANNELS = 32
+    MENU_CHANNELS = 4
+    ENEMY_SLOTS = 4
+    CHANNELS_PER_ENEMY = 4
+
+    # Volume
+    MASTER_VOLUME = 1.0
+    MUSIC_VOLUME = 0.7
+    SFX_VOLUME = 0.8
+
+    # Music
+    MUSIC_FADE_IN = 1000
+    MUSIC_FADE_OUT = 1000
+
+    # Spatial audio
+    SOUND_RANGE = 6.0
+    SOUND_ACTIVATION_RANGE = 7.0
+
+
+class MenuSettings:
+
+    class Main:
+        BACKGROUND_COLOR = (20, 20, 20)
+
+        BUTTON_SIZE = 18
+        BUTTON_COLOR = (220, 220, 220)
+        BUTTON_HOVER_COLOR = (255, 190, 80)
+        BUTTON_POSITION_Y = 0.50
+        BUTTON_SPACING = 30
+
+    class Pause:
+        BUTTON_SIZE = 18
+        BUTTON_COLOR = (220, 220, 220)
+        BUTTON_HOVER_COLOR = (255, 190, 80)
+        BUTTON_POSITION_Y = 0.56
+        BUTTON_SPACING = 26
+
+        TITLE_FONT_SIZE = 28
+        TITLE_COLOR = (220, 220, 220)
+
+        OVERLAY_COLOR = (0, 0, 0, 150)
+        PANEL_COLOR = (20, 20, 20)
+        BORDER_COLOR = (40, 40, 40)
+        PANEL_SIZE = (280, 160)
+
+    class Death:
+        BUTTON_SIZE = 18
+        BUTTON_COLOR = (210, 210, 210)
+        BUTTON_HOVER_COLOR = (255, 255, 255)
+        BUTTON_POSITION_Y = 0.70
+        BUTTON_SPACING = 32
+
+        TITLE_FONT_SIZE = 48
+        TITLE_COLOR = (180, 20, 20)
+        TITLE_POSITION_Y = 0.30
+
+        FADE_DURATION = 0.8
+        FADE_OPACITY = 0.5
+
+
 class UISettings:
-    BACKGROUND_COLOR = (25, 25, 25)
+    
     CROSSHAIR_COLOR = (255, 255, 255)
-
-    # Menu
-    MENU_FONT_SIZE = 18
-    MENU_TEXT_COLOR = (220, 220, 220)
-    MENU_HOVER_COLOR = (255, 190, 80)
-
-    # Pause menu
-    PAUSE_OVERLAY_COLOR = (0, 0, 0, 150)
-    PAUSE_PANEL_COLOR = (25, 25, 25)
-    PAUSE_BORDER_COLOR = (100, 100, 100)
-    PAUSE_PANEL_SIZE = (340, 180)
-    PAUSE_TITLE_FONT_SIZE = 32
 
     # Cursor
     CURSOR_PATH = "assets/ui/cursor.png"

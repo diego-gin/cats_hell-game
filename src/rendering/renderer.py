@@ -3,7 +3,7 @@ import math
 import moderngl
 from pathlib import Path
 
-from settings import RenderSettings, DisplaySettings
+from settings import RenderSettings, DisplaySettings, DeathSettings
 
 from .camera import perspective, view_matrix
 from .display import Display
@@ -41,18 +41,11 @@ class Renderer:
         decal_program = self.load_shaders("decal")
 
         root = Path(__file__).resolve().parents[2]
+
         pool_path = root / "assets/sprites/effects/blood/pool.png"
+        pool_texture = load_sprite_texture(self.context, pool_path,)
 
-        pool_texture = load_sprite_texture(
-            self.context,
-            pool_path,
-        )
-
-        self.blood_pool = Decal(
-            self.context,
-            decal_program,
-            pool_texture,
-        )
+        self.blood_pool = Decal(self.context, decal_program, pool_texture,)
 
         self.sky_program = self.load_shaders("sky")
         self.sky = None
@@ -62,9 +55,7 @@ class Renderer:
         width, height = DisplaySettings.INTERNAL_SIZE
         aspect = width / height
 
-        self.projection = perspective(
-            RenderSettings.FOV, aspect, RenderSettings.NEAR_PLANE, RenderSettings.FAR_PLANE
-        )
+        self.projection = perspective(RenderSettings.FOV, aspect, RenderSettings.NEAR_PLANE, RenderSettings.FAR_PLANE)
 
         self.vertex_arrays = {}
         self.textures = {}
@@ -85,28 +76,16 @@ class Renderer:
         directory = Path(__file__).parent / "shaders"
 
         vertex_shader = (directory / f"{name}.vert").read_text()
-
         fragment_shader = (directory / f"{name}.frag").read_text()
 
-        return self.context.program(
-            vertex_shader=vertex_shader,
-            fragment_shader=fragment_shader,
-        )
+        return self.context.program(vertex_shader=vertex_shader, fragment_shader=fragment_shader,)
 
 
     def create_geometry(self, vertices):
         vertex_buffer = self.context.buffer(vertices.tobytes())
 
-        vertex_array = self.context.vertex_array(
-            self.program,
-            [
-                (
-                    vertex_buffer,
-                    "3f 2f",
-                    "in_position",
-                    "in_uv",
-                ),
-            ],
+        vertex_array = self.context.vertex_array(self.program,
+            [(vertex_buffer, "3f 2f", "in_position", "in_uv",),],
         )
 
         return vertex_array
@@ -117,11 +96,7 @@ class Renderer:
 
         color = (red / 255, green / 255, blue / 255,)
 
-        programs = (
-            self.program,
-            self.sprite_program,
-            self.blood_pool.program,
-        )
+        programs = (self.program, self.sprite_program, self.blood_pool.program,)
 
         for program in programs:
             program["fog_enabled"].value = fog["enabled"]
@@ -145,11 +120,7 @@ class Renderer:
 
         normalized_color = (red / 255, green / 255, blue / 255,)
 
-        programs = (
-            self.program,
-            self.sprite_program,
-            self.blood_pool.program,
-        )
+        programs = (self.program, self.sprite_program, self.blood_pool.program,)
 
         for program in programs:
             program["luminosity"].value = luminosity
@@ -165,10 +136,7 @@ class Renderer:
         textures = {}
 
         for animation_name, resource in resources["animations"].items():
-            texture = load_sprite_texture(
-                self.context,
-                resource["texture_path"],
-            )
+            texture = load_sprite_texture(self.context, resource["texture_path"],)
 
             textures[animation_name] = texture
 
@@ -177,21 +145,10 @@ class Renderer:
 
 
     def initialize_sprites(self):
-        self.sprite_buffer = self.context.buffer(
-            reserve=6 * 5 * 4,
-            dynamic=True,
-        )
+        self.sprite_buffer = self.context.buffer(reserve=6 * 5 * 4, dynamic=True,)
 
-        self.sprite_vertex_array = self.context.vertex_array(
-            self.sprite_program,
-            [
-                (
-                    self.sprite_buffer,
-                    "3f 2f",
-                    "in_position",
-                    "in_uv",
-                ),
-            ],
+        self.sprite_vertex_array = self.context.vertex_array(self.sprite_program, 
+            [(self.sprite_buffer, "3f 2f", "in_position", "in_uv",),],
         )
 
 
@@ -200,11 +157,7 @@ class Renderer:
         opacity = RenderSettings.SHADOW_OPACITY
 
         self.context.enable(moderngl.BLEND)
-
-        self.context.blend_func = (
-            moderngl.SRC_ALPHA,
-            moderngl.ONE_MINUS_SRC_ALPHA,
-        )
+        self.context.blend_func = (moderngl.SRC_ALPHA, moderngl.ONE_MINUS_SRC_ALPHA,)
 
         self.display.framebuffer.depth_mask = False
 
@@ -224,12 +177,10 @@ class Renderer:
     def render_blood_pool(self, position, radius, view):
         self.context.enable(moderngl.BLEND)
 
-        self.context.blend_func = (
-            moderngl.SRC_ALPHA,
-            moderngl.ONE_MINUS_SRC_ALPHA,
-        )
+        self.context.blend_func = (moderngl.SRC_ALPHA, moderngl.ONE_MINUS_SRC_ALPHA,)
 
         self.display.framebuffer.depth_mask = False
+
         self.context.depth_func = "<="
 
         self.blood_pool.render(
@@ -240,6 +191,7 @@ class Renderer:
         )
 
         self.context.depth_func = "<"
+
         self.display.framebuffer.depth_mask = True
 
         self.context.disable(moderngl.BLEND)
@@ -250,21 +202,17 @@ class Renderer:
 
         resource = entity.resources["animations"][entity.animation_name]
 
-        direction = get_animation_direction(
-            entity.get_position(),
-            entity.angle,
-            camera_position,
-        )
+        sprite_angle = entity.angle
+
+        if entity.name == "cat" and entity.animation_state == "death":
+            sprite_angle += math.radians(DeathSettings.SPRITE_ANGLE_OFFSET)
+
+        direction = get_animation_direction(entity.get_position(), sprite_angle, camera_position,)
 
         animation_offset_z = resource["settings"].get("offset_z", 0.0)
-
         ground_offset = resource["ground_offsets"].get(direction, 0.0)
 
-        offset_z = (
-            ground_offset
-            + entity.offset_z
-            + animation_offset_z
-        )
+        offset_z = (ground_offset + entity.offset_z + animation_offset_z)
 
         position = (x, y, z + offset_z)
 
@@ -285,13 +233,10 @@ class Renderer:
         if settings.get("adaptive_tilt", False):
             max_tilt = settings.get("max_tilt", 75.0)
 
-            tilt = calculate_billboard_tilt(
-                position,
-                camera_position,
-                max_tilt,
-            )
+            tilt = calculate_billboard_tilt(position, camera_position, max_tilt,)
 
         horizontal_offsets = settings.get("offset_x", {})
+
         offset_x = horizontal_offsets.get(direction, 0.0)
         offset_x /= 256.0    
 
@@ -307,14 +252,8 @@ class Renderer:
         texture = self.character_textures[entity.name][entity.animation_name]
 
         self.sprite_buffer.write(vertices.tobytes())
-
-        self.sprite_program["projection"].write(
-            self.projection.T.tobytes()
-        )
-
-        self.sprite_program["view"].write(
-            view.T.tobytes()
-        )
+        self.sprite_program["projection"].write(self.projection.T.tobytes())
+        self.sprite_program["view"].write(view.T.tobytes())
 
         texture.use(location=0)
 
@@ -322,9 +261,7 @@ class Renderer:
 
 
     def load_world(self, obstacles, width, height, fog, sky, lighting):
-        geometry = create_world_geometry(
-            obstacles, width, height
-        )
+        geometry = create_world_geometry(obstacles, width, height)
 
         self.blood_pool.load_geometry(geometry)
 
@@ -338,10 +275,7 @@ class Renderer:
 
         self.texture_settings = load_texture_settings()
 
-        self.textures = load_world_textures(
-            self.context,
-            self.texture_settings,
-        )
+        self.textures = load_world_textures(self.context, self.texture_settings,)
 
         self.configure_fog(fog)
 
@@ -382,7 +316,6 @@ class Renderer:
 
         for name, vertex_array in self.vertex_arrays.items():
             texture_name = self.surface_textures[name]
-
             texture = self.textures[texture_name]
             settings = self.texture_settings[texture_name]
 
@@ -395,38 +328,21 @@ class Renderer:
             vertex_array.render(moderngl.TRIANGLES)
 
         for entity in entities:
-            if entity.animation_state != "death":
-                continue
+            blood_pool = entity.blood_pool
 
-            if not entity.animation.finished or not entity.grounded:
-                continue
-
-            resource = entity.resources["animations"][entity.animation_name]
-            settings = resource["settings"]
-
-            offset = settings.get("blood_pool_offset", 0.0)
-
-            x, y = entity.position
-
-            x += math.cos(entity.angle) * offset
-            y += math.sin(entity.angle) * offset
-
-            position = (x, y, entity.support_height)
-
-            growth_time = RenderSettings.BLOOD_POOL_GROWTH_TIME
-
-            progress = min(entity.blood_pool_time / growth_time, 1.0)
-
-            radius = RenderSettings.BLOOD_POOL_RADIUS * progress
-
-            if radius > 0:
-                self.render_blood_pool(position, radius, view)
+            if blood_pool.radius > 0:
+                self.render_blood_pool(
+                    blood_pool.position,
+                    blood_pool.radius,
+                    view,
+                )
 
         for entity in entities:
             if entity.animation_state == "death":
                 continue
 
             x, y = entity.position
+
             shadow_position = (x, y, entity.support_height)
 
             self.render_shadow(shadow_position, view)

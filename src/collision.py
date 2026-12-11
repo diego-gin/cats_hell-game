@@ -25,10 +25,7 @@ def point_in_polygon(point, polygon):
     previous = polygon[-1]
 
     for current in polygon:
-        crosses_y = (
-            (current.y > point.y) !=
-            (previous.y > point.y)
-        )
+        crosses_y = ((current.y > point.y) != (previous.y > point.y))
 
         if crosses_y:
             height = previous.y - current.y
@@ -36,9 +33,7 @@ def point_in_polygon(point, polygon):
 
             offset_y = point.y - current.y
 
-            intersection_x = current.x + (
-                offset_y * width / height
-            )
+            intersection_x = current.x + (offset_y * width / height)
 
             if point.x < intersection_x:
                 inside = not inside
@@ -57,13 +52,9 @@ def circle_intersects_polygon(center, radius, polygon):
     previous = polygon[-1]
 
     for current in polygon:
-        closest = closest_point_on_segment(
-            center, previous, current
-        )
+        closest = closest_point_on_segment(center, previous, current)
 
-        distance_squared = center.distance_squared_to(
-            closest
-        )
+        distance_squared = center.distance_squared_to(closest)
 
         if distance_squared < radius_squared:
             return True
@@ -80,9 +71,7 @@ def get_collision_correction(center, radius, polygon):
     previous = polygon[-1]
 
     for current in polygon:
-        point = closest_point_on_segment(
-            center, previous, current
-        )
+        point = closest_point_on_segment(center, previous, current)
 
         distance = center.distance_squared_to(point)
 

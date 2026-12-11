@@ -174,33 +174,51 @@ def get_animation_direction(position, angle, camera_position):
 class Animation:
     def __init__(self, data, settings):
         self.directions = data["directions"]
-
-        self.fps = settings.get(
-            "fps", AnimationSettings.FPS
-        )
-
+        self.fps = settings.get("fps", AnimationSettings.FPS)
         self.loop = settings.get("loop", True)
-
+        self.sound_frames = settings.get("sound_frames", {})
         self.frame_count = len(self.directions["S"])
 
-        self.elapsed_time = 0.0
-        self.frame_index = 0
-        self.finished = False
+        self.reset()
 
 
     def reset(self):
         self.elapsed_time = 0.0
         self.frame_index = 0
         self.finished = False
+        self.previous_frame = -1
+
+
+    def get_sound_events(self, current_frame):
+        events = []
+
+        if not self.sound_frames:
+            return events
+
+        if not self.loop:
+            current_frame = min(current_frame, self.frame_count - 1)
+
+        for frame in range(self.previous_frame + 1, current_frame + 1):
+            frame_index = frame % self.frame_count
+
+            for effect_name, frames in self.sound_frames.items():
+                if frame_index in frames:
+                    events.append(effect_name)
+
+        return events
 
 
     def update(self, dt):
         if self.finished:
-            return
+            return []
 
         self.elapsed_time += dt
 
         frame_index = int(self.elapsed_time * self.fps)
+
+        events = self.get_sound_events(frame_index)
+
+        self.previous_frame = frame_index
 
         if self.loop:
             self.frame_index = frame_index % self.frame_count
@@ -211,6 +229,8 @@ class Animation:
 
         else:
             self.frame_index = frame_index
+
+        return events
 
 
     def get_frame(self, direction):

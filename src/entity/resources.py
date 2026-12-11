@@ -79,10 +79,11 @@ def load_character_resources(name):
         resource["ground_offsets"] = ground_offsets
 
     return {
-        "radius": character["radius"] * global_scale,
-        "speed": character["speed"],
+        "radius": character.get("radius", 0.0) * global_scale,
+        "speed": character.get("speed", 0.0),
         "attack_type": character.get("attack_type"),
         "attack_damage": character.get("attack_damage"),
+        "health": character.get("health"),
         "attack_accuracy": character.get("attack_accuracy"),
         "attack_rate": character.get("attack_rate"),
         "offset_z": character.get("offset_z", 0.0),
