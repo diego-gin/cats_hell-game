@@ -1,7 +1,9 @@
+import random
 
 import pygame
 
 from settings import AudioSettings
+
 from .resources import AudioResources
 from .emitter import SoundEmitter, get_available_channel
 
@@ -9,17 +11,36 @@ from .emitter import SoundEmitter, get_available_channel
 class AudioManager:
     def __init__(self):
         self.enabled = pygame.mixer.get_init() is not None
+
         self.resources = AudioResources()
 
         self.current_music = None
+        self.music_base_volume = 1.0
+
+        self.playlist = self.resources.get_music_playlist()
+        random.shuffle(self.playlist)
+
+        self.track_index = 0
+        self.track_duration = 0.0
+
+        self.playlist_active = False
+
+        self.music_gain = 1.0
+        self.pause_gain = 1.0
+        self.pause_target = 1.0
+
+        self.sound_playbacks = {}
+
         self.fading_out = False
         self.fade_elapsed = 0.0
         self.fade_start_volume = 0.0
 
         self.listener_position = (0.0, 0.0, 0.0)
         self.listener_angle = 0.0
+
         self.emitters = {}
         self.occupied_channels = {}
+
         self.waiting_enemies = []
         self.detected_enemies = []
 
@@ -32,10 +53,18 @@ class AudioManager:
         self.enemy_slots = []
 
         for slot_index in range(AudioSettings.ENEMY_SLOTS):
-            start = AudioSettings.MENU_CHANNELS + slot_index * AudioSettings.CHANNELS_PER_ENEMY
+            start = (
+                AudioSettings.MENU_CHANNELS
+                + slot_index * AudioSettings.CHANNELS_PER_ENEMY
+            )
             end = start + AudioSettings.CHANNELS_PER_ENEMY
 
-            self.enemy_slots.append({"channels": range(start, end),"emitter_id": None,})
+            self.enemy_slots.append(
+                {
+                    "channels": range(start, end),
+                    "emitter_id": None,
+                }
+            )
 
         if self.enabled:
             pygame.mixer.set_num_channels(AudioSettings.MIXER_CHANNELS)
@@ -43,8 +72,22 @@ class AudioManager:
 
             self.resources.preload_effects("menu.effects")
 
+    def get_sound_duration(self, category, effect_name, source=None):
+        if not self.enabled:
+            return None
 
-# SOUND EFFECTS
+        name = self.resources.get_sound_name(category, effect_name, source)
+
+        if name is None:
+            return None
+
+        sound = self.resources.get_sound(name)
+
+        if sound is None:
+            return None
+
+        return sound.get_length()
+
     def play_sound(self, category, effect_name, source=None):
         if not self.enabled:
             return
@@ -71,14 +114,29 @@ class AudioManager:
         if sound is None:
             return
 
-        volume = (AudioSettings.MASTER_VOLUME * AudioSettings.SFX_VOLUME * settings.get("volume", 1.0))
+        base_volume = settings.get("volume", 1.0)
 
-        if category == "menu":
-            channels = self.menu_channels
+        if category == "weapons":
+            base_volume *= AudioSettings.WEAPON_VOLUME
+
+        volume = base_volume * AudioSettings.MASTER_VOLUME * AudioSettings.SFX_VOLUME
+
+        if category == "menu" and effect_name == "hover":
+            channel_id = 0
+
+        elif category == "menu" and effect_name == "confirm":
+            channel_id = 1
+
         else:
-            channels = self.gameplay_channels
+            if category == "menu":
+                channels = self.menu_channels
+            else:
+                channels = self.gameplay_channels
 
-        channel_id = get_available_channel(channels, self.occupied_channels,)
+            channel_id = get_available_channel(
+                channels,
+                self.occupied_channels,
+            )
 
         if channel_id is None:
             return
@@ -88,6 +146,7 @@ class AudioManager:
         channel.play(sound)
         channel.set_volume(volume)
 
+        self.sound_playbacks[channel_id] = base_volume
 
     def stop_sound(self, category, effect_name, source=None):
         if not self.enabled:
@@ -101,55 +160,134 @@ class AudioManager:
         sounds = self.resources.get_sounds(name)
 
         for sound in sounds:
-            sound.stop()  
+            sound.stop()
 
+    def get_music_volume(self):
+        return (
+            self.music_base_volume
+            * AudioSettings.MASTER_VOLUME
+            * AudioSettings.MUSIC_VOLUME
+            * self.music_gain
+            * self.pause_gain
+        )
 
-# MUSIC
-    def play_music(self, name):
+    def set_music_paused(self, paused):
+        if paused:
+            self.pause_target = AudioSettings.MUSIC_PAUSE_VOLUME
+        else:
+            self.pause_target = 1.0
+
+    def update_pause_volume(self, dt):
+        duration = AudioSettings.MUSIC_PAUSE_TRANSITION
+        difference = 1.0 - AudioSettings.MUSIC_PAUSE_VOLUME
+        step = difference * dt / duration
+
+        if self.pause_gain < self.pause_target:
+            self.pause_gain = min(
+                self.pause_gain + step,
+                self.pause_target,
+            )
+
+        elif self.pause_gain > self.pause_target:
+            self.pause_gain = max(
+                self.pause_gain - step,
+                self.pause_target,
+            )
+
+    def update_sound_volumes(self):
+        for channel_id, base_volume in list(self.sound_playbacks.items()):
+            channel = pygame.mixer.Channel(channel_id)
+
+            if channel_id in self.occupied_channels or not channel.get_busy():
+                del self.sound_playbacks[channel_id]
+                continue
+
+            volume = (
+                base_volume * AudioSettings.MASTER_VOLUME * AudioSettings.SFX_VOLUME
+            )
+
+            channel.set_volume(volume)
+
+    def set_volumes(self, master, music):
+        AudioSettings.MASTER_VOLUME = master
+        AudioSettings.MUSIC_VOLUME = music
+
         if not self.enabled:
             return
 
-        path = self.resources.get_music_path(name)
+        self.update_sound_volumes()
 
-        if path is None or not path.is_file():
+        for emitter in self.emitters.values():
+            emitter.update_playbacks()
+
+        pygame.mixer.music.set_volume(self.get_music_volume())
+
+    # Music
+    def play_playlist(self):
+        if not self.enabled or not self.playlist:
             return
 
-        settings = self.resources.get_resource_settings(name)
+        if self.playlist_active:
+            return
 
-        music_volume = settings.get("volume", 1.0)
+        self.playlist_active = True
+        self.play_current_track()
 
-        volume = (AudioSettings.MASTER_VOLUME * AudioSettings.MUSIC_VOLUME * music_volume)
+    def play_credits_music(self):
+        if not self.enabled:
+            return
 
-        if self.current_music == name:
-            if pygame.mixer.music.get_busy():
-                if self.fading_out:
-                    self.fading_out = False
-                    self.fade_elapsed = 0.0
-                    pygame.mixer.music.set_volume(volume)
-                return
+        settings = self.resources.get_resource_settings("music.credits")
+
+        if settings is None:
+            return
+
+        path = self.resources.directory / settings["path"]
+
+        if not path.is_file():
+            return
+
+        self.stop_music()
+
+        self.music_base_volume = settings.get("volume", 1.0)
+        self.music_gain = 1.0
+
+        pygame.mixer.music.load(str(path))
+        pygame.mixer.music.set_volume(self.get_music_volume())
+        start = settings.get("start", 0.0)
+        pygame.mixer.music.play(start=start, fade_ms=800)
+
+        self.current_music = path
+
+    def play_current_track(self):
+        track = self.playlist[self.track_index]
+        path = track["path"]
+
+        self.music_base_volume = track["volume"]
+        self.music_gain = 0.0
 
         self.fading_out = False
         self.fade_elapsed = 0.0
 
-        loops = -1 if settings.get("loop", True) else 0
+        self.track_duration = pygame.mixer.Sound(str(path)).get_length()
 
         pygame.mixer.music.load(str(path))
-        pygame.mixer.music.set_volume(volume)
+        pygame.mixer.music.set_volume(0.0)
+        pygame.mixer.music.play()
 
-        pygame.mixer.music.play(loops=loops, fade_ms=AudioSettings.MUSIC_FADE_IN,)
-
-        self.current_music = name
-
+        self.current_music = path
 
     def stop_music(self, fade=False):
         if not self.enabled:
             return
 
+        self.playlist_active = False
+
         if fade:
             if self.current_music is None or self.fading_out:
                 return
 
-            self.fade_start_volume = pygame.mixer.music.get_volume()
+            self.fade_start_volume = self.music_gain
             self.fade_elapsed = 0.0
             self.fading_out = True
             return
@@ -159,14 +297,17 @@ class AudioManager:
         self.current_music = None
         self.fading_out = False
         self.fade_elapsed = 0.0
+        self.music_gain = 1.0
+        self.pause_gain = 1.0
+        self.pause_target = 1.0
 
-
-# GAMEPLAY CONTROL
+    # Gameplay audio
     def preload_gameplay(self):
         if not self.enabled:
             return
 
         self.resources.preload_effects("characters.cat.effects")
+        self.resources.preload_effects("gameplay.items")
 
         weapons = self.resources.get_resource_settings("gameplay.weapons")
 
@@ -175,19 +316,20 @@ class AudioManager:
                 name = f"gameplay.weapons.{weapon_name}"
                 self.resources.preload_effects(name)
 
-
     def pause_gameplay(self, paused=True):
         if not self.enabled:
             return
 
-        for channel_id in range(AudioSettings.MENU_CHANNELS, AudioSettings.MIXER_CHANNELS,):
+        for channel_id in range(
+            AudioSettings.MENU_CHANNELS,
+            AudioSettings.MIXER_CHANNELS,
+        ):
             channel = pygame.mixer.Channel(channel_id)
 
             if paused:
                 channel.pause()
             else:
                 channel.unpause()
-
 
     def stop_gameplay(self):
         if not self.enabled:
@@ -196,16 +338,21 @@ class AudioManager:
         for emitter in self.emitters.values():
             emitter.stop_playbacks()
 
-        for channel_id in range(AudioSettings.MENU_CHANNELS, AudioSettings.MIXER_CHANNELS,):
+        for channel_id in range(
+            AudioSettings.MENU_CHANNELS,
+            AudioSettings.MIXER_CHANNELS,
+        ):
             channel = pygame.mixer.Channel(channel_id)
 
             if channel.get_busy():
                 channel.stop()
 
-        self.occupied_channels.clear()   
+        self.occupied_channels.clear()
 
+        for channel_id in self.gameplay_channels:
+            self.sound_playbacks.pop(channel_id, None)
 
-# EMITTERS MANAGER
+    # Emitters manager
     def register_emitter(self, emitter_id, category, name, get_position):
         if not self.enabled:
             return
@@ -243,7 +390,6 @@ class AudioManager:
 
         self.emitters[emitter_id] = emitter
 
-
     def remove_emitter(self, emitter_id):
         if emitter_id not in self.emitters:
             return
@@ -263,15 +409,13 @@ class AudioManager:
         if emitter_id in self.detected_enemies:
             self.detected_enemies.remove(emitter_id)
 
-
     def clear_emitters(self):
         emitter_ids = list(self.emitters)
 
         for emitter_id in emitter_ids:
             self.remove_emitter(emitter_id)
 
-
-# ENEMY EVENTS
+    # ENEMY EVENTS
     def notify_detection(self, emitter_id):
         emitter = self.emitters.get(emitter_id)
 
@@ -283,7 +427,6 @@ class AudioManager:
 
         if emitter_id not in self.detected_enemies:
             self.detected_enemies.append(emitter_id)
-
 
     def notify_death(self, emitter_id):
         emitter = self.emitters.get(emitter_id)
@@ -301,8 +444,7 @@ class AudioManager:
             self.listener_angle,
         )
 
-
-# MIXER SLOT MANAGER
+    # MIXER SLOT MANAGER
     def update_enemy_slots(self):
         for slot in self.enemy_slots:
             emitter_id = slot["emitter_id"]
@@ -365,18 +507,15 @@ class AudioManager:
 
             self.waiting_enemies.remove(emitter_id)
 
-
     def remove_retired_emitters(self):
         for emitter_id, emitter in list(self.emitters.items()):
             if emitter.retiring and not emitter.playbacks:
                 self.remove_emitter(emitter_id)
 
-
-# UPDATE
+    # UPDATE
     def update_listener(self, position, angle):
         self.listener_position = position
         self.listener_angle = angle
-
 
     def update_emitters(self):
         if not self.enabled:
@@ -388,37 +527,62 @@ class AudioManager:
             if not emitter.channels:
                 continue
 
-            emitter.update(self.listener_position, self.listener_angle, self.resources,)
+            emitter.update(
+                self.listener_position,
+                self.listener_angle,
+                self.resources,
+            )
 
         self.remove_retired_emitters()
-
 
     def update(self, dt):
         if not self.enabled:
             return
 
-        if not self.fading_out:
+        self.update_sound_volumes()
+        self.update_pause_volume(dt)
+
+        if self.fading_out:
+            duration = AudioSettings.MUSIC_FADE_OUT / 1000.0
+
+            if duration <= 0:
+                self.stop_music()
+                return
+
+            self.fade_elapsed += dt
+
+            progress = min(self.fade_elapsed / duration, 1.0)
+            self.music_gain = self.fade_start_volume * (1.0 - progress)
+
+            pygame.mixer.music.set_volume(self.get_music_volume())
+
+            if progress >= 1.0:
+                self.stop_music()
+
             return
 
-        duration = AudioSettings.MUSIC_FADE_OUT / 1000.0
+        if self.playlist_active:
+            self.update_playlist()
 
-        if duration <= 0:
-            self.stop_music()
+    def update_playlist(self):
+        if not pygame.mixer.music.get_busy():
+            self.track_index += 1
+            self.track_index %= len(self.playlist)
+
+            self.play_current_track()
             return
 
-        self.fade_elapsed += dt
+        elapsed = pygame.mixer.music.get_pos() / 1000.0
+        remaining = self.track_duration - elapsed
 
-        progress = min(self.fade_elapsed / duration, 1.0)
-        volume = self.fade_start_volume * (1.0 - progress)
+        fade_duration = AudioSettings.MUSIC_TRANSITION_DURATION / 2.0
 
-        pygame.mixer.music.set_volume(volume)
+        fade_in = elapsed / fade_duration
+        fade_out = remaining / fade_duration
 
-        if progress >= 1.0:
-            self.stop_music()
+        self.music_gain = max(
+            0.0,
+            min(1.0, fade_in, fade_out),
+        )
 
-
-
-
-
-
-
+        pygame.mixer.music.set_volume(self.get_music_volume())

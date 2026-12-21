@@ -1,13 +1,27 @@
 
 {
-    "menu": {
-        "music": {
-            "main_menu": {
-                "path": "music/main_menu.ogg",
-                "volume": 1.0,
-                "loop": true
+    "music": {
+        "gameplay": [
+            {
+                "path": "music/hellion.ogg",
+                "volume": 0.4
+            },
+            {
+                "path": "music/the_possessed_one.ogg",
+                "volume": 0.4
+            },
+            {
+                "path": "music/soul_eater.ogg",
+                "volume": 0.4
             }
-        },
+        ],
+        "credits": {
+            "path": "music/the_intruder.ogg",
+            "volume": 0.6,
+            "start": 78.0
+        }
+    },
+    "menu": {
         "effects": {
             "hover": {
                 "paths": ["sfx/ui/hover.wav"],
@@ -22,84 +36,248 @@
     "characters": {
         "cat": {
             "effects": {
+                "idle": {
+                    "paths": [
+                        "sfx/player/meow_01.wav",
+                        "sfx/player/meow_02.wav",
+                        "sfx/player/meow_03.wav"
+                    ],
+                    "volume": 0.5
+                },
                 "walk": {
                     "paths": [
                         "sfx/player/walk_01.wav",
-                        "sfx/player/walk_02.wav"
+                        "sfx/player/walk_02.wav",
+                        "sfx/player/walk_03.wav"
                     ],
-                    "volume": 0.6
-                },
-                "crouch": {
-                    "paths": [
-                        "sfx/player/walk_01.wav",
-                        "sfx/player/walk_02.wav"
-                    ],
-                    "volume": 0.2
-                },
-                "land": {
-                    "paths": ["sfx/player/land.wav"],
-                    "volume": 0.8
+                    "volume": 0.4
                 },
                 "jump": {
-                    "paths": ["sfx/player/jump.wav"],
+                    "paths": [],
                     "volume": 1.0
                 },
-                "hurt": {
-                    "paths": ["sfx/player/hurt.wav"],
+                "land": {
+                    "paths": ["sfx/player/walk_01.wav"],
                     "volume": 1.0
                 },
+                "hit": {
+                    "paths": [
+                        "sfx/player/hit_01.wav",
+                        "sfx/player/hit_02.wav",
+                        "sfx/player/hit_03.wav"
+                    ],
+                    "volume": 1.0
+                },                
                 "death": {
-                    "paths": ["sfx/player/death.wav"],
-                    "volume": 1.0
+                    "paths": ["sfx/player/meow.wav"],
+                    "volume": 0.4
                 }
             }
         },
         "woman": {
             "effects": {
-                "walk": {
-                    "paths": [
-                        "sfx/enemies/woman/walk_01.wav",
-                        "sfx/enemies/woman/walk_02.wav"
-                    ],
-                    "volume": 0.4
-                },
-                "attack": {
-                    "paths": ["sfx/enemies/woman/attack_01.wav"],
+                "idle": {
+                    "paths": [],
                     "volume": 1.0
                 },
+                "walk": {
+                    "paths": [],
+                    "volume": 1.0
+                },
+                "attack": {
+                    "paths": [
+                        "sfx/enemies/woman/attack_01.wav",
+                        "sfx/enemies/woman/attack_02.wav",
+                        "sfx/enemies/woman/attack_03.wav"
+                    ],
+                    "volume": 0.6
+                },
+                "hit": {
+                    "paths": [
+                        "sfx/enemies/woman/hit_01.wav",
+                        "sfx/enemies/woman/hit_02.wav",
+                        "sfx/enemies/woman/hit_03.wav"
+
+                    ],
+                    "volume": 0.6
+                },
                 "death": {
-                    "paths": ["sfx/enemies/woman/death_01.wav"],
+                    "paths": [
+                        "sfx/enemies/woman/death_01.wav",
+                        "sfx/enemies/woman/death_01.wav"
+                    ],
+                    "volume": 0.6
+                }
+            }
+        },
+        "hazmat": {
+            "effects": {
+                "idle": {
+                    "paths": ["sfx/enemies/hazmat/breathing.wav"],
+                    "volume": 0.6
+                },                
+                "walk": {
+                    "paths": ["sfx/enemies/hazmat/breathing.wav"],
+                    "volume": 0.6
+                },
+                "attack": {
+                    "paths": [
+                        "sfx/enemies/hazmat/attack_01.wav",
+                        "sfx/enemies/hazmat/attack_02.wav",
+                        "sfx/enemies/hazmat/attack_03.wav"
+                    ],
+                    "volume": 0.6
+                },
+                "hit": {
+                    "paths": [
+                        "sfx/enemies/hazmat/hit_01.wav",
+                        "sfx/enemies/hazmat/hit_02.wav"
+                    ],
+                    "volume": 0.6
+                },                
+                "death": {
+                    "paths": [
+                        "sfx/enemies/hazmat/grunt_01.wav",
+                        "sfx/enemies/hazmat/grunt_02.wav",
+                        "sfx/enemies/hazmat/grunt_03.wav",
+                        "sfx/enemies/hazmat/yell_01.wav",
+                        "sfx/enemies/hazmat/yell_02.wav"
+                    ],
+                    "volume": 1.0
+                }
+            }   
+        },
+        "elite": {
+            "effects": {
+                "idle": {
+                    "paths": [],
+                    "volume": 1.0
+                },                
+                "walk": {
+                    "paths": [],
+                    "volume": 1.0
+                },
+                "attack": {
+                    "paths": ["sfx/enemies/elite/shot_01.wav"],
+                    "volume": 0.6
+                },
+                "hit": {
+                    "paths": [
+                        "sfx/enemies/elite/hit_01.wav",
+                        "sfx/enemies/elite/hit_02.wav"
+                    ],
+                    "volume": 0.6
+                },                
+                "death": {
+                    "paths": [
+                        "sfx/enemies/elite/grunt_01.wav",
+                        "sfx/enemies/elite/grunt_02.wav",
+                        "sfx/enemies/elite/grunt_03.wav",
+                        "sfx/enemies/elite/yell_01.wav",
+                        "sfx/enemies/elite/yell_02.wav"                        
+                    ],
                     "volume": 1.0
                 }
             }
         },
-        "hazmat": {},
-        "elite": {},
-        "gman": {}
+        "gman": {
+            "effects": {
+                "idle": {
+                    "paths": [],
+                    "volume": 1.0
+                },                
+                "walk": {
+                    "paths": [],
+                    "volume": 1.0
+                },
+                "attack": {
+                    "paths": [
+                        "sfx/enemies/gman/attack_01.wav",
+                        "sfx/enemies/gman/attack_02.wav",
+                        "sfx/enemies/gman/attack_03.wav"
+                    ],
+                    "volume": 0.6
+                },
+                "hit": {
+                    "paths": [
+                        "sfx/enemies/gman/hit_01.wav",
+                        "sfx/enemies/gman/hit_02.wav",
+                        "sfx/enemies/gman/hit_03.wav"
+                    ],
+                    "volume": 0.6
+                },                
+                "death": {
+                    "paths": [
+                        "sfx/enemies/gman/death_01.wav",
+                        "sfx/enemies/gman/death_02.wav"
+                    ],
+                    "volume": 0.6
+                }
+            }
+        }
     },
     "gameplay": {
-        "music": {
-            "downtown_alley": {
-                "path": "music/atmosphere_sci-fi_bunker_stereo.wav",
-                "volume": 0.8,
-                "loop": true
-            }
-        },
         "weapons": {
             "claws": {
                 "attack": {
-                    "paths": ["sfx/weapons/claw_swipe.wav"],
-                    "volume": 0.7
+                    "paths": ["sfx/weapons/claws.wav"],
+                    "volume": 0.4
                 }
             },
             "katana": {
                 "attack": {
-                    "paths": ["sfx/weapons/katana_swipe.wav"],
+                    "paths": [
+                        "sfx/weapons/katana_01.wav",
+                        "sfx/weapons/katana_02.wav"
+                    ],
+                    "volume": 0.8
+                },
+                "impact": {
+                    "paths": [
+                        "sfx/weapons/stab_01.wav",
+                        "sfx/weapons/stab_02.wav"
+                    ],
                     "volume": 1.0
                 }
             },
-            "pistol": {},
-            "machine_gun": {}
+            "pistol": {
+                "attack": {
+                    "paths": ["sfx/weapons/pistol.wav"],
+                    "volume": 0.6
+                },
+                "reload": {
+                    "paths": ["sfx/weapons/pistol_reload.wav"],
+                    "volume": 0.5
+                }
+            },
+            "machine_gun": {
+                "attack": {
+                    "paths": ["sfx/weapons/machine_gun.wav"],
+                    "volume": 0.6
+                },
+                "reload": {
+                    "paths": ["sfx/weapons/machine_gun_reload.wav"],
+                    "volume": 0.5
+                }
+            }
+        },
+        "items": {
+            "health_pickup": {
+                "paths": ["sfx/items/item_pickup.wav"],
+                "volume": 1.0
+            },
+            "armor_pickup": {
+                "paths": ["sfx/items/armor_pickup.wav"],
+                "volume": 1.0
+            },
+            "weapon_pickup": {
+                "paths": ["sfx/items/weapon_pickup.wav"],
+                "volume": 1.0
+            },
+            "katana_pickup": {
+                "paths": ["sfx/items/item_pickup.wav"],
+                "volume": 1.0
+            }
         },
         "environment": {}
     }

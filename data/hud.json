@@ -1,0 +1,11 @@
+{
+    "health": "assets/ui/hud/health.png",
+    "armor": "assets/ui/hud/armor.png",
+    "sprint": "assets/ui/hud/sprint.png",
+    "weapons": {
+        "claws": "assets/ui/hud/claws.png",
+        "katana": "assets/ui/hud/katana.png",
+        "pistol": "assets/ui/hud/pistol.png",
+        "machine_gun": "assets/ui/hud/machine_gun.png"
+    }
+}

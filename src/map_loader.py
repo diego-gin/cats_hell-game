@@ -1,72 +1,158 @@
-
 import json
+import math
+import trimesh
 
-from pathlib import Path
+from settings import ROOT_DIR
 
 
-def load_map(name):
-    root = Path(__file__).resolve().parent.parent
-    directory = root / "data" / "maps"
+PROJECT_DIR = ROOT_DIR
+MAPS_DIR = PROJECT_DIR / "data" / "maps"
 
-    path = directory / f"{name}.json"
 
-    with path.open("r", encoding="utf-8") as file:
+def load_map_list():
+    path = PROJECT_DIR / "data" / "maps.json"
+
+    with path.open(encoding="utf-8") as file:
+        data = json.load(file)
+
+    return data["maps"]
+
+
+def load_map_settings(map_id):
+    path = MAPS_DIR / map_id / "settings.json"
+
+    with path.open(encoding="utf-8") as file:
         return json.load(file)
 
 
-def get_properties(data):
-    properties = {}
+def load_data(directory):
+    path = directory / "map.json"
 
-    for property_data in data.get("properties", []):
-        name = property_data["name"]
-        value = property_data["value"]
+    with path.open(encoding="utf-8") as file:
+        data = json.load(file)
 
-        properties[name] = value
+    if data["schema_version"] != 3:
+        raise ValueError("Unsupported map schema")
 
-    return properties
+    if data["coordinate_system"] != "godot_y_up":
+        raise ValueError("Invalid coordinate system")
 
-
-def parse_color(value):
-    hexadecimal = value.lstrip("#")
-
-    if len(hexadecimal) == 8:
-        hexadecimal = hexadecimal[2:]
-
-    if len(hexadecimal) != 6:
-        raise ValueError(f"Invalid color: {value}")
-
-    red = int(hexadecimal[0:2], 16)
-    green = int(hexadecimal[2:4], 16)
-    blue = int(hexadecimal[4:6], 16)
-
-    return red, green, blue
+    return data
 
 
-def parse_fog(properties):
+def load_material(mesh):
+    material = getattr(mesh.visual, "material", None)
+
+    color = (255, 255, 255)
+    image = None
+
+    if material is not None:
+        color_factor = getattr(material, "baseColorFactor", None)
+
+        if color_factor is not None:
+            color = tuple(int(value) for value in color_factor[:3])
+
+        image = getattr(material, "baseColorTexture", None)
+
+    name = getattr(material, "name", "") or ""
+    triplanar = name.startswith("TRIPLANAR_")
+
     return {
-        "enabled": properties["fog_enabled"],
-        "color": parse_color(properties["fog_color"]),
-        "start": properties["fog_start"],
-        "end": properties["fog_end"],
-        "intensity": properties["fog_intensity"],
+        "albedo_color": color,
+        "texture": image,
+        "triplanar": triplanar,
+        "triplanar_scale": 1.0,
     }
 
 
-def parse_lighting(properties):
+def load_mesh(scene, node_name, children, geometry_nodes):
+    meshes = []
+    nodes = [node_name]
+
+    while nodes:
+        current = nodes.pop()
+
+        nodes.extend(children.get(current, []))
+
+        if current not in geometry_nodes:
+            continue
+
+        transform, geometry_name = scene.graph[current]
+
+        mesh = scene.geometry[geometry_name].copy()
+        mesh.apply_transform(transform)
+
+        meshes.append(
+            {
+                "vertices": mesh.vertices,
+                "faces": mesh.faces,
+                "uv": getattr(mesh.visual, "uv", None),
+                "bounds": mesh.bounds,
+                "material": load_material(mesh),
+            }
+        )
+
+    if not meshes:
+        raise ValueError(f"Mesh not found: {node_name}")
+
+    return meshes
+
+
+def load_object(record, scene, children, geometry_nodes):
+    obj = record.copy()
+
+    x, _, z = record["forward"]
+
+    obj["position"] = tuple(record["position"])
+    obj["angle"] = math.atan2(-x, -z)
+
+    if "mesh_nodes" in record:
+        meshes = []
+
+        for node_name in record["mesh_nodes"]:
+            surface_meshes = load_mesh(
+                scene,
+                node_name,
+                children,
+                geometry_nodes,
+            )
+
+            meshes.extend(surface_meshes)
+
+        obj["meshes"] = meshes
+
+    return obj
+
+
+def load_map(map_id):
+    directory = MAPS_DIR / map_id
+
+    data = load_data(directory)
+    settings = load_map_settings(map_id)
+
+    geometry_path = directory / data["geometry"]
+    scene = trimesh.load_scene(geometry_path, process=False)
+
+    children = scene.graph.transforms.children
+    geometry_nodes = set(scene.graph.nodes_geometry)
+
+    objects = []
+
+    for record in data["objects"]:
+        obj = load_object(
+            record,
+            scene,
+            children,
+            geometry_nodes,
+        )
+
+        objects.append(obj)
+
     return {
-        "luminosity": properties["luminosity"],
-        "light_color": parse_color(properties["light_color"]),
-    }
-
-
-def load_map_data(name):
-    data = load_map(name)
-    properties = get_properties(data)
-
-    return {
-        "width": data["width"],
-        "height": data["height"],
-        "sky": properties["sky"],
-        "fog": parse_fog(properties),
-        "lighting": parse_lighting(properties),
+        "id": data["id"],
+        "name": settings["name"],
+        "directory": directory,
+        "environment": data["environment"],
+        "settings": settings,
+        "objects": objects,
     }

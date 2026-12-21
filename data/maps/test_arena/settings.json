@@ -1,0 +1,10 @@
+{
+    "name": "Test Arena",
+    "fog": {
+        "enabled": true,
+        "color": [125, 77, 11],
+        "start": 1.0,
+        "end": 8.0,
+        "intensity": 1.0
+    }
+}

@@ -1,13 +1,11 @@
-
 import json
 
-from pathlib import Path
-
+from settings import ROOT_DIR
 from .combat import calculate_attack_interval
 
 
 def load_weapon_settings():
-    directory = Path(__file__).resolve().parents[2]
+    directory = ROOT_DIR
     path = directory / "data" / "weapons.json"
 
     with path.open(encoding="utf-8") as file:
@@ -32,10 +30,27 @@ class Weapons:
         self.sound_events = []
         self.cancelled_sound_events = []
 
-
     def get_equipped_settings(self):
         return self.settings[self.equipped_weapon]
 
+    def get_attack_progress(self):
+        if not self.attacking:
+            return 0.0
+
+        settings = self.get_equipped_settings()
+
+        attack_rate = settings["attack_rate"]
+        duration = settings["animation_duration"] / attack_rate
+
+        progress = self.attack_timer / duration
+
+        return min(1.0, progress)
+
+    def set_reload_duration(self, weapon_name, duration):
+        if duration is None or duration <= 0:
+            return
+
+        self.settings[weapon_name]["reload_time"] = duration
 
     def refill_ammo(self):
         settings = self.settings[self.carried_weapon]
@@ -47,7 +62,6 @@ class Weapons:
 
         self.ammo = settings["magazine_capacity"]
         self.reserve_ammo = settings["total_ammo"] - self.ammo
-
 
     def start_reload(self):
         settings = self.get_equipped_settings()
@@ -65,7 +79,6 @@ class Weapons:
         self.reload_timer = settings["reload_time"]
         self.sound_events.append((self.equipped_weapon, "reload"))
 
-
     def finish_reload(self):
         settings = self.get_equipped_settings()
 
@@ -78,13 +91,11 @@ class Weapons:
         self.reloading = False
         self.reload_timer = 0.0
 
-
     def update_reload(self, dt):
         self.reload_timer -= dt
 
         if self.reload_timer <= 0.0:
-            self.finish_reload()      
-
+            self.finish_reload()
 
     def cancel_actions(self):
         if self.attacking:
@@ -97,14 +108,13 @@ class Weapons:
 
         for event in self.cancelled_sound_events:
             if event in self.sound_events:
-                self.sound_events.remove(event)    
+                self.sound_events.remove(event)
 
         self.attacking = False
         self.attack_timer = 0.0
 
         self.reloading = False
         self.reload_timer = 0.0
-
 
     def switch_weapon(self):
         if self.carried_weapon is None:
@@ -119,7 +129,6 @@ class Weapons:
 
         self.sound_events.append((self.equipped_weapon, "switch"))
 
-
     def discard_weapon(self):
         self.cancel_actions()
 
@@ -128,7 +137,6 @@ class Weapons:
 
         self.ammo = 0
         self.reserve_ammo = 0
-
 
     def collect_weapon(self, name):
         self.sound_events.append((name, "pickup"))
@@ -143,14 +151,12 @@ class Weapons:
         self.carried_weapon = name
         self.equipped_weapon = name
 
-        self.refill_ammo()    
-
+        self.refill_ammo()
 
     def start_attack(self):
         self.attacking = True
         self.attack_timer = 0.0
         self.sound_events.append((self.equipped_weapon, "attack"))
-
 
     def update_melee_attack(self, dt, attack_pressed):
         settings = self.get_equipped_settings()
@@ -177,7 +183,6 @@ class Weapons:
 
         return impact
 
-
     def update_ranged_attack(self, attack_pressed, attack_requested):
         settings = self.get_equipped_settings()
 
@@ -203,7 +208,6 @@ class Weapons:
 
         return True
 
-
     def update(self, dt, attack_pressed):
         self.shot_cooldown = max(0.0, self.shot_cooldown - dt)
 
@@ -226,9 +230,12 @@ class Weapons:
                     self.start_reload()
                 else:
                     self.discard_weapon()
-                    
+
                 return False
 
-            return self.update_ranged_attack(attack_pressed, attack_requested,)
+            return self.update_ranged_attack(
+                attack_pressed,
+                attack_requested,
+            )
 
         return False

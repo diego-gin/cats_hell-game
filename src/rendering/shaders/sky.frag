@@ -1,4 +1,3 @@
-
 #version 330 core
 
 uniform sampler2D sky_texture;
@@ -24,8 +23,8 @@ void main() {
 
     vec3 direction = normalize(inverse_view * view_direction);
 
-    float longitude = atan(direction.y, direction.x);
-    float latitude = asin(clamp(direction.z, -1.0, 1.0));
+    float longitude = atan(-direction.x, -direction.z);
+    float latitude = asin(clamp(direction.y, -1.0, 1.0));
 
     longitude += sky_rotation;
 

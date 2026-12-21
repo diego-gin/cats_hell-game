@@ -1,4 +1,3 @@
-
 import pygame
 
 from settings import LoadingSettings
@@ -6,10 +5,16 @@ from settings import LoadingSettings
 
 class LoadingScreen:
     def __init__(self):
-        font = pygame.font.Font(None, LoadingSettings.FONT_SIZE,)
+        font = pygame.font.Font(
+            None,
+            LoadingSettings.FONT_SIZE,
+        )
 
-        self.text = font.render("LOADING...", True, LoadingSettings.TEXT_COLOR,)
-
+        self.text = font.render(
+            "LOADING...",
+            True,
+            LoadingSettings.TEXT_COLOR,
+        )
 
     def render(self, canvas):
         canvas.fill(LoadingSettings.BACKGROUND_COLOR)

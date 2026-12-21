@@ -1,11 +1,11 @@
-
 import math
+
 import pygame
 
 from settings import AudioSettings
 
 
-# SPATIAL AUDIO
+# Spatial audio
 def calculate_attenuation(distance, sound_range):
     if sound_range <= 0.0:
         return 0.0
@@ -16,23 +16,31 @@ def calculate_attenuation(distance, sound_range):
 
 
 def calculate_pan(listener_position, listener_angle, source_position):
-    listener_x, listener_y, _ = listener_position
-    source_x, source_y, _ = source_position
+    listener_x, _, listener_z = listener_position
+    source_x, _, source_z = source_position
 
     dx = source_x - listener_x
-    dy = source_y - listener_y
+    dz = source_z - listener_z
 
-    if dx == 0.0 and dy == 0.0:
+    if dx == 0.0 and dz == 0.0:
         return 0.0
 
-    source_angle = math.atan2(dy, dx)
-    relative_angle = source_angle - listener_angle
+    source_angle = math.atan2(-dx, -dz)
+    relative_angle = listener_angle - source_angle
 
     return math.sin(relative_angle)
 
 
-def calculate_spatial_volume(listener_position, listener_angle, source_position, distance,):
-    attenuation = calculate_attenuation(distance, AudioSettings.SOUND_RANGE,)
+def calculate_spatial_volume(
+    listener_position,
+    listener_angle,
+    source_position,
+    distance,
+):
+    attenuation = calculate_attenuation(
+        distance,
+        AudioSettings.SOUND_RANGE,
+    )
 
     pan = calculate_pan(
         listener_position,
@@ -60,7 +68,6 @@ def get_available_channel(channels, occupied_channels):
 
 
 class SoundEmitter:
-
     def __init__(self, name, get_position, settings, category, occupied_channels=None):
         self.name = name
         self.category = category
@@ -76,10 +83,11 @@ class SoundEmitter:
 
         self.left_volume = 0.0
         self.right_volume = 0.0
+
         self.playbacks = []
 
+        self.next_hit_sound = 0
 
-# REPRODUCTION
     def play(self, effect_name, resources):
         if not self.active:
             return
@@ -107,14 +115,33 @@ class SoundEmitter:
         if sound is None:
             return
 
-        volume = (AudioSettings.MASTER_VOLUME * AudioSettings.SFX_VOLUME * effect.get("volume", 1.0))
+        if self.category == "enemy":
+            if effect_name == "idle":
+                for playback in self.playbacks:
+                    if playback["effect_name"] in ("idle", "hit"):
+                        return
+
+            elif effect_name == "hit":
+                current_time = pygame.time.get_ticks()
+
+                if current_time < self.next_hit_sound:
+                    return
+
+                self.stop_effect("idle")
+
+        base_volume = effect.get("volume", 1.0)
+
+        volume = base_volume * AudioSettings.MASTER_VOLUME * AudioSettings.SFX_VOLUME
 
         if self.occupied_channels is None:
             occupied_channels = {playback["channel_id"] for playback in self.playbacks}
         else:
             occupied_channels = self.occupied_channels
 
-        channel_id = get_available_channel(self.channels, occupied_channels,)
+        channel_id = get_available_channel(
+            self.channels,
+            occupied_channels,
+        )
 
         if channel_id is None:
             return
@@ -124,6 +151,12 @@ class SoundEmitter:
         loops = -1 if loop else 0
         channel.play(sound, loops=loops)
 
+        if self.category == "enemy" and effect_name == "hit":
+            duration = sound.get_length()
+            cooldown = AudioSettings.HIT_SOUND_COOLDOWN
+
+            self.next_hit_sound = pygame.time.get_ticks() + (duration + cooldown) * 1000
+
         if self.occupied_channels is not None:
             self.occupied_channels[channel_id] = self
 
@@ -132,12 +165,28 @@ class SoundEmitter:
 
         channel.set_volume(left, right)
 
-        self.playbacks.append({
-            "channel_id": channel_id,
-            "effect_name": effect_name,
-            "volume": volume,
-        })
+        self.playbacks.append(
+            {
+                "channel_id": channel_id,
+                "effect_name": effect_name,
+                "volume": base_volume,
+            }
+        )
 
+    def stop_effect(self, effect_name):
+        for playback in self.playbacks.copy():
+            if playback["effect_name"] != effect_name:
+                continue
+
+            channel_id = playback["channel_id"]
+            channel = pygame.mixer.Channel(channel_id)
+
+            channel.stop()
+
+            if self.occupied_channels is not None:
+                self.occupied_channels.pop(channel_id, None)
+
+            self.playbacks.remove(playback)
 
     def stop_playbacks(self):
         for playback in self.playbacks:
@@ -151,13 +200,13 @@ class SoundEmitter:
 
         self.playbacks.clear()
 
-
-# CYCLE IN MIXER
     def is_in_range(self, listener_position):
-        distance = math.dist(listener_position, self.get_position(),)
+        distance = math.dist(
+            listener_position,
+            self.get_position(),
+        )
 
         return distance <= AudioSettings.SOUND_ACTIVATION_RANGE
-
 
     def deactivate(self):
         self.stop_playbacks()
@@ -168,7 +217,6 @@ class SoundEmitter:
         self.active = False
         self.left_volume = 0.0
         self.right_volume = 0.0
-
 
     def retire(self, resources, listener_position, listener_angle):
         self.stop_playbacks()
@@ -187,8 +235,6 @@ class SoundEmitter:
 
         self.retiring = True
 
-
-# UPDATE
     def update_playbacks(self):
         for playback in self.playbacks.copy():
             channel_id = playback["channel_id"]
@@ -201,24 +247,28 @@ class SoundEmitter:
                 self.playbacks.remove(playback)
                 continue
 
-            volume = playback["volume"]
+            volume = (
+                playback["volume"]
+                * AudioSettings.MASTER_VOLUME
+                * AudioSettings.SFX_VOLUME
+            )
 
             left = self.left_volume * volume
             right = self.right_volume * volume
 
             channel.set_volume(left, right)
 
-
     def update_loops(self, resources):
         for effect_name, effect in self.effects.items():
             if effect_name == "death" or not effect.get("loop", False):
                 continue
 
-            playing = any(playback["effect_name"] == effect_name for playback in self.playbacks)
+            playing = any(
+                playback["effect_name"] == effect_name for playback in self.playbacks
+            )
 
             if not playing:
                 self.play(effect_name, resources)
-
 
     def update(self, listener_position, listener_angle, resources):
         position = self.get_position()
@@ -242,4 +292,4 @@ class SoundEmitter:
         self.update_playbacks()
 
         if not self.retiring:
-            self.update_loops(resources)          
+            self.update_loops(resources)

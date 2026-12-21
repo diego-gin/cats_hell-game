@@ -1,0 +1,44 @@
+{
+    "title": "CAT'S HELL",
+    "message": "Thanks for playing!",
+    "sections": [
+        {
+            "title": "TEAM",
+            "lines": [
+                "Diego Gin RU: 5280267",
+                "Marcio Allyson Rios de Souza RU: 2732420"
+            ]
+        },
+        {
+            "title": "SPRITES, VISUAL ASSETS AND TOOLS",
+            "lines": [
+                "3D characters and models rigging: Mesh2motion",
+                "Spritesheets maker: Pixelsprite fx",
+                "Custom font - Chainsaw carnage: GGBotNet",
+                "Blood splatter sprites: Awez - Newgrounds",
+                "Other sprites: OpenGameArt",
+                "Assets generation: Google Gemini, ChatGPT"
+            ]
+        },
+        {
+            "title": "MUSIC AND SFX",
+            "lines": [
+                "Weapons SFX: Snake's authentic gun sounds",
+                "Music - Hellbound - Horror Darksynth: Karl Casey / White Bat Audio ",
+                "Footsteps SFX: JDSherbert",
+                "Human voices: Essential series NOX sound",
+                "Melee weapon sounds: Remaxin - OpenGameArt",
+                "Other sounds and sprites: OpenGameArt",
+                "Random SFX sounds: MyInstants"
+            ]
+        },
+        {
+            "title": "LEVEL DESIGN",
+            "lines": [
+                "GODOT Engine",
+                "Textures and Sky: Poly Haven",
+                "Sky: Full Moon - Johannes Schloerb"
+            ]
+        }
+    ]
+}

@@ -1,8 +1,9 @@
-
 .venv/
 __pycache__/
 *.pyc
 
 /tools/
 /source/
-/cat-fps-assets/
+/base_assets/
+/dist/
+/build/

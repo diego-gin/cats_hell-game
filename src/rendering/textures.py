@@ -1,14 +1,8 @@
-
-import json
 import moderngl
 import pygame
 
-from pathlib import Path
 
-
-def load_texture(context, path):
-    image = pygame.image.load(str(path))
-
+def create_texture(context, image):
     size = image.get_size()
     data = pygame.image.tobytes(image, "RGB", True)
 
@@ -16,7 +10,10 @@ def load_texture(context, path):
 
     texture.build_mipmaps()
 
-    texture.filter = (moderngl.NEAREST_MIPMAP_LINEAR, moderngl.NEAREST,)
+    texture.filter = (
+        moderngl.NEAREST_MIPMAP_LINEAR,
+        moderngl.NEAREST,
+    )
 
     texture.repeat_x = True
     texture.repeat_y = True
@@ -24,23 +21,19 @@ def load_texture(context, path):
     return texture
 
 
-def load_texture_settings():
-    directory = Path(__file__).resolve().parents[2]
-    path = directory / "data" / "textures.json"
+def load_texture(context, path):
+    image = pygame.image.load(str(path))
 
-    with path.open(encoding="utf-8") as file:
-        return json.load(file)
+    return create_texture(context, image)
 
 
-def load_world_textures(context, texture_settings):
-    directory = Path(__file__).resolve().parents[2]
-    directory = directory / "assets" / "textures"
+def load_embedded_texture(context, image):
+    image = image.convert("RGB")
 
-    textures = {}
+    surface = pygame.image.frombytes(
+        image.tobytes(),
+        image.size,
+        "RGB",
+    )
 
-    for name, settings in texture_settings.items():
-        path = directory / settings["texture"]
-
-        textures[name] = load_texture(context, path)
-
-    return textures
+    return create_texture(context, surface)

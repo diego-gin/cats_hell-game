@@ -12,19 +12,16 @@ class Button:
 
         self.rect = self.normal_text.get_rect(center=position)
 
-
     def set_selected(self, selected):
         if selected and not self.selected:
             self.play_sound("hover")
 
         self.selected = selected
 
-
     def confirm(self):
         self.play_sound("confirm")
 
         return self.label
-
 
     def render(self, canvas):
         if self.selected:

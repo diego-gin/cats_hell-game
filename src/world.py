@@ -1,105 +1,130 @@
+import collision
 
-import pygame
-
-from collision import (
-    get_collision_correction,
-    circle_intersects_polygon,
-    get_circle_collision_correction,
-    get_segment_intersection,
-    point_in_polygon,
-)
+from settings import PhysicsSettings
+from spatial_grid import SpatialGrid
 
 
 class World:
-    def __init__(self):
-        self.width = 10
-        self.height = 9
+    def __init__(self, map_data):
+        self.id = map_data["id"]
+        self.objects = map_data["objects"]
 
-        self.obstacles = self.create_obstacles()
+        self.collision_meshes = collision.prepare_collision_geometry(self.objects)
+
+        self.collision_grid = SpatialGrid(
+            self.collision_meshes,
+            PhysicsSettings.GRID_CELL_SIZE,
+        )
 
         self.entities = []
+        self.entity_grid = None
+        self.entity_indices = {}
 
-        self.sky = "city_dusk"
+        self.items = []
 
-        self.lighting = {"luminosity": 0.65, "light_color": (255, 208, 160),}
+        self.directory = map_data["directory"]
 
-        self.fog = {
-            "enabled": True,
-            "color": (0, 0, 0),
-            "start": 1.0,
-            "end": 8.0,
-            "intensity": 1.0,
-        }
+        environment = map_data["environment"]
 
+        self.sky = None
+        sky_filename = environment.get("sky")
 
-    def create_obstacle(self, points, height):
-        polygon = tuple(pygame.Vector2(point) for point in points)
+        if sky_filename is not None:
+            sky_path = self.directory / sky_filename
 
-        return {"polygon": polygon, "height": height,}
+            if sky_path.is_file():
+                self.sky = sky_path
 
+        self.ambient = environment.get("ambient", {})
 
-    def create_obstacles(self):
-        obstacles = [
-            self.create_obstacle(
-                [(0, 0), (10, 0), (10, 1), (0, 1)],
-                3.0,
-            ),
-            self.create_obstacle(
-                [(0, 8), (10, 8), (10, 9), (0, 9)],
-                3.0,
-            ),
-            self.create_obstacle(
-                [(0, 1), (1, 1), (1, 8), (0, 8)],
-                3.0,
-            ),
-            self.create_obstacle(
-                [(9, 1), (10, 1), (10, 8), (9, 8)],
-                3.0,
-            ),
-            self.create_obstacle(
-                [(3, 2), (5, 2), (5, 4), (3, 4)],
-                4.0,
-            ),
-            self.create_obstacle(
-                [(6, 5), (8, 5), (8, 7), (6, 7)],
-                2.0,
-            ),
-            self.create_obstacle(
-                [(2, 6), (3, 6), (3, 7), (2, 7)],
-                0.1,
-            ),
-            self.create_obstacle(
-                [(3, 6), (4, 6), (4, 7), (3, 7)],
-                0.4,                
-            ),
-            self.create_obstacle(
-                [(6, 2), (8, 2), (8, 3), (7, 3), (7, 4), (6, 3),],
-                1.5,
-            ),
+        self.lights = [
+            obj
+            for obj in self.objects
+            if obj["type"] == "light" and obj.get("enabled", True)
         ]
 
-        return obstacles
+        self.lighting = {
+            "luminosity": self.ambient.get("energy", 0.4),
+            "light_color": tuple(self.ambient.get("color", (255, 255, 255))),
+        }
 
+        settings = map_data["settings"]
 
-    def check_obstacle_collision(self, position, radius, z):
-        for obstacle in self.obstacles:
-            height = obstacle["height"]
+        self.sky_energy = environment.get("sky_energy", 1.0)
 
-            if z >= height:
-                continue
+        light_beams = settings.get("light_beams", {})
 
-            polygon = obstacle["polygon"]
+        self.light_beams = {
+            "enabled": light_beams.get("enabled", False),
+            "opacity": light_beams.get("opacity", 0.15),
+        }
 
-            correction = get_collision_correction(position, radius, polygon)
+        fog = settings.get("fog", {})
 
-            if correction is not None:
-                return correction
+        fog_color = fog.get("color", [0, 0, 0])
 
-        return None
+        if fog_color == "ambient":
+            luminosity = self.lighting["luminosity"]
+            light_color = self.lighting["light_color"]
 
+            fog_color = tuple(
+                max(0, min(255, round(channel * luminosity))) for channel in light_color
+            )
 
-    def check_collision(self, entity, position, radius, z):
-        correction = self.check_obstacle_collision(position, radius, z)
+            self.fog = {
+                "enabled": fog.get("enabled", False),
+                "color": tuple(fog_color),
+                "start": fog.get("start", 1.0),
+                "end": fog.get("end", 16.0),
+                "intensity": fog.get("intensity", 0.8),
+            }
+
+    def get_entity_bounds(self, entity):
+        x, z = entity.position
+        radius = entity.radius
+
+        return (
+            (x - radius, 0, z - radius),
+            (x + radius, 0, z + radius),
+        )
+
+    def set_entities(self, entities):
+        self.entities = entities
+
+        entries = []
+        self.entity_indices.clear()
+
+        for index, entity in enumerate(entities):
+            self.entity_indices[id(entity)] = index
+
+            entries.append(
+                {
+                    "entity": entity,
+                    "bounds": self.get_entity_bounds(entity),
+                }
+            )
+
+        self.entity_grid = SpatialGrid(
+            entries,
+            PhysicsSettings.ENTITY_GRID_CELL_SIZE,
+        )
+
+    def update_entity(self, entity):
+        index = self.entity_indices[id(entity)]
+        bounds = self.get_entity_bounds(entity)
+
+        self.entity_grid.update_bounds(index, bounds)
+
+    def check_collision(self, entity, position, radius, y):
+        meshes = self.collision_grid.query_circle(position, radius)
+
+        correction = collision.get_geometry_collision(
+            position,
+            radius,
+            y,
+            entity.height,
+            meshes,
+        )
 
         if correction is not None:
             return correction
@@ -107,26 +132,26 @@ class World:
         if not entity.solid:
             return None
 
-        return self.check_entity_collision(entity, position, radius, z)
+        return self.check_entity_collision(entity, position, radius, y)
 
+    def check_entity_collision(self, entity, position, radius, y):
+        candidates = self.entity_grid.query_circle(position, radius)
 
-    def check_entity_collision(self, entity, position, radius, z):
-        top = z + entity.height
+        for entry in candidates:
+            other = entry["entity"]
 
-        for other in self.entities:
             if other is entity or not other.solid:
                 continue
 
-            other_top = other.z + other.height
-
-            if z >= other_top or top <= other.z:
-                continue
-
-            correction = get_circle_collision_correction(
+            correction = collision.get_cylinder_collision_correction(
                 position,
                 radius,
+                y,
+                entity.height,
                 other.position,
                 other.radius,
+                other.y,
+                other.height,
             )
 
             if correction is not None:
@@ -134,67 +159,47 @@ class World:
 
         return None
 
+    def get_support_height(self, position, radius, y):
+        meshes = self.collision_grid.query_circle(position, radius)
+
+        return collision.get_geometry_support_height(
+            position,
+            radius,
+            y,
+            meshes,
+        )
+
+    def get_ceiling_height(self, position, radius, minimum_height, maximum_height):
+        meshes = self.collision_grid.query_circle(position, radius)
+
+        return collision.get_geometry_ceiling_height(
+            position,
+            radius,
+            minimum_height,
+            maximum_height,
+            meshes,
+        )
+
+    def has_vertical_clearance(
+        self, position, radius, bottom, current_height, target_height
+    ):
+        meshes = self.collision_grid.query_circle(position, radius)
+
+        return collision.has_vertical_clearance(
+            position,
+            radius,
+            bottom,
+            current_height,
+            target_height,
+            meshes,
+        )
 
     def has_line_of_sight(self, start, end):
-        start_x, start_y, start_z = start
-        end_x, end_y, end_z = end
+        meshes = self.collision_grid.query_segment(start, end)
 
-        start_position = pygame.Vector2(start_x, start_y)
-        end_position = pygame.Vector2(end_x, end_y)
+        return not collision.intersects_geometry(start, end, meshes)
 
-        height_difference = end_z - start_z
+    def get_surface_hit(self, start, end):
+        meshes = self.collision_grid.query_segment(start, end)
 
-        for obstacle in self.obstacles:
-            height = obstacle["height"]
-            polygon = obstacle["polygon"]
-
-            if min(start_z, end_z) > height:
-                continue
-
-            if start_z <= height:
-                if point_in_polygon(start_position, polygon):
-                    return False
-
-            if end_z <= height:
-                if point_in_polygon(end_position, polygon):
-                    return False
-
-            previous = polygon[-1]
-
-            for current in polygon:
-                intersection = get_segment_intersection(
-                    start_position,
-                    end_position,
-                    previous,
-                    current,
-                )
-
-                if intersection is not None:
-                    intersection_z = (start_z + height_difference * intersection)
-
-                    if 0.0 <= intersection_z <= height:
-                        return False
-
-                previous = current
-
-        return True
-
-
-    def get_support_height(self, position, radius, z):
-        support_height = 0.0
-
-        for obstacle in self.obstacles:
-            height = obstacle["height"]
-
-            if height > z:
-                continue
-
-            if height <= support_height:
-                continue
-
-            polygon = obstacle["polygon"]
-
-            if circle_intersects_polygon(position, radius, polygon):
-                support_height = height
-
-        return support_height    
+        return collision.get_geometry_intersection(start, end, meshes)

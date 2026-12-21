@@ -1,5 +1,5 @@
-
 import math
+
 import numpy as np
 
 
@@ -12,12 +12,15 @@ def perspective(fov, aspect, near, far):
     depth_scale = (far + near) / (near - far)
     depth_offset = (2 * far * near) / (near - far)
 
-    return np.array([
-        [scale_x, 0, 0, 0],
-        [0, scale_y, 0, 0],
-        [0, 0, depth_scale, depth_offset],
-        [0, 0, -1, 0],
-    ], dtype="f4")
+    return np.array(
+        [
+            [scale_x, 0, 0, 0],
+            [0, scale_y, 0, 0],
+            [0, 0, depth_scale, depth_offset],
+            [0, 0, -1, 0],
+        ],
+        dtype="f4",
+    )
 
 
 def view_matrix(position, angle, pitch):
@@ -29,20 +32,25 @@ def view_matrix(position, angle, pitch):
     cos_pitch = math.cos(pitch)
     sin_pitch = math.sin(pitch)
 
-    forward = np.array([
-        cos_angle * cos_pitch,
-        sin_angle * cos_pitch,
-        sin_pitch,
-    ], dtype="f4")
+    forward = np.array(
+        [
+            -sin_angle * cos_pitch,
+            sin_pitch,
+            -cos_angle * cos_pitch,
+        ],
+        dtype="f4",
+    )
 
-    right = np.array([
-        -sin_angle,
-        cos_angle,
-        0,
-    ], dtype="f4")
+    right = np.array(
+        [
+            cos_angle,
+            0,
+            -sin_angle,
+        ],
+        dtype="f4",
+    )
 
     up = np.cross(right, forward)
-    up = -up
 
     eye = np.array(position, dtype="f4")
 
@@ -50,9 +58,12 @@ def view_matrix(position, angle, pitch):
     up_offset = -np.dot(up, eye)
     forward_offset = np.dot(forward, eye)
 
-    return np.array([
-        [*right, right_offset],
-        [*up, up_offset],
-        [*-forward, forward_offset],
-        [0, 0, 0, 1],
-    ], dtype="f4")
+    return np.array(
+        [
+            [*right, right_offset],
+            [*up, up_offset],
+            [*-forward, forward_offset],
+            [0, 0, 0, 1],
+        ],
+        dtype="f4",
+    )

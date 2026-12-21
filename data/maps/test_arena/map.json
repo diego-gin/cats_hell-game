@@ -1,0 +1,774 @@
+{
+	"coordinate_system": "godot_y_up",
+	"environment": {
+		"sky": null
+	},
+	"geometry": "map.glb",
+	"id": "TestArena",
+	"objects": [
+		{
+			"basis": [
+				[
+					1.0,
+					0.0,
+					0.0
+				],
+				[
+					0.0,
+					1.0,
+					0.0
+				],
+				[
+					0.0,
+					0.0,
+					1.0
+				]
+			],
+			"forward": [
+				0.0,
+				0.0,
+				-1.0
+			],
+			"id": "Geometry/Floors/Floor",
+			"mesh_nodes": [
+				"mesh_000000_surface_0"
+			],
+			"position": [
+				0.0,
+				-0.100000001490116,
+				0.0
+			],
+			"rotation_degrees": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"solid": true,
+			"surfaces": {
+				"mesh_000000_surface_0": {
+					"alpha_scissor_threshold": 0.5,
+					"cull_mode": 0,
+					"transparency": 0
+				}
+			},
+			"type": "floor"
+		},
+		{
+			"basis": [
+				[
+					1.0,
+					0.0,
+					0.0
+				],
+				[
+					0.0,
+					1.0,
+					0.0
+				],
+				[
+					0.0,
+					0.0,
+					1.0
+				]
+			],
+			"forward": [
+				0.0,
+				0.0,
+				-1.0
+			],
+			"id": "Geometry/Walls/WallNorth",
+			"mesh_nodes": [
+				"mesh_000001_surface_0"
+			],
+			"position": [
+				0.0,
+				1.5,
+				-5.0
+			],
+			"rotation_degrees": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"solid": true,
+			"surfaces": {
+				"mesh_000001_surface_0": {
+					"alpha_scissor_threshold": 0.5,
+					"cull_mode": 0,
+					"transparency": 0
+				}
+			},
+			"type": "block"
+		},
+		{
+			"basis": [
+				[
+					1.0,
+					0.0,
+					0.0
+				],
+				[
+					0.0,
+					1.0,
+					0.0
+				],
+				[
+					0.0,
+					0.0,
+					1.0
+				]
+			],
+			"forward": [
+				0.0,
+				0.0,
+				-1.0
+			],
+			"id": "Geometry/Walls/WallSouth",
+			"mesh_nodes": [
+				"mesh_000002_surface_0"
+			],
+			"position": [
+				0.0,
+				1.5,
+				5.0
+			],
+			"rotation_degrees": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"solid": true,
+			"surfaces": {
+				"mesh_000002_surface_0": {
+					"alpha_scissor_threshold": 0.5,
+					"cull_mode": 0,
+					"transparency": 0
+				}
+			},
+			"type": "block"
+		},
+		{
+			"basis": [
+				[
+					1.0,
+					0.0,
+					0.0
+				],
+				[
+					0.0,
+					1.0,
+					0.0
+				],
+				[
+					0.0,
+					0.0,
+					1.0
+				]
+			],
+			"forward": [
+				0.0,
+				0.0,
+				-1.0
+			],
+			"id": "Geometry/Walls/WallEast",
+			"mesh_nodes": [
+				"mesh_000003_surface_0"
+			],
+			"position": [
+				5.0,
+				1.5,
+				0.0
+			],
+			"rotation_degrees": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"solid": true,
+			"surfaces": {
+				"mesh_000003_surface_0": {
+					"alpha_scissor_threshold": 0.5,
+					"cull_mode": 0,
+					"transparency": 0
+				}
+			},
+			"type": "block"
+		},
+		{
+			"basis": [
+				[
+					1.0,
+					0.0,
+					0.0
+				],
+				[
+					0.0,
+					1.0,
+					0.0
+				],
+				[
+					0.0,
+					0.0,
+					1.0
+				]
+			],
+			"forward": [
+				0.0,
+				0.0,
+				-1.0
+			],
+			"id": "Geometry/Walls/WallWest",
+			"mesh_nodes": [
+				"mesh_000004_surface_0"
+			],
+			"position": [
+				-5.0,
+				1.5,
+				0.0
+			],
+			"rotation_degrees": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"solid": true,
+			"surfaces": {
+				"mesh_000004_surface_0": {
+					"alpha_scissor_threshold": 0.5,
+					"cull_mode": 0,
+					"transparency": 0
+				}
+			},
+			"type": "block"
+		},
+		{
+			"basis": [
+				[
+					1.0,
+					0.0,
+					0.0
+				],
+				[
+					0.0,
+					1.0,
+					0.0
+				],
+				[
+					0.0,
+					0.0,
+					1.0
+				]
+			],
+			"forward": [
+				0.0,
+				0.0,
+				-1.0
+			],
+			"id": "Entities/player_spawn",
+			"position": [
+				0.0,
+				0.0,
+				-0.134909391403198
+			],
+			"rotation_degrees": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"type": "player_spawn"
+		},
+		{
+			"basis": [
+				[
+					1.0,
+					0.0,
+					0.0
+				],
+				[
+					0.0,
+					1.0,
+					0.0
+				],
+				[
+					0.0,
+					0.0,
+					1.0
+				]
+			],
+			"enemy_type": "woman",
+			"forward": [
+				0.0,
+				0.0,
+				-1.0
+			],
+			"id": "Entities/Enemies/woman",
+			"position": [
+				-3.0,
+				0.0,
+				-2.0
+			],
+			"rotation_degrees": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"type": "enemy"
+		},
+		{
+			"basis": [
+				[
+					1.0,
+					0.0,
+					0.0
+				],
+				[
+					0.0,
+					1.0,
+					0.0
+				],
+				[
+					0.0,
+					0.0,
+					1.0
+				]
+			],
+			"enemy_type": "hazmat",
+			"forward": [
+				0.0,
+				0.0,
+				-1.0
+			],
+			"id": "Entities/Enemies/hazmat",
+			"position": [
+				-1.0,
+				0.0,
+				-2.0
+			],
+			"rotation_degrees": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"type": "enemy"
+		},
+		{
+			"basis": [
+				[
+					1.0,
+					0.0,
+					0.0
+				],
+				[
+					0.0,
+					1.0,
+					0.0
+				],
+				[
+					0.0,
+					0.0,
+					1.0
+				]
+			],
+			"enemy_type": "elite",
+			"forward": [
+				0.0,
+				0.0,
+				-1.0
+			],
+			"id": "Entities/Enemies/elite",
+			"position": [
+				1.0,
+				0.0,
+				-2.0
+			],
+			"rotation_degrees": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"type": "enemy"
+		},
+		{
+			"basis": [
+				[
+					1.0,
+					0.0,
+					0.0
+				],
+				[
+					0.0,
+					1.0,
+					0.0
+				],
+				[
+					0.0,
+					0.0,
+					1.0
+				]
+			],
+			"enemy_type": "gman",
+			"forward": [
+				0.0,
+				0.0,
+				-1.0
+			],
+			"id": "Entities/Enemies/gman",
+			"position": [
+				3.0,
+				0.0,
+				-2.0
+			],
+			"rotation_degrees": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"type": "enemy"
+		},
+		{
+			"basis": [
+				[
+					1.0,
+					0.0,
+					0.0
+				],
+				[
+					0.0,
+					1.0,
+					0.0
+				],
+				[
+					0.0,
+					0.0,
+					1.0
+				]
+			],
+			"forward": [
+				0.0,
+				0.0,
+				-1.0
+			],
+			"id": "Entities/Weapons/katana",
+			"position": [
+				-3.78967261314392,
+				0.0,
+				1.66293406486511
+			],
+			"rotation_degrees": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"type": "weapon",
+			"weapon_type": "katana"
+		},
+		{
+			"basis": [
+				[
+					1.0,
+					0.0,
+					0.0
+				],
+				[
+					0.0,
+					1.0,
+					0.0
+				],
+				[
+					0.0,
+					0.0,
+					1.0
+				]
+			],
+			"forward": [
+				0.0,
+				0.0,
+				-1.0
+			],
+			"id": "Entities/Weapons/pistol",
+			"position": [
+				-1.63587057590485,
+				0.0,
+				1.64621567726135
+			],
+			"rotation_degrees": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"type": "weapon",
+			"weapon_type": "pistol"
+		},
+		{
+			"basis": [
+				[
+					1.0,
+					0.0,
+					0.0
+				],
+				[
+					0.0,
+					1.0,
+					0.0
+				],
+				[
+					0.0,
+					0.0,
+					1.0
+				]
+			],
+			"forward": [
+				0.0,
+				0.0,
+				-1.0
+			],
+			"id": "Entities/Weapons/machine_gun",
+			"position": [
+				-3.05120611190796,
+				0.0,
+				3.47956275939941
+			],
+			"rotation_degrees": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"type": "weapon",
+			"weapon_type": "machine_gun"
+		},
+		{
+			"basis": [
+				[
+					1.0,
+					0.0,
+					0.0
+				],
+				[
+					0.0,
+					1.0,
+					0.0
+				],
+				[
+					0.0,
+					0.0,
+					1.0
+				]
+			],
+			"forward": [
+				0.0,
+				0.0,
+				-1.0
+			],
+			"health_type": "health_small",
+			"id": "Entities/Health/health_small",
+			"position": [
+				1.79491519927979,
+				0.0,
+				3.68278551101685
+			],
+			"rotation_degrees": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"type": "health"
+		},
+		{
+			"basis": [
+				[
+					1.0,
+					0.0,
+					0.0
+				],
+				[
+					0.0,
+					1.0,
+					0.0
+				],
+				[
+					0.0,
+					0.0,
+					1.0
+				]
+			],
+			"forward": [
+				0.0,
+				0.0,
+				-1.0
+			],
+			"health_type": "health_big",
+			"id": "Entities/Health/health_big",
+			"position": [
+				3.35793542861938,
+				0.0,
+				3.78543257713318
+			],
+			"rotation_degrees": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"type": "health"
+		},
+		{
+			"armor_type": "armor_small",
+			"basis": [
+				[
+					1.0,
+					0.0,
+					0.0
+				],
+				[
+					0.0,
+					1.0,
+					0.0
+				],
+				[
+					0.0,
+					0.0,
+					1.0
+				]
+			],
+			"forward": [
+				0.0,
+				0.0,
+				-1.0
+			],
+			"id": "Entities/Armor/armor_small",
+			"position": [
+				1.73511147499084,
+				0.0,
+				2.16191673278809
+			],
+			"rotation_degrees": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"type": "armor"
+		},
+		{
+			"armor_type": "armor_big",
+			"basis": [
+				[
+					1.0,
+					0.0,
+					0.0
+				],
+				[
+					0.0,
+					1.0,
+					0.0
+				],
+				[
+					0.0,
+					0.0,
+					1.0
+				]
+			],
+			"forward": [
+				0.0,
+				0.0,
+				-1.0
+			],
+			"id": "Entities/Armor/armor_big",
+			"position": [
+				3.7764208316803,
+				0.0,
+				2.24579811096191
+			],
+			"rotation_degrees": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"type": "armor"
+		}
+	],
+	"schema_version": 3
+}

@@ -1,2239 +1,419 @@
 {
     "frames": {
-        "cat_death_S_01": {
+        "cat_death_01": {
             "frame": {
-                "x": 1212,
-                "y": 161,
-                "w": 110,
-                "h": 94
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 70,
-                "y": 102,
-                "w": 110,
-                "h": 94
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_S_02": {
-            "frame": {
-                "x": 2325,
-                "y": 161,
-                "w": 109,
-                "h": 84
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 65,
-                "y": 112,
-                "w": 109,
-                "h": 84
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_S_03": {
-            "frame": {
-                "x": 3079,
-                "y": 161,
-                "w": 114,
-                "h": 80
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 55,
-                "y": 116,
-                "w": 114,
-                "h": 80
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_S_04": {
-            "frame": {
-                "x": 1996,
-                "y": 161,
-                "w": 120,
-                "h": 85
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 49,
-                "y": 103,
-                "w": 120,
-                "h": 85
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_S_05": {
-            "frame": {
-                "x": 683,
+                "x": 1584,
                 "y": 0,
-                "w": 117,
-                "h": 149
+                "w": 183,
+                "h": 102
             },
             "rotated": false,
             "trimmed": true,
             "spriteSourceSize": {
-                "x": 59,
-                "y": 43,
-                "w": 117,
-                "h": 149
+                "x": 35,
+                "y": 66,
+                "w": 183,
+                "h": 102
             },
             "sourceSize": {
                 "w": 256,
                 "h": 256
             }
         },
-        "cat_death_S_06": {
+        "cat_death_02": {
             "frame": {
-                "x": 1488,
+                "x": 1928,
                 "y": 0,
-                "w": 169,
-                "h": 138
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 44,
-                "y": 58,
-                "w": 169,
-                "h": 138
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_S_07": {
-            "frame": {
-                "x": 3435,
-                "y": 0,
-                "w": 195,
-                "h": 106
+                "w": 180,
+                "h": 99
             },
             "rotated": false,
             "trimmed": true,
             "spriteSourceSize": {
                 "x": 39,
-                "y": 85,
-                "w": 195,
-                "h": 106
+                "y": 69,
+                "w": 180,
+                "h": 99
             },
             "sourceSize": {
                 "w": 256,
                 "h": 256
             }
         },
-        "cat_death_S_08": {
+        "cat_death_03": {
             "frame": {
-                "x": 2116,
-                "y": 161,
-                "w": 209,
+                "x": 2619,
+                "y": 0,
+                "w": 160,
                 "h": 85
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 28,
-                "y": 106,
-                "w": 209,
-                "h": 85
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_S_09": {
-            "frame": {
-                "x": 625,
-                "y": 263,
-                "w": 220,
-                "h": 65
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 20,
-                "y": 126,
-                "w": 220,
-                "h": 65
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_S_10": {
-            "frame": {
-                "x": 2765,
-                "y": 339,
-                "w": 216,
-                "h": 47
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 19,
-                "y": 145,
-                "w": 216,
-                "h": 47
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_S_11": {
-            "frame": {
-                "x": 1784,
-                "y": 339,
-                "w": 213,
-                "h": 48
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 20,
-                "y": 145,
-                "w": 213,
-                "h": 48
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_S_12": {
-            "frame": {
-                "x": 3074,
-                "y": 263,
-                "w": 213,
-                "h": 52
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 20,
-                "y": 139,
-                "w": 213,
-                "h": 52
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_S_13": {
-            "frame": {
-                "x": 3710,
-                "y": 263,
-                "w": 213,
-                "h": 51
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 20,
-                "y": 140,
-                "w": 213,
-                "h": 51
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_S_14": {
-            "frame": {
-                "x": 1997,
-                "y": 339,
-                "w": 213,
-                "h": 48
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 20,
-                "y": 145,
-                "w": 213,
-                "h": 48
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_SE_01": {
-            "frame": {
-                "x": 1485,
-                "y": 161,
-                "w": 55,
-                "h": 92
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 101,
-                "y": 105,
-                "w": 55,
-                "h": 92
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_SE_02": {
-            "frame": {
-                "x": 2551,
-                "y": 161,
-                "w": 54,
-                "h": 82
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 101,
-                "y": 115,
-                "w": 54,
-                "h": 82
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_SE_03": {
-            "frame": {
-                "x": 2605,
-                "y": 161,
-                "w": 57,
-                "h": 82
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 98,
-                "y": 115,
-                "w": 57,
-                "h": 82
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_SE_04": {
-            "frame": {
-                "x": 2662,
-                "y": 161,
-                "w": 70,
-                "h": 82
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 94,
-                "y": 106,
-                "w": 70,
-                "h": 82
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_SE_05": {
-            "frame": {
-                "x": 1222,
-                "y": 0,
-                "w": 97,
-                "h": 145
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 71,
-                "y": 45,
-                "w": 97,
-                "h": 145
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_SE_06": {
-            "frame": {
-                "x": 1657,
-                "y": 0,
-                "w": 96,
-                "h": 129
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 59,
-                "y": 62,
-                "w": 96,
-                "h": 129
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_SE_07": {
-            "frame": {
-                "x": 3630,
-                "y": 0,
-                "w": 106,
-                "h": 106
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 50,
-                "y": 88,
-                "w": 106,
-                "h": 106
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_SE_08": {
-            "frame": {
-                "x": 2434,
-                "y": 161,
-                "w": 117,
-                "h": 83
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 40,
-                "y": 111,
-                "w": 117,
-                "h": 83
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_SE_09": {
-            "frame": {
-                "x": 845,
-                "y": 263,
-                "w": 140,
-                "h": 60
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 24,
-                "y": 133,
-                "w": 140,
-                "h": 60
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_SE_10": {
-            "frame": {
-                "x": 3287,
-                "y": 263,
-                "w": 152,
-                "h": 52
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 17,
-                "y": 146,
-                "w": 152,
-                "h": 52
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_SE_11": {
-            "frame": {
-                "x": 1167,
-                "y": 263,
-                "w": 153,
-                "h": 57
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 16,
-                "y": 146,
-                "w": 153,
-                "h": 57
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_SE_12": {
-            "frame": {
-                "x": 1832,
-                "y": 263,
-                "w": 155,
-                "h": 55
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 14,
-                "y": 146,
-                "w": 155,
-                "h": 55
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_SE_13": {
-            "frame": {
-                "x": 1987,
-                "y": 263,
-                "w": 154,
-                "h": 55
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 15,
-                "y": 146,
-                "w": 154,
-                "h": 55
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_SE_14": {
-            "frame": {
-                "x": 1320,
-                "y": 263,
-                "w": 153,
-                "h": 57
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 16,
-                "y": 146,
-                "w": 153,
-                "h": 57
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_E_01": {
-            "frame": {
-                "x": 1540,
-                "y": 161,
-                "w": 144,
-                "h": 92
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 54,
-                "y": 102,
-                "w": 144,
-                "h": 92
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_E_02": {
-            "frame": {
-                "x": 2732,
-                "y": 161,
-                "w": 138,
-                "h": 82
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 64,
-                "y": 112,
-                "w": 138,
-                "h": 82
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_E_03": {
-            "frame": {
-                "x": 3588,
-                "y": 161,
-                "w": 128,
-                "h": 78
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 77,
-                "y": 116,
-                "w": 128,
-                "h": 78
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_E_04": {
-            "frame": {
-                "x": 1881,
-                "y": 161,
-                "w": 115,
-                "h": 89
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 74,
-                "y": 103,
-                "w": 115,
-                "h": 89
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_E_05": {
-            "frame": {
-                "x": 1106,
-                "y": 0,
-                "w": 116,
-                "h": 147
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 73,
-                "y": 47,
-                "w": 116,
-                "h": 147
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_E_06": {
-            "frame": {
-                "x": 1920,
-                "y": 0,
-                "w": 118,
-                "h": 127
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 56,
-                "y": 67,
-                "w": 118,
-                "h": 127
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_E_07": {
-            "frame": {
-                "x": 3852,
-                "y": 0,
-                "w": 104,
-                "h": 104
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 46,
-                "y": 94,
-                "w": 104,
-                "h": 104
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_E_08": {
-            "frame": {
-                "x": 3193,
-                "y": 161,
-                "w": 95,
-                "h": 80
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 42,
-                "y": 118,
-                "w": 95,
-                "h": 80
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_E_09": {
-            "frame": {
-                "x": 2803,
-                "y": 263,
-                "w": 95,
-                "h": 53
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 37,
-                "y": 143,
-                "w": 95,
-                "h": 53
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_E_10": {
-            "frame": {
-                "x": 2537,
-                "y": 263,
-                "w": 90,
-                "h": 54
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 39,
-                "y": 150,
-                "w": 90,
-                "h": 54
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_E_11": {
-            "frame": {
-                "x": 985,
-                "y": 263,
-                "w": 90,
-                "h": 59
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 41,
-                "y": 150,
-                "w": 90,
-                "h": 59
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_E_12": {
-            "frame": {
-                "x": 1565,
-                "y": 263,
-                "w": 91,
-                "h": 56
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 41,
-                "y": 150,
-                "w": 91,
-                "h": 56
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_E_13": {
-            "frame": {
-                "x": 1473,
-                "y": 263,
-                "w": 92,
-                "h": 57
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 41,
-                "y": 150,
-                "w": 92,
-                "h": 57
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_E_14": {
-            "frame": {
-                "x": 1075,
-                "y": 263,
-                "w": 92,
-                "h": 58
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 41,
-                "y": 150,
-                "w": 92,
-                "h": 58
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_NE_01": {
-            "frame": {
-                "x": 193,
-                "y": 161,
-                "w": 172,
-                "h": 101
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 41,
-                "y": 95,
-                "w": 172,
-                "h": 101
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_NE_02": {
-            "frame": {
-                "x": 782,
-                "y": 161,
-                "w": 163,
-                "h": 97
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 53,
-                "y": 104,
-                "w": 163,
-                "h": 97
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_NE_03": {
-            "frame": {
-                "x": 3716,
-                "y": 161,
-                "w": 150,
-                "h": 78
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 70,
-                "y": 117,
-                "w": 150,
-                "h": 78
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_NE_04": {
-            "frame": {
-                "x": 365,
-                "y": 161,
-                "w": 150,
-                "h": 101
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 70,
-                "y": 95,
-                "w": 150,
-                "h": 101
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_NE_05": {
-            "frame": {
-                "x": 967,
-                "y": 0,
-                "w": 139,
-                "h": 148
             },
             "rotated": false,
             "trimmed": true,
             "spriteSourceSize": {
                 "x": 61,
-                "y": 49,
-                "w": 139,
-                "h": 148
+                "y": 85,
+                "w": 160,
+                "h": 85
             },
             "sourceSize": {
                 "w": 256,
                 "h": 256
             }
         },
-        "cat_death_NE_06": {
+        "cat_death_04": {
             "frame": {
-                "x": 1753,
+                "x": 2779,
                 "y": 0,
-                "w": 167,
-                "h": 129
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 32,
-                "y": 71,
-                "w": 167,
-                "h": 129
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_NE_07": {
-            "frame": {
-                "x": 0,
-                "y": 161,
-                "w": 193,
-                "h": 102
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 5,
-                "y": 99,
-                "w": 193,
-                "h": 102
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_NE_08": {
-            "frame": {
-                "x": 0,
-                "y": 263,
-                "w": 197,
-                "h": 76
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 0,
-                "y": 124,
-                "w": 197,
-                "h": 76
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_NE_09": {
-            "frame": {
-                "x": 176,
-                "y": 339,
-                "w": 192,
-                "h": 50
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 4,
-                "y": 148,
-                "w": 192,
-                "h": 50
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_NE_10": {
-            "frame": {
-                "x": 3439,
-                "y": 263,
-                "w": 180,
-                "h": 52
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 16,
-                "y": 153,
-                "w": 180,
-                "h": 52
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_NE_11": {
-            "frame": {
-                "x": 2627,
-                "y": 263,
-                "w": 176,
-                "h": 54
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 20,
-                "y": 154,
-                "w": 176,
-                "h": 54
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_NE_12": {
-            "frame": {
-                "x": 368,
-                "y": 339,
-                "w": 176,
-                "h": 50
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 20,
-                "y": 154,
-                "w": 176,
-                "h": 50
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_NE_13": {
-            "frame": {
-                "x": 544,
-                "y": 339,
-                "w": 176,
-                "h": 50
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 20,
-                "y": 154,
-                "w": 176,
-                "h": 50
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_NE_14": {
-            "frame": {
-                "x": 2898,
-                "y": 263,
-                "w": 176,
-                "h": 53
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 20,
-                "y": 153,
-                "w": 176,
-                "h": 53
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_N_01": {
-            "frame": {
-                "x": 2303,
-                "y": 0,
-                "w": 110,
-                "h": 115
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 76,
-                "y": 89,
-                "w": 110,
-                "h": 115
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_N_02": {
-            "frame": {
-                "x": 2993,
-                "y": 0,
-                "w": 109,
-                "h": 109
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 82,
-                "y": 98,
-                "w": 109,
-                "h": 109
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_N_03": {
-            "frame": {
-                "x": 3345,
-                "y": 161,
-                "w": 114,
-                "h": 79
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 87,
-                "y": 119,
-                "w": 114,
-                "h": 79
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_N_04": {
-            "frame": {
-                "x": 2873,
-                "y": 0,
-                "w": 120,
-                "h": 110
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 87,
-                "y": 87,
-                "w": 120,
-                "h": 110
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_N_05": {
-            "frame": {
-                "x": 470,
-                "y": 0,
-                "w": 117,
-                "h": 153
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 80,
-                "y": 47,
-                "w": 117,
-                "h": 153
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_N_06": {
-            "frame": {
-                "x": 1319,
-                "y": 0,
-                "w": 169,
-                "h": 140
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 43,
-                "y": 70,
-                "w": 169,
-                "h": 140
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_N_07": {
-            "frame": {
-                "x": 3102,
-                "y": 0,
-                "w": 195,
-                "h": 108
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 22,
-                "y": 95,
-                "w": 195,
-                "h": 108
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_N_08": {
-            "frame": {
-                "x": 2870,
-                "y": 161,
-                "w": 209,
-                "h": 82
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 19,
-                "y": 121,
-                "w": 209,
-                "h": 82
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_N_09": {
-            "frame": {
-                "x": 2141,
-                "y": 263,
-                "w": 220,
-                "h": 55
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 16,
-                "y": 146,
-                "w": 220,
-                "h": 55
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_N_10": {
-            "frame": {
-                "x": 1175,
-                "y": 339,
-                "w": 216,
-                "h": 49
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 21,
-                "y": 153,
-                "w": 216,
-                "h": 49
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_N_11": {
-            "frame": {
-                "x": 720,
-                "y": 339,
-                "w": 213,
-                "h": 50
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 23,
-                "y": 154,
-                "w": 213,
-                "h": 50
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_N_12": {
-            "frame": {
-                "x": 3400,
-                "y": 339,
-                "w": 213,
-                "h": 44
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 23,
-                "y": 154,
-                "w": 213,
-                "h": 44
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_N_13": {
-            "frame": {
-                "x": 3613,
-                "y": 339,
-                "w": 213,
-                "h": 44
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 23,
-                "y": 154,
-                "w": 213,
-                "h": 44
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_N_14": {
-            "frame": {
-                "x": 1391,
-                "y": 339,
-                "w": 213,
-                "h": 49
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 23,
-                "y": 153,
-                "w": 213,
-                "h": 49
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_NW_01": {
-            "frame": {
-                "x": 2248,
-                "y": 0,
-                "w": 55,
-                "h": 119
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 100,
-                "y": 86,
-                "w": 55,
-                "h": 119
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_NW_02": {
-            "frame": {
-                "x": 2606,
-                "y": 0,
-                "w": 54,
-                "h": 114
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 101,
-                "y": 94,
-                "w": 54,
-                "h": 114
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_NW_03": {
-            "frame": {
-                "x": 3288,
-                "y": 161,
-                "w": 57,
-                "h": 80
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 101,
-                "y": 119,
-                "w": 57,
-                "h": 80
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_NW_04": {
-            "frame": {
-                "x": 2803,
-                "y": 0,
-                "w": 70,
-                "h": 112
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 92,
-                "y": 84,
-                "w": 70,
-                "h": 112
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_NW_05": {
-            "frame": {
-                "x": 116,
-                "y": 0,
-                "w": 97,
-                "h": 158
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 88,
-                "y": 44,
-                "w": 97,
-                "h": 158
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_NW_06": {
-            "frame": {
-                "x": 587,
-                "y": 0,
-                "w": 96,
-                "h": 150
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 101,
-                "y": 65,
-                "w": 96,
-                "h": 150
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_NW_07": {
-            "frame": {
-                "x": 2038,
-                "y": 0,
-                "w": 106,
-                "h": 122
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 100,
-                "y": 88,
-                "w": 106,
-                "h": 122
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_NW_08": {
-            "frame": {
-                "x": 945,
-                "y": 161,
-                "w": 117,
-                "h": 97
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 99,
-                "y": 112,
-                "w": 117,
-                "h": 97
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_NW_09": {
-            "frame": {
-                "x": 485,
-                "y": 263,
-                "w": 140,
-                "h": 68
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 92,
-                "y": 139,
-                "w": 140,
-                "h": 68
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_NW_10": {
-            "frame": {
-                "x": 933,
-                "y": 339,
-                "w": 152,
-                "h": 50
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 87,
-                "y": 148,
-                "w": 152,
-                "h": 50
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_NW_11": {
-            "frame": {
-                "x": 2981,
-                "y": 339,
-                "w": 153,
-                "h": 47
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 87,
-                "y": 150,
-                "w": 153,
-                "h": 47
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_NW_12": {
-            "frame": {
-                "x": 2210,
-                "y": 339,
-                "w": 155,
-                "h": 48
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 87,
-                "y": 149,
-                "w": 155,
-                "h": 48
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_NW_13": {
-            "frame": {
-                "x": 2365,
-                "y": 339,
-                "w": 155,
-                "h": 48
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 87,
-                "y": 149,
-                "w": 155,
-                "h": 48
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_NW_14": {
-            "frame": {
-                "x": 2520,
-                "y": 339,
-                "w": 153,
-                "h": 48
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 87,
-                "y": 149,
-                "w": 153,
-                "h": 48
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_W_01": {
-            "frame": {
-                "x": 2660,
-                "y": 0,
-                "w": 143,
-                "h": 113
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 59,
-                "y": 88,
-                "w": 143,
-                "h": 113
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_W_02": {
-            "frame": {
-                "x": 3297,
-                "y": 0,
-                "w": 138,
-                "h": 107
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 54,
-                "y": 97,
-                "w": 138,
-                "h": 107
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_W_03": {
-            "frame": {
-                "x": 3459,
-                "y": 161,
-                "w": 129,
-                "h": 79
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 50,
-                "y": 118,
-                "w": 129,
-                "h": 79
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_W_04": {
-            "frame": {
-                "x": 3736,
-                "y": 0,
-                "w": 116,
-                "h": 105
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 66,
-                "y": 88,
-                "w": 116,
-                "h": 105
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_W_05": {
-            "frame": {
-                "x": 0,
-                "y": 0,
-                "w": 116,
-                "h": 161
+                "w": 156,
+                "h": 83
             },
             "rotated": false,
             "trimmed": true,
             "spriteSourceSize": {
                 "x": 67,
-                "y": 40,
-                "w": 116,
-                "h": 161
+                "y": 88,
+                "w": 156,
+                "h": 83
             },
             "sourceSize": {
                 "w": 256,
                 "h": 256
             }
         },
-        "cat_death_W_06": {
+        "cat_death_05": {
             "frame": {
-                "x": 352,
+                "x": 2465,
                 "y": 0,
-                "w": 118,
-                "h": 155
+                "w": 154,
+                "h": 86
             },
             "rotated": false,
             "trimmed": true,
             "spriteSourceSize": {
-                "x": 82,
-                "y": 59,
-                "w": 118,
-                "h": 155
+                "x": 69,
+                "y": 86,
+                "w": 154,
+                "h": 86
             },
             "sourceSize": {
                 "w": 256,
                 "h": 256
             }
         },
-        "cat_death_W_07": {
+        "cat_death_06": {
             "frame": {
-                "x": 2144,
+                "x": 300,
                 "y": 0,
-                "w": 104,
-                "h": 120
+                "w": 141,
+                "h": 121
             },
             "rotated": false,
             "trimmed": true,
             "spriteSourceSize": {
-                "x": 106,
-                "y": 87,
-                "w": 104,
-                "h": 120
+                "x": 66,
+                "y": 52,
+                "w": 141,
+                "h": 121
             },
             "sourceSize": {
                 "w": 256,
                 "h": 256
             }
         },
-        "cat_death_W_08": {
+        "cat_death_07": {
             "frame": {
-                "x": 515,
-                "y": 161,
-                "w": 95,
-                "h": 99
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 119,
-                "y": 108,
-                "w": 95,
-                "h": 99
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_W_09": {
-            "frame": {
-                "x": 197,
-                "y": 263,
-                "w": 95,
-                "h": 74
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 124,
-                "y": 131,
-                "w": 95,
-                "h": 74
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_W_10": {
-            "frame": {
-                "x": 1085,
-                "y": 339,
-                "w": 90,
-                "h": 50
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 127,
-                "y": 144,
-                "w": 90,
-                "h": 50
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_W_11": {
-            "frame": {
-                "x": 3134,
-                "y": 339,
-                "w": 90,
-                "h": 47
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 125,
-                "y": 146,
-                "w": 90,
-                "h": 47
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_W_12": {
-            "frame": {
-                "x": 3619,
-                "y": 263,
-                "w": 91,
-                "h": 52
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 124,
-                "y": 141,
-                "w": 91,
-                "h": 52
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_W_13": {
-            "frame": {
-                "x": 3923,
-                "y": 263,
-                "w": 92,
-                "h": 51
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 123,
-                "y": 142,
-                "w": 92,
-                "h": 51
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_W_14": {
-            "frame": {
-                "x": 2673,
-                "y": 339,
-                "w": 92,
-                "h": 48
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 123,
-                "y": 145,
-                "w": 92,
-                "h": 48
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_SW_01": {
-            "frame": {
-                "x": 610,
-                "y": 161,
-                "w": 172,
-                "h": 99
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 43,
-                "y": 95,
-                "w": 172,
-                "h": 99
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_SW_02": {
-            "frame": {
-                "x": 1322,
-                "y": 161,
-                "w": 163,
-                "h": 93
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 40,
-                "y": 104,
-                "w": 163,
-                "h": 93
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_SW_03": {
-            "frame": {
-                "x": 3866,
-                "y": 161,
-                "w": 150,
-                "h": 77
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 36,
-                "y": 117,
-                "w": 150,
-                "h": 77
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_SW_04": {
-            "frame": {
-                "x": 1062,
-                "y": 161,
-                "w": 150,
-                "h": 96
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 36,
-                "y": 94,
-                "w": 150,
-                "h": 96
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_SW_05": {
-            "frame": {
-                "x": 213,
+                "x": 0,
                 "y": 0,
-                "w": 139,
-                "h": 156
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 56,
-                "y": 41,
-                "w": 139,
-                "h": 156
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_SW_06": {
-            "frame": {
-                "x": 800,
-                "y": 0,
-                "w": 167,
-                "h": 149
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 57,
-                "y": 57,
-                "w": 167,
-                "h": 149
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_SW_07": {
-            "frame": {
-                "x": 2413,
-                "y": 0,
-                "w": 193,
-                "h": 115
+                "w": 146,
+                "h": 136
             },
             "rotated": false,
             "trimmed": true,
             "spriteSourceSize": {
                 "x": 58,
-                "y": 83,
-                "w": 193,
-                "h": 115
+                "y": 39,
+                "w": 146,
+                "h": 136
             },
             "sourceSize": {
                 "w": 256,
                 "h": 256
             }
         },
-        "cat_death_SW_08": {
+        "cat_death_08": {
             "frame": {
-                "x": 1684,
-                "y": 161,
-                "w": 197,
+                "x": 146,
+                "y": 0,
+                "w": 154,
+                "h": 122
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 47,
+                "y": 54,
+                "w": 154,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_death_09": {
+            "frame": {
+                "x": 925,
+                "y": 0,
+                "w": 176,
+                "h": 106
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 21,
+                "y": 73,
+                "w": 176,
+                "h": 106
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_death_10": {
+            "frame": {
+                "x": 2277,
+                "y": 0,
+                "w": 188,
+                "h": 90
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 6,
+                "y": 92,
+                "w": 188,
+                "h": 90
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_death_11": {
+            "frame": {
+                "x": 2935,
+                "y": 0,
+                "w": 189,
+                "h": 73
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 1,
+                "y": 110,
+                "w": 189,
+                "h": 73
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_death_12": {
+            "frame": {
+                "x": 3303,
+                "y": 0,
+                "w": 186,
+                "h": 59
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 1,
+                "y": 122,
+                "w": 186,
+                "h": 59
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_death_13": {
+            "frame": {
+                "x": 3124,
+                "y": 0,
+                "w": 179,
+                "h": 65
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 6,
+                "y": 124,
+                "w": 179,
+                "h": 65
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_death_14": {
+            "frame": {
+                "x": 2108,
+                "y": 0,
+                "w": 169,
                 "h": 91
             },
             "rotated": false,
             "trimmed": true,
             "spriteSourceSize": {
-                "x": 59,
+                "x": 15,
+                "y": 116,
+                "w": 169,
+                "h": 91
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_death_15": {
+            "frame": {
+                "x": 602,
+                "y": 0,
+                "w": 162,
+                "h": 107
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 22,
+                "y": 110,
+                "w": 162,
+                "h": 107
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_death_16": {
+            "frame": {
+                "x": 441,
+                "y": 0,
+                "w": 161,
+                "h": 108
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 23,
+                "y": 109,
+                "w": 161,
+                "h": 108
+            },
+            "sourceSize": {
+                "w": 256,
+                "h": 256
+            }
+        },
+        "cat_death_17": {
+            "frame": {
+                "x": 1101,
+                "y": 0,
+                "w": 161,
+                "h": 105
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 23,
                 "y": 107,
-                "w": 197,
-                "h": 91
+                "w": 161,
+                "h": 105
             },
             "sourceSize": {
                 "w": 256,
                 "h": 256
             }
         },
-        "cat_death_SW_09": {
+        "cat_death_18": {
             "frame": {
-                "x": 292,
-                "y": 263,
-                "w": 193,
-                "h": 70
+                "x": 1767,
+                "y": 0,
+                "w": 161,
+                "h": 102
             },
             "rotated": false,
             "trimmed": true,
             "spriteSourceSize": {
-                "x": 59,
-                "y": 125,
-                "w": 193,
-                "h": 70
+                "x": 23,
+                "y": 107,
+                "w": 161,
+                "h": 102
             },
             "sourceSize": {
                 "w": 256,
                 "h": 256
             }
         },
-        "cat_death_SW_10": {
+        "cat_death_19": {
             "frame": {
-                "x": 1604,
-                "y": 339,
-                "w": 180,
-                "h": 49
+                "x": 1423,
+                "y": 0,
+                "w": 161,
+                "h": 104
             },
             "rotated": false,
             "trimmed": true,
             "spriteSourceSize": {
-                "x": 60,
-                "y": 142,
-                "w": 180,
-                "h": 49
+                "x": 23,
+                "y": 107,
+                "w": 161,
+                "h": 104
             },
             "sourceSize": {
                 "w": 256,
                 "h": 256
             }
         },
-        "cat_death_SW_11": {
+        "cat_death_20": {
             "frame": {
-                "x": 3224,
-                "y": 339,
-                "w": 176,
-                "h": 47
+                "x": 1262,
+                "y": 0,
+                "w": 161,
+                "h": 105
             },
             "rotated": false,
             "trimmed": true,
             "spriteSourceSize": {
-                "x": 60,
-                "y": 144,
-                "w": 176,
-                "h": 47
+                "x": 23,
+                "y": 108,
+                "w": 161,
+                "h": 105
             },
             "sourceSize": {
                 "w": 256,
                 "h": 256
             }
         },
-        "cat_death_SW_12": {
+        "cat_death_21": {
             "frame": {
-                "x": 1656,
-                "y": 263,
-                "w": 176,
-                "h": 56
+                "x": 764,
+                "y": 0,
+                "w": 161,
+                "h": 107
             },
             "rotated": false,
             "trimmed": true,
             "spriteSourceSize": {
-                "x": 60,
-                "y": 136,
-                "w": 176,
-                "h": 56
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_SW_13": {
-            "frame": {
-                "x": 2361,
-                "y": 263,
-                "w": 176,
-                "h": 55
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 60,
-                "y": 137,
-                "w": 176,
-                "h": 55
-            },
-            "sourceSize": {
-                "w": 256,
-                "h": 256
-            }
-        },
-        "cat_death_SW_14": {
-            "frame": {
-                "x": 0,
-                "y": 339,
-                "w": 176,
-                "h": 51
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 60,
-                "y": 141,
-                "w": 176,
-                "h": 51
+                "x": 23,
+                "y": 109,
+                "w": 161,
+                "h": 107
             },
             "sourceSize": {
                 "w": 256,
@@ -2247,8 +427,8 @@
         "image": "death.png",
         "format": "RGBA8888",
         "size": {
-            "w": 4016,
-            "h": 390
+            "w": 3489,
+            "h": 136
         },
         "scale": "1"
     }

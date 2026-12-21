@@ -1,0 +1,41 @@
+{
+    "health_small": {
+        "type": "health",
+        "amount": 15,
+        "fps": null,
+        "scale_multiplier": 0.5
+    },
+    "health_big": {
+        "type": "health",
+        "amount": 50,
+        "fps": null,
+        "scale_multiplier": 0.5
+    },
+    "armor_small": {
+        "type": "armor",
+        "amount": 15,
+        "fps": null,
+        "scale_multiplier": 0.5
+    },
+    "armor_big": {
+        "type": "armor",
+        "amount": 50,
+        "fps": null,
+        "scale_multiplier": 0.6
+    },
+    "katana": {
+        "type": "weapon",
+        "fps": null,
+        "scale_multiplier": 1.0
+    },
+    "pistol": {
+        "type": "weapon",
+        "fps": null,
+        "scale_multiplier": 0.5
+    },
+    "machine_gun": {
+        "type": "weapon",
+        "fps": null,
+        "scale_multiplier": 1.0
+    }
+}

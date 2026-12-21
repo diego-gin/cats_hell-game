@@ -1,16 +1,14 @@
-
 import pygame
 
+from movement import get_step_height
 from settings import EnemySettings
-
-from .movement import get_step_height
 
 
 def can_advance(entity, direction, check_collision, get_support_height):
     distance = EnemySettings.NAVIGATION_DISTANCE
     position = entity.position + direction * distance
 
-    correction = check_collision(entity, position, entity.radius, entity.z)
+    correction = check_collision(entity, position, entity.radius, entity.y)
 
     if correction is None:
         return True

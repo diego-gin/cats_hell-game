@@ -1,28 +1,17 @@
-
 from pathlib import Path
 
-from .animation import (
-    load_animation,
-    load_character_settings,
-    load_animation_settings,
-    calculate_base_scale,
-    calculate_render_scale,
-    calculate_ground_offsets,
-)
+from settings import ROOT_DIR
+from . import animation as anim
 
 
 def load_character_resources(name):
-    settings = load_character_settings()
-    animations = load_animation_settings()
+    settings = anim.load_character_settings()
+    animations = anim.load_animation_settings()
 
     character = settings["characters"][name]
     animation_settings = animations[name]
 
-    directory = (
-        Path(__file__).resolve().parents[2]
-        / "assets"
-        / "sprites"
-    )
+    directory = ROOT_DIR / "assets" / "sprites"
 
     if name == "cat":
         directory = directory / "player"
@@ -34,8 +23,9 @@ def load_character_resources(name):
     resources = {}
 
     for animation_name, config in animation_settings.items():
-        animation = load_animation(
-            directory / f"{animation_name}.json"
+        animation = anim.load_animation(
+            directory / f"{animation_name}.json",
+            directional=config.get("directional", True),
         )
 
         resources[animation_name] = {
@@ -47,17 +37,15 @@ def load_character_resources(name):
     reference_name = character["reference_animation"]
     reference_animation = resources[reference_name]["data"]
 
-    base_scale = calculate_base_scale(
+    base_scale = anim.calculate_base_scale(
         character["height"],
         reference_animation,
     )
 
     for resource in resources.values():
-        animation_scale = resource["settings"].get(
-            "scale_multiplier", 1.0
-        )
+        animation_scale = resource["settings"].get("scale_multiplier", 1.0)
 
-        resource["scale"] = calculate_render_scale(
+        resource["scale"] = anim.calculate_render_scale(
             base_scale,
             animation_scale,
             global_scale,
@@ -66,11 +54,9 @@ def load_character_resources(name):
         ground_offsets = {}
 
         if resource["settings"].get("ground_anchor", True):
-            reference = resource["settings"].get(
-                "ground_reference", "maximum"
-            )
+            reference = resource["settings"].get("ground_reference", "maximum")
 
-            ground_offsets = calculate_ground_offsets(
+            ground_offsets = anim.calculate_ground_offsets(
                 resource["data"],
                 resource["scale"],
                 reference,
@@ -90,4 +76,18 @@ def load_character_resources(name):
         "animations": resources,
         "height": character["height"] * global_scale,
         "animation_map": character["animations"],
+    }
+
+
+def load_item_resources(name):
+    directory = ROOT_DIR / "assets" / "sprites" / "items"
+
+    animation = anim.load_animation(
+        directory / f"{name}.json",
+        directional=False,
+    )
+
+    return {
+        "data": animation,
+        "texture_path": directory / f"{name}.png",
     }

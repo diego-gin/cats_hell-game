@@ -1,0 +1,14 @@
+{
+    "name": "Downtown Alley",
+    "fog": {
+        "enabled": true,
+        "color": "ambient",
+        "start": 1.0,
+        "end": 8.0,
+        "intensity": 0.9
+    },
+    "light_beams": {
+        "enabled": true,
+        "opacity": 0.12
+    }
+}

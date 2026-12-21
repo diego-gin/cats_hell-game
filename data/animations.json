@@ -1,18 +1,22 @@
 
 {
     "cat": {
-        "walk": {
-            "scale_multiplier": 1.0,
-            "loop": true
-        },
         "death": {
+            "directional": false,
             "scale_multiplier": 0.8,
             "loop": false,
             "ground_reference": "last",
             "offset_z": 0.0,
-            "blood_pool_offset_x": 0.3,
+            "blood_pool_offset_x": -0.1,
             "blood_pool_offset_y": -0.1,
             "blood_pool_radius": 0.3
+        },
+        "win": {
+            "directional": false,
+            "scale_multiplier": 0.7,
+            "loop": true,
+            "ground_reference": "frame",
+            "offset_z": 0.0
         }
     },
     "woman": {
@@ -41,8 +45,6 @@
             "adaptive_tilt": false,
             "max_tilt": 75.0,
             "ground_reference": "last",
-            "blood_pool_offset_x": 0.0,
-            "blood_pool_offset_y": -0.3,
             "offset_z": -0.05,
             "loop": false
         }
@@ -70,8 +72,6 @@
             "adaptive_tilt": false,
             "max_tilt": 75.0,
             "ground_reference": "last",
-            "blood_pool_offset_x": 0.0,
-            "blood_pool_offset_y": -0.3,
             "offset_z": -0.10,
             "loop": false
         }
@@ -87,15 +87,23 @@
         },
         "fire": {
             "scale_multiplier": 1.0,
-            "loop": true
+            "loop": true,
+            "muzzle_positions": {
+                "S":  [0.49, 0.30],
+                "SE": [0.80, 0.32],
+                "E":  [0.90, 0.32],
+                "NE": [0.78, 0.33],
+                "N":  null,
+                "NW": [0.22, 0.33],
+                "W":  [0.10, 0.32],
+                "SW": [0.20, 0.32]
+            }
         },
         "death": {
             "scale_multiplier": 2.8,
             "adaptive_tilt": false,
             "max_tilt": 75.0,
             "ground_reference": "last",
-            "blood_pool_offset_x": 0.0,
-            "blood_pool_offset_y": -0.3,
             "offset_z": 0.0,
             "loop": false
         }
@@ -122,8 +130,6 @@
             "adaptive_tilt": false,
             "max_tilt": 75.0,
             "ground_reference": "last",
-            "blood_pool_offset_x": 0.0,
-            "blood_pool_offset_y": -0.3,
             "offset_z": -0.05,
             "loop": false
         }

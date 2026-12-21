@@ -1,4 +1,3 @@
-
 #version 330 core
 
 uniform mat4 projection;
@@ -15,14 +14,9 @@ out vec3 shadow_position;
 void main() {
     local_position = in_position;
 
-    vec3 world_position = position + vec3(
-        in_position * radius,
-        0.0
-    );
+    vec3 world_position = position + vec3(in_position.x * radius, 0.0, in_position.y * radius);
 
     shadow_position = world_position;
 
-    gl_Position = projection * view * vec4(
-        world_position, 1.0
-    );
+    gl_Position = projection * view * vec4(world_position, 1.0);
 }

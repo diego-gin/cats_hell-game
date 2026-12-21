@@ -1,6 +1,7 @@
-
 import math
 import random
+
+from pygame import Vector3
 
 
 def calculate_attack_fps(animation_fps, attack_rate):
@@ -28,18 +29,21 @@ def calculate_melee_distance(position, height, target_position, target_height):
     x, y, z = position
     target_x, target_y, target_z = target_position
 
-    top = z + height
-    target_top = target_z + target_height
+    top = y + height
+    target_top = target_y + target_height
 
-    horizontal_distance = math.hypot(target_x - x, target_y - y,)
+    horizontal_distance = math.hypot(
+        target_x - x,
+        target_z - z,
+    )
 
     vertical_distance = max(
         0.0,
-        target_z - top,
-        z - target_top,
+        target_y - top,
+        y - target_top,
     )
 
-    return math.hypot(horizontal_distance, vertical_distance,)
+    return math.hypot(horizontal_distance, vertical_distance)
 
 
 def calculate_ranged_distance(eye_position, target_eye_position):
@@ -52,7 +56,7 @@ def is_within_attack_angle(position, angle, target_position, attack_angle):
     if offset.length_squared() == 0:
         return True
 
-    target_angle = math.atan2(offset.y, offset.x)
+    target_angle = math.atan2(-offset.x, -offset.y)
 
     difference = target_angle - angle
     difference = (difference + math.pi) % math.tau - math.pi
@@ -110,14 +114,42 @@ def get_closest_target(position, targets):
     )
 
 
-def calculate_shot_direction(angle, pitch):
+def calculate_shot_direction(angle, pitch, dispersion_angle=0.0):
     pitch = math.radians(pitch)
 
-    x = math.cos(angle) * math.cos(pitch)
-    y = math.sin(angle) * math.cos(pitch)
-    z = math.sin(pitch)
+    horizontal = math.cos(pitch)
 
-    return x, y, z
+    direction = Vector3(
+        -math.sin(angle) * horizontal,
+        math.sin(pitch),
+        -math.cos(angle) * horizontal,
+    )
+
+    if dispersion_angle <= 0.0:
+        return tuple(direction)
+
+    right = Vector3(
+        math.cos(angle),
+        0.0,
+        -math.sin(angle),
+    )
+
+    up = right.cross(direction)
+
+    max_offset = math.tan(math.radians(dispersion_angle))
+
+    radius = math.sqrt(random.random()) * max_offset
+    rotation = random.uniform(0.0, math.tau)
+
+    offset_x = math.cos(rotation) * radius
+    offset_y = math.sin(rotation) * radius
+
+    direction += right * offset_x
+    direction += up * offset_y
+
+    direction = direction.normalize()
+
+    return tuple(direction)
 
 
 def get_shot_intersection(origin, direction, target):
@@ -125,37 +157,42 @@ def get_shot_intersection(origin, direction, target):
     dx, dy, dz = direction
 
     target_x, target_y, target_z = target.get_position()
-    target_top = target_z + target.height
+    target_top = target_y + target.height
 
     offset_x = x - target_x
-    offset_y = y - target_y
+    offset_z = z - target_z
 
-    a = dx * dx + dy * dy
-    b = 2.0 * (offset_x * dx + offset_y * dy)
-    c = offset_x * offset_x + offset_y * offset_y
-    c -= target.radius ** 2
+    a = dx * dx + dz * dz
+    b = 2.0 * (offset_x * dx + offset_z * dz)
+    c = offset_x * offset_x + offset_z * offset_z
+    c -= target.radius**2
 
-    discriminant = b * b - 4.0 * a * c
+    entry = 0.0
+    exit = math.inf
 
-    if discriminant < 0.0:
+    if a > 1e-12:
+        discriminant = b * b - 4.0 * a * c
+
+        if discriminant < 0.0:
+            return None
+
+        root = math.sqrt(discriminant)
+
+        entry = max(0.0, (-b - root) / (2.0 * a))
+        exit = (-b + root) / (2.0 * a)
+
+    elif c > 0.0:
         return None
 
-    root = math.sqrt(discriminant)
-
-    entry = (-b - root) / (2.0 * a)
-    exit = (-b + root) / (2.0 * a)
-
-    if abs(dz) > 0.0001:
-        bottom = (target_z - z) / dz
-        top = (target_top - z) / dz
+    if abs(dy) > 1e-12:
+        bottom = (target_y - y) / dy
+        top = (target_top - y) / dy
 
         entry = max(entry, min(bottom, top))
         exit = min(exit, max(bottom, top))
 
-    elif not target_z <= z <= target_top:
+    elif not target_y <= y <= target_top:
         return None
-
-    entry = max(0.0, entry)
 
     if entry > exit:
         return None
@@ -194,4 +231,64 @@ def get_ranged_target(origin, direction, targets, attack_range, has_line_of_sigh
         closest_target = target
         closest_distance = distance
 
-    return closest_target
+    if closest_target is None:
+        return None
+
+    impact_position = (
+        x + dx * closest_distance,
+        y + dy * closest_distance,
+        z + dz * closest_distance,
+    )
+
+    return closest_target, impact_position
+
+
+def get_melee_impact(attacker, target):
+    origin = Vector3(attacker.get_camera_position())
+
+    center = Vector3(target.get_position())
+
+    offset = center - origin
+
+    # Horizontal direction on the enemy
+    angle = math.atan2(-offset.x, -offset.z)
+
+    direction = calculate_shot_direction(
+        angle,
+        attacker.pitch,
+    )
+
+    distance = get_shot_intersection(
+        origin,
+        direction,
+        target,
+    )
+
+    if distance is not None:
+        position = origin + Vector3(direction) * distance
+
+        return tuple(position)
+
+    # Maintain the splatter on the enemy body area
+    horizontal = Vector3(offset.x, 0.0, offset.z)
+
+    if horizontal.length_squared() > 0:
+        horizontal = horizontal.normalize()
+
+    position = center - horizontal * target.radius
+
+    horizontal_distance = math.hypot(
+        position.x - origin.x,
+        position.z - origin.z,
+    )
+
+    pitch = math.radians(attacker.pitch)
+
+    impact_y = origin.y + horizontal_distance * math.tan(pitch)
+
+    minimum_y = target.y + target.height * 0.05
+    maximum_y = target.y + target.height * 0.95
+
+    position.y = max(minimum_y, min(impact_y, maximum_y))
+
+    return tuple(position)

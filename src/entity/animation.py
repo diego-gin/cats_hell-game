@@ -1,11 +1,9 @@
-
-import math
 import json
-
+import math
 from pathlib import Path
 
-from settings import AnimationSettings
-from settings import EnemySettings
+from settings import ROOT_DIR
+from settings import AnimationSettings, EnemySettings
 
 
 def prepare_frame(properties, atlas_size):
@@ -41,7 +39,7 @@ def prepare_frame(properties, atlas_size):
     }
 
 
-def load_animation(path):
+def load_animation(path, directional=True):
     path = Path(path)
 
     with path.open(encoding="utf-8") as file:
@@ -53,14 +51,19 @@ def load_animation(path):
     directions = {}
 
     for name, properties in data["frames"].items():
-        parts = name.rsplit("_", 2)
+        if not directional:
+            direction = "default"
+            frame_number = int(name.rsplit("_", 1)[-1])
 
-        if parts[-1].isdigit():
-            _, direction, frame_number = parts
-            frame_number = int(frame_number)
         else:
-            direction = parts[-1]
-            frame_number = 0
+            parts = name.rsplit("_", 2)
+
+            if parts[-1].isdigit():
+                _, direction, frame_number = parts
+                frame_number = int(frame_number)
+            else:
+                direction = parts[-1]
+                frame_number = 0
 
         frame = prepare_frame(properties, atlas_size)
 
@@ -70,15 +73,16 @@ def load_animation(path):
         directions[direction][frame_number] = frame
 
     for direction, frames in directions.items():
-        directions[direction] = [
-            frames[number] for number in sorted(frames)
-        ]
+        directions[direction] = [frames[number] for number in sorted(frames)]
 
-    return {"size": atlas_size, "directions": directions,}
+    return {
+        "size": atlas_size,
+        "directions": directions,
+    }
 
 
 def load_character_settings():
-    directory = Path(__file__).resolve().parents[2]
+    directory = ROOT_DIR
     path = directory / "data" / "characters.json"
 
     with path.open(encoding="utf-8") as file:
@@ -90,7 +94,7 @@ def load_character_settings():
 
 
 def load_animation_settings():
-    directory = Path(__file__).resolve().parents[2]
+    directory = ROOT_DIR
     path = directory / "data" / "animations.json"
 
     with path.open(encoding="utf-8") as file:
@@ -98,7 +102,12 @@ def load_animation_settings():
 
 
 def get_reference_height(animation):
-    frames = animation["directions"]["S"]
+    directions = animation["directions"]
+
+    if "default" in directions:
+        frames = directions["default"]
+    else:
+        frames = directions["S"]
 
     heights = []
 
@@ -135,9 +144,7 @@ def calculate_ground_offsets(animation, scale, reference):
 
 
 def calculate_base_scale(height, reference_animation):
-    reference_height = get_reference_height(
-        reference_animation
-    )
+    reference_height = get_reference_height(reference_animation)
 
     return height / reference_height
 
@@ -147,20 +154,26 @@ def calculate_render_scale(base_scale, animation_scale, global_scale):
 
 
 def get_animation_direction(position, angle, camera_position):
-    x, y, _ = position
-    camera_x, camera_y, _ = camera_position
+    x, _, z = position
+    camera_x, _, camera_z = camera_position
 
     dx = camera_x - x
-    dy = camera_y - y
+    dz = camera_z - z
 
-    observer_angle = math.atan2(dy, dx)
+    observer_angle = math.atan2(-dx, -dz)
 
-    relative_angle = observer_angle - angle
+    relative_angle = angle - observer_angle
     relative_angle %= math.tau
 
     directions = (
-        "S", "SE", "E", "NE",
-        "N", "NW", "W", "SW",
+        "S",
+        "SE",
+        "E",
+        "NE",
+        "N",
+        "NW",
+        "W",
+        "SW",
     )
 
     sector = math.tau / len(directions)
@@ -174,20 +187,29 @@ def get_animation_direction(position, angle, camera_position):
 class Animation:
     def __init__(self, data, settings):
         self.directions = data["directions"]
+
         self.fps = settings.get("fps", AnimationSettings.FPS)
+
         self.loop = settings.get("loop", True)
+
         self.sound_frames = settings.get("sound_frames", {})
-        self.frame_count = len(self.directions["S"])
+
+        reference_direction = next(iter(self.directions))
+
+        self.frame_count = len(self.directions[reference_direction])
 
         self.reset()
 
-
     def reset(self):
         self.elapsed_time = 0.0
+
         self.frame_index = 0
+
         self.finished = False
+
         self.previous_frame = -1
 
+        self.pivot_displacement = None
 
     def get_sound_events(self, current_frame):
         events = []
@@ -206,7 +228,6 @@ class Animation:
                     events.append(effect_name)
 
         return events
-
 
     def update(self, dt):
         if self.finished:
@@ -232,6 +253,5 @@ class Animation:
 
         return events
 
-
-    def get_frame(self, direction):
+    def get_frame(self, direction="default"):
         return self.directions[direction][self.frame_index]

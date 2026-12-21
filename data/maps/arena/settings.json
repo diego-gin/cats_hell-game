@@ -1,0 +1,11 @@
+{
+    "name": "Arena",
+    "fog": {
+        "enabled": true,
+        "color": [0, 0, 0],
+        "start": 1.0,
+        "end": 8.0,
+        "intensity": 1.0,
+        "sky_affect": 0.0
+    }
+}

@@ -1,4 +1,3 @@
-
 #version 330 core
 
 uniform float opacity;
@@ -19,19 +18,12 @@ out vec4 frag_color;
 void main() {
     float distance_from_center = length(local_position);
 
-    float alpha = 1.0 - smoothstep(
-        1.0 - softness,
-        1.0,
-        distance_from_center
-    );
+    float alpha = 1.0 - smoothstep(1.0 - softness, 1.0, distance_from_center);
 
     alpha *= opacity;
 
     if (fog_enabled) {
-        float distance_to_camera = distance(
-            camera_position,
-            shadow_position
-        );
+        float distance_to_camera = distance(camera_position, shadow_position);
 
         float fog_factor = clamp(
             (distance_to_camera - fog_start) /

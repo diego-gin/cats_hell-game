@@ -1,13 +1,10 @@
-
 import pygame
 
-from pathlib import Path
-
-from settings import UISettings
+from settings import ROOT_DIR, UISettings
 
 
 def load_cursor():
-    directory = Path(__file__).resolve().parents[2]
+    directory = ROOT_DIR
     path = directory / UISettings.CURSOR_PATH
 
     if not path.is_file():
@@ -15,12 +12,8 @@ def load_cursor():
 
     image = pygame.image.load(str(path))
 
-    image = pygame.transform.scale(
-        image, UISettings.CURSOR_SIZE
-    )
+    image = pygame.transform.scale(image, UISettings.CURSOR_SIZE)
 
-    cursor = pygame.cursors.Cursor(
-        UISettings.CURSOR_HOTSPOT, image
-    )
+    cursor = pygame.cursors.Cursor(UISettings.CURSOR_HOTSPOT, image)
 
     pygame.mouse.set_cursor(cursor)

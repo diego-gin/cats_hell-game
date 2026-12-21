@@ -1,6 +1,6 @@
-
 import math
 import random
+
 import pygame
 
 from settings import EnemySettings
@@ -10,25 +10,31 @@ class Behaviour:
     def __init__(self):
         self.state = "idle"
         self.remaining_time = random.uniform(*EnemySettings.IDLE_DURATION)
-        self.direction = pygame.Vector2()
 
+        self.direction = pygame.Vector2()
 
     def set_idle(self):
         self.state = "idle"
-        self.remaining_time = random.uniform(*EnemySettings.IDLE_DURATION)
-        self.direction = pygame.Vector2()
 
+        self.remaining_time = random.uniform(*EnemySettings.IDLE_DURATION)
+
+        self.direction = pygame.Vector2()
 
     def set_wander(self):
         self.state = "wander"
+
         self.remaining_time = random.uniform(*EnemySettings.WANDER_DURATION)
 
         angle = random.uniform(0.0, math.tau)
-        self.direction = pygame.Vector2(math.cos(angle), math.sin(angle),)
-        
+
+        self.direction = pygame.Vector2(
+            -math.sin(angle),
+            -math.cos(angle),
+        )
 
     def detect_player(self, position, angle, player_position):
         offset = player_position - position
+
         distance = offset.length()
 
         if distance > EnemySettings.DETECTION_RADIUS:
@@ -37,8 +43,11 @@ class Behaviour:
         if distance == 0:
             return True
 
-        forward = pygame.Vector2(math.cos(angle), math.sin(angle),)
-        
+        forward = pygame.Vector2(
+            -math.sin(angle),
+            -math.cos(angle),
+        )
+
         direction = offset.normalize()
 
         half_fov = EnemySettings.FIELD_OF_VIEW / 2
@@ -46,22 +55,29 @@ class Behaviour:
 
         return forward.dot(direction) >= minimum_dot
 
-
     def set_chase(self, position, player_position):
         self.state = "chase"
-        self.direction = player_position - position
 
+        self.direction = player_position - position
 
     def set_attack(self):
         self.state = "attack"
+
         self.direction = pygame.Vector2()
 
-
-    def update(self, dt, position, angle, player_position, has_line_of_sight, can_attack,):
+    def update(
+        self,
+        dt,
+        position,
+        angle,
+        player_position,
+        has_line_of_sight,
+        can_attack,
+    ):
         if self.state in ("chase", "attack"):
             distance = position.distance_to(player_position)
 
-            if distance > EnemySettings.DETECTION_RADIUS:
+            if distance > EnemySettings.CHASE_RADIUS:
                 self.set_idle()
 
             elif can_attack():
