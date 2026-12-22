@@ -4,9 +4,9 @@ import pygame
 
 def create_texture(context, image):
     size = image.get_size()
-    data = pygame.image.tobytes(image, "RGB", True)
+    data = pygame.image.tobytes(image, "RGBA", True)
 
-    texture = context.texture(size, 3, data, alignment=1)
+    texture = context.texture(size, 4, data, alignment=1)
 
     texture.build_mipmaps()
 
@@ -28,12 +28,12 @@ def load_texture(context, path):
 
 
 def load_embedded_texture(context, image):
-    image = image.convert("RGB")
+    image = image.convert("RGBA")
 
     surface = pygame.image.frombytes(
         image.tobytes(),
         image.size,
-        "RGB",
+        "RGBA",
     )
 
     return create_texture(context, surface)

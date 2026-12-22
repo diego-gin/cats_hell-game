@@ -30,12 +30,42 @@ class OcclusionCulling:
         )
 
         indices = [
-            0, 2, 1, 0, 3, 2,
-            4, 5, 6, 4, 6, 7,
-            0, 4, 7, 0, 7, 3,
-            1, 2, 6, 1, 6, 5,
-            0, 1, 5, 0, 5, 4,
-            3, 7, 6, 3, 6, 2,
+            0,
+            2,
+            1,
+            0,
+            3,
+            2,
+            4,
+            5,
+            6,
+            4,
+            6,
+            7,
+            0,
+            4,
+            7,
+            0,
+            7,
+            3,
+            1,
+            2,
+            6,
+            1,
+            6,
+            5,
+            0,
+            1,
+            5,
+            0,
+            5,
+            4,
+            3,
+            7,
+            6,
+            3,
+            6,
+            2,
         ]
 
         vertices = corners[indices]
@@ -136,12 +166,19 @@ class OcclusionCulling:
 
         framebuffer.depth_mask = False
 
+        cull_mode = mesh["cull_mode"]
+
+        self.context.disable(moderngl.CULL_FACE)
+
         try:
             with query:
                 self.vertex_array.render(moderngl.TRIANGLES)
         finally:
             framebuffer.color_mask = color_mask
             framebuffer.depth_mask = depth_mask
+
+            if cull_mode != 2:
+                self.context.enable(moderngl.CULL_FACE)
 
         self.query_count += 1
 

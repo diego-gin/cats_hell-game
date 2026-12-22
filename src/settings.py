@@ -25,7 +25,7 @@ class DisplaySettings:
     VIEWMODEL_RESOLUTION = (640, 360)
     SPRITE_RESOLUTION = (1280, 720)
     UI_RESOLUTION = (1280, 720)
-    HUD_RESOLUTION = (960, 540)
+    HUD_RESOLUTION = (1280, 720) #(960, 540)
 
 
 class DebugSettings:

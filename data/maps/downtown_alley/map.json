@@ -74,6 +74,7 @@
 				"mesh_000000_surface_0": {
 					"alpha_scissor_threshold": 0.5,
 					"cull_mode": 0,
+					"object_transparency": 0.0,
 					"transparency": 0
 				}
 			},
@@ -126,6 +127,60 @@
 				"mesh_000001_surface_0": {
 					"alpha_scissor_threshold": 0.5,
 					"cull_mode": 0,
+					"object_transparency": 0.0,
+					"transparency": 0
+				}
+			},
+			"type": "floor"
+		},
+		{
+			"basis": [
+				[
+					1.0,
+					0.0,
+					0.0
+				],
+				[
+					0.0,
+					1.0,
+					0.0
+				],
+				[
+					0.0,
+					0.0,
+					1.0
+				]
+			],
+			"forward": [
+				0.0,
+				0.0,
+				-1.0
+			],
+			"id": "Geometry/Floors/MeshInstance3D3",
+			"mesh_nodes": [
+				"mesh_000002_surface_0"
+			],
+			"position": [
+				-16.0,
+				0.0,
+				0.5
+			],
+			"rotation_degrees": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"solid": true,
+			"surfaces": {
+				"mesh_000002_surface_0": {
+					"alpha_scissor_threshold": 0.5,
+					"cull_mode": 0,
+					"object_transparency": 0.0,
 					"transparency": 0
 				}
 			},
@@ -156,7 +211,7 @@
 			],
 			"id": "Geometry/Walls/MeshInstance3D",
 			"mesh_nodes": [
-				"mesh_000002_surface_0"
+				"mesh_000003_surface_0"
 			],
 			"position": [
 				0.0,
@@ -175,9 +230,10 @@
 			],
 			"solid": true,
 			"surfaces": {
-				"mesh_000002_surface_0": {
+				"mesh_000003_surface_0": {
 					"alpha_scissor_threshold": 0.5,
 					"cull_mode": 0,
+					"object_transparency": 0.0,
 					"transparency": 0
 				}
 			},
@@ -208,7 +264,7 @@
 			],
 			"id": "Geometry/Walls/MeshInstance3D2",
 			"mesh_nodes": [
-				"mesh_000003_surface_0"
+				"mesh_000004_surface_0"
 			],
 			"position": [
 				-3.5,
@@ -227,9 +283,10 @@
 			],
 			"solid": true,
 			"surfaces": {
-				"mesh_000003_surface_0": {
+				"mesh_000004_surface_0": {
 					"alpha_scissor_threshold": 0.5,
 					"cull_mode": 0,
+					"object_transparency": 0.0,
 					"transparency": 0
 				}
 			},
@@ -260,7 +317,7 @@
 			],
 			"id": "Geometry/Walls/MeshInstance3D3",
 			"mesh_nodes": [
-				"mesh_000004_surface_0"
+				"mesh_000005_surface_0"
 			],
 			"position": [
 				1.89999997615814,
@@ -279,9 +336,10 @@
 			],
 			"solid": true,
 			"surfaces": {
-				"mesh_000004_surface_0": {
+				"mesh_000005_surface_0": {
 					"alpha_scissor_threshold": 0.5,
 					"cull_mode": 0,
+					"object_transparency": 0.0,
 					"transparency": 0
 				}
 			},
@@ -312,7 +370,7 @@
 			],
 			"id": "Geometry/Walls/MeshInstance3D4",
 			"mesh_nodes": [
-				"mesh_000005_surface_0"
+				"mesh_000006_surface_0"
 			],
 			"position": [
 				-1.90000021457672,
@@ -331,9 +389,10 @@
 			],
 			"solid": true,
 			"surfaces": {
-				"mesh_000005_surface_0": {
+				"mesh_000006_surface_0": {
 					"alpha_scissor_threshold": 0.5,
 					"cull_mode": 0,
+					"object_transparency": 0.0,
 					"transparency": 0
 				}
 			},
@@ -364,7 +423,7 @@
 			],
 			"id": "Geometry/Walls/MeshInstance3D5",
 			"mesh_nodes": [
-				"mesh_000006_surface_0"
+				"mesh_000007_surface_0"
 			],
 			"position": [
 				-5.40000057220459,
@@ -383,9 +442,10 @@
 			],
 			"solid": true,
 			"surfaces": {
-				"mesh_000006_surface_0": {
+				"mesh_000007_surface_0": {
 					"alpha_scissor_threshold": 0.5,
 					"cull_mode": 0,
+					"object_transparency": 0.0,
 					"transparency": 0
 				}
 			},
@@ -416,7 +476,7 @@
 			],
 			"id": "Geometry/Props/dumpster_empty_lid_open2/dumpster_empty_lid_open",
 			"mesh_nodes": [
-				"mesh_000007_surface_0"
+				"mesh_000008_surface_0"
 			],
 			"position": [
 				1.30624401569366,
@@ -435,72 +495,74 @@
 			],
 			"solid": true,
 			"surfaces": {
-				"mesh_000007_surface_0": {
+				"mesh_000008_surface_0": {
 					"alpha_scissor_threshold": 0.5,
 					"cull_mode": 2,
+					"object_transparency": 0.0,
 					"transparency": 0
 				}
 			},
 			"type": "block"
 		},
 		{
+			"attenuation": 0.100000001490116,
 			"basis": [
 				[
-					0.800000011920929,
+					1.0,
 					0.0,
 					0.0
 				],
 				[
 					0.0,
-					0.800000011920929,
-					0.0
+					-0.0000000437113882867379,
+					-1.0
 				],
 				[
 					0.0,
-					0.0,
-					0.800000011920929
+					1.0,
+					-0.0000000437113882867379
 				]
 			],
+			"color": [
+				240,
+				194,
+				78
+			],
+			"enabled": true,
+			"energy": 1.0,
 			"forward": [
 				0.0,
-				0.0,
-				-1.0
+				-1.0,
+				0.0000000437113882867379
 			],
-			"id": "Geometry/Props/BrickBuilding/BrickBuildingFront",
-			"mesh_nodes": [
-				"mesh_000008_surface_0"
-			],
+			"id": "Geometry/Props/street-light/street_light_spot",
+			"light_type": "spot",
 			"position": [
-				-5.19999980926514,
-				2.0,
-				0.0
-			],
-			"rotation_degrees": [
 				0.0,
+				2.45265173912048,
+				-1.04601383209229
+			],
+			"range": 4.5,
+			"rotation_degrees": [
+				-90.0,
 				0.0,
 				0.0
 			],
 			"scale": [
-				0.800000011920929,
-				0.800000011920929,
-				0.800000011920929
+				1.0,
+				1.0,
+				1.0
 			],
-			"solid": true,
-			"surfaces": {
-				"mesh_000008_surface_0": {
-					"alpha_scissor_threshold": 0.5,
-					"cull_mode": 2,
-					"transparency": 0
-				}
-			},
-			"type": "block"
+			"spot_angle": 35.0,
+			"spot_attenuation": 1.0,
+			"type": "light"
 		},
 		{
 			"basis": [
 				[
-					0.866025388240814,
+					1.0,
 					0.0,
-					-0.500000059604645
+					0.0
 				],
 				[
 					0.0,
@@ -508,15 +570,318 @@
 					0.0
 				],
 				[
-					0.500000059604645,
 					0.0,
-					0.866025388240814
+					0.0,
+					1.0
 				]
 			],
 			"forward": [
-				-0.500000059604645,
 				0.0,
-				-0.866025388240814
+				0.0,
+				-1.0
+			],
+			"id": "Geometry/Props/street-light/street-light_body",
+			"mesh_nodes": [
+				"mesh_000009_surface_0"
+			],
+			"position": [
+				0.000000476837158203125,
+				0.0,
+				-1.57214379310608
+			],
+			"rotation_degrees": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"solid": true,
+			"surfaces": {
+				"mesh_000009_surface_0": {
+					"alpha_scissor_threshold": 0.5,
+					"cull_mode": 2,
+					"object_transparency": 0.0,
+					"transparency": 0
+				}
+			},
+			"type": "block"
+		},
+		{
+			"basis": [
+				[
+					1.0,
+					0.0,
+					0.0
+				],
+				[
+					0.0,
+					1.0,
+					0.0
+				],
+				[
+					0.0,
+					0.0,
+					1.0
+				]
+			],
+			"forward": [
+				0.0,
+				0.0,
+				-1.0
+			],
+			"id": "Geometry/Props/street-light/street-light_led_panel",
+			"mesh_nodes": [
+				"mesh_000010_surface_0"
+			],
+			"position": [
+				0.000000476837158203125,
+				0.0,
+				-1.57214379310608
+			],
+			"rotation_degrees": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"solid": true,
+			"surfaces": {
+				"mesh_000010_surface_0": {
+					"alpha_scissor_threshold": 0.5,
+					"cull_mode": 2,
+					"object_transparency": 0.0,
+					"transparency": 0
+				}
+			},
+			"type": "block"
+		},
+		{
+			"basis": [
+				[
+					1.0,
+					0.0,
+					0.0
+				],
+				[
+					0.0,
+					1.0,
+					0.0
+				],
+				[
+					0.0,
+					0.0,
+					1.0
+				]
+			],
+			"forward": [
+				0.0,
+				0.0,
+				-1.0
+			],
+			"id": "Geometry/Props/Building_02/Building_022",
+			"mesh_nodes": [
+				"mesh_000011_surface_0",
+				"mesh_000011_surface_1",
+				"mesh_000011_surface_2",
+				"mesh_000011_surface_3",
+				"mesh_000011_surface_4",
+				"mesh_000011_surface_5",
+				"mesh_000011_surface_6",
+				"mesh_000011_surface_7",
+				"mesh_000011_surface_8"
+			],
+			"position": [
+				-16.3747386932373,
+				4.09071493148804,
+				-5.17404079437256
+			],
+			"rotation_degrees": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"solid": true,
+			"surfaces": {
+				"mesh_000011_surface_0": {
+					"alpha_scissor_threshold": 0.5,
+					"cull_mode": 2,
+					"object_transparency": 0.0,
+					"transparency": 0
+				},
+				"mesh_000011_surface_1": {
+					"alpha_scissor_threshold": 0.5,
+					"cull_mode": 2,
+					"object_transparency": 0.0,
+					"transparency": 0
+				},
+				"mesh_000011_surface_2": {
+					"alpha_scissor_threshold": 0.5,
+					"cull_mode": 2,
+					"object_transparency": 0.0,
+					"transparency": 0
+				},
+				"mesh_000011_surface_3": {
+					"alpha_scissor_threshold": 0.5,
+					"cull_mode": 2,
+					"object_transparency": 0.0,
+					"transparency": 0
+				},
+				"mesh_000011_surface_4": {
+					"alpha_scissor_threshold": 0.5,
+					"cull_mode": 2,
+					"object_transparency": 0.0,
+					"transparency": 0
+				},
+				"mesh_000011_surface_5": {
+					"alpha_scissor_threshold": 0.5,
+					"cull_mode": 2,
+					"object_transparency": 0.0,
+					"transparency": 0
+				},
+				"mesh_000011_surface_6": {
+					"alpha_scissor_threshold": 0.5,
+					"cull_mode": 2,
+					"object_transparency": 0.0,
+					"transparency": 0
+				},
+				"mesh_000011_surface_7": {
+					"alpha_scissor_threshold": 0.5,
+					"cull_mode": 2,
+					"object_transparency": 0.0,
+					"transparency": 0
+				},
+				"mesh_000011_surface_8": {
+					"alpha_scissor_threshold": 0.5,
+					"cull_mode": 2,
+					"object_transparency": 0.0,
+					"transparency": 0
+				}
+			},
+			"type": "block"
+		},
+		{
+			"basis": [
+				[
+					-1.0,
+					0.0,
+					0.0000000874227765734759
+				],
+				[
+					0.0,
+					1.0,
+					0.0
+				],
+				[
+					-0.0000000874227765734759,
+					0.0,
+					-1.0
+				]
+			],
+			"forward": [
+				0.0000000874227765734759,
+				0.0,
+				1.0
+			],
+			"id": "Geometry/Props/Building_08/Building_082",
+			"mesh_nodes": [
+				"mesh_000020_surface_0",
+				"mesh_000020_surface_1",
+				"mesh_000020_surface_2",
+				"mesh_000020_surface_3",
+				"mesh_000020_surface_4",
+				"mesh_000020_surface_5"
+			],
+			"position": [
+				-14.0989513397217,
+				1.7927542924881,
+				4.86490154266357
+			],
+			"rotation_degrees": [
+				0.0,
+				-179.999984741211,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"solid": true,
+			"surfaces": {
+				"mesh_000020_surface_0": {
+					"alpha_scissor_threshold": 0.5,
+					"cull_mode": 2,
+					"object_transparency": 0.0,
+					"transparency": 0
+				},
+				"mesh_000020_surface_1": {
+					"alpha_scissor_threshold": 0.5,
+					"cull_mode": 2,
+					"object_transparency": 0.0,
+					"transparency": 0
+				},
+				"mesh_000020_surface_2": {
+					"alpha_scissor_threshold": 0.5,
+					"cull_mode": 2,
+					"object_transparency": 0.0,
+					"transparency": 0
+				},
+				"mesh_000020_surface_3": {
+					"alpha_scissor_threshold": 0.5,
+					"cull_mode": 2,
+					"object_transparency": 0.0,
+					"transparency": 0
+				},
+				"mesh_000020_surface_4": {
+					"alpha_scissor_threshold": 0.5,
+					"cull_mode": 2,
+					"object_transparency": 0.0,
+					"transparency": 0
+				},
+				"mesh_000020_surface_5": {
+					"alpha_scissor_threshold": 0.5,
+					"cull_mode": 2,
+					"object_transparency": 0.0,
+					"transparency": 0
+				}
+			},
+			"type": "block"
+		},
+		{
+			"basis": [
+				[
+					1.00000011920929,
+					0.0,
+					0.000000162920684942947
+				],
+				[
+					0.0,
+					1.0,
+					0.0
+				],
+				[
+					-0.000000162920684942947,
+					0.0,
+					1.00000011920929
+				]
+			],
+			"forward": [
+				0.000000162920670732092,
+				0.0,
+				-1.0
 			],
 			"id": "Entities/player_spawn",
 			"position": [
@@ -526,13 +891,13 @@
 			],
 			"rotation_degrees": [
 				0.0,
-				30.0000019073486,
+				-0.00000933466617425438,
 				0.0
 			],
 			"scale": [
+				1.00000011920929,
 				1.0,
-				1.0,
-				1.0
+				1.00000011920929
 			],
 			"type": "player_spawn"
 		},
@@ -1046,112 +1411,6 @@
 				1.0
 			],
 			"shadow_enabled": false,
-			"type": "light"
-		},
-		{
-			"attenuation": 1.0,
-			"basis": [
-				[
-					1.0,
-					0.0,
-					0.0
-				],
-				[
-					0.0,
-					-0.0000000437113882867379,
-					-1.0
-				],
-				[
-					0.0,
-					1.0,
-					-0.0000000437113882867379
-				]
-			],
-			"color": [
-				240,
-				194,
-				78
-			],
-			"enabled": true,
-			"energy": 1.0,
-			"forward": [
-				0.0,
-				-1.0,
-				0.0000000437113882867379
-			],
-			"id": "Lightning/SpotLight3D",
-			"light_type": "spot",
-			"position": [
-				0.0,
-				1.70000004768372,
-				-1.39999997615814
-			],
-			"range": 3.0,
-			"rotation_degrees": [
-				-90.0,
-				0.0,
-				0.0
-			],
-			"scale": [
-				1.0,
-				1.0,
-				1.0
-			],
-			"spot_angle": 35.0,
-			"spot_attenuation": 1.0,
-			"type": "light"
-		},
-		{
-			"attenuation": 1.0,
-			"basis": [
-				[
-					1.0,
-					0.0,
-					0.0
-				],
-				[
-					0.0,
-					-0.0000000437113882867379,
-					-1.0
-				],
-				[
-					0.0,
-					1.0,
-					-0.0000000437113882867379
-				]
-			],
-			"color": [
-				240,
-				194,
-				78
-			],
-			"enabled": true,
-			"energy": 1.0,
-			"forward": [
-				0.0,
-				-1.0,
-				0.0000000437113882867379
-			],
-			"id": "Lightning/SpotLight3D2",
-			"light_type": "spot",
-			"position": [
-				-4.19999980926514,
-				1.70000004768372,
-				1.10000002384186
-			],
-			"range": 3.0,
-			"rotation_degrees": [
-				-90.0,
-				0.0,
-				0.0
-			],
-			"scale": [
-				1.0,
-				1.0,
-				1.0
-			],
-			"spot_angle": 35.0,
-			"spot_attenuation": 1.0,
 			"type": "light"
 		}
 	],

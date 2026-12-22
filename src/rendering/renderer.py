@@ -128,6 +128,10 @@ class Renderer:
         self.textures = {}
 
         self.program["surface_texture"].value = 0
+        self.program["emission_texture"].value = 3
+        self.program["normal_texture"].value = 4
+        self.program["metallic_roughness_texture"].value = 5
+        self.program["occlusion_texture"].value = 6
 
         self.initialize_sprites()
 
@@ -707,7 +711,7 @@ class Renderer:
         if image is None:
             return None
 
-        image = image.convert("RGB")
+        image = image.convert("RGBA")
         image_data = image.tobytes()
 
         image_hash = hashlib.sha256(image_data).hexdigest()
@@ -746,20 +750,61 @@ class Renderer:
                 material = mesh["material"]
 
                 texture = self.get_world_texture(material.get("texture"))
-
                 color = tuple(value / 255 for value in material["albedo_color"])
 
-                triplanar = material.get("triplanar", False)
-                triplanar_scale = material.get("triplanar_scale", 1.0)
+                alpha = material["alpha"]
+                opacity = 1.0 - material["object_transparency"]
+                transparency = material["transparency"]
+                threshold = material["alpha_scissor_threshold"]
+                cull_mode = material["cull_mode"]
+
+                emission_color = tuple(material["emission_color"])
+                emission_strength = material["emission_strength"]
+                emission_texture = self.get_world_texture(material["emission_texture"])
+
+                normal_texture = self.get_world_texture(material["normal_texture"])
+                normal_scale = material["normal_scale"]
+
+                metallic = material["metallic"]
+                roughness = material["roughness"]
+                metallic_roughness_texture = self.get_world_texture(
+                    material["metallic_roughness_texture"]
+                )
+                occlusion_texture = self.get_world_texture(
+                    material["occlusion_texture"]
+                )
+                occlusion_strength = material["occlusion_strength"]
+
+                blended = transparency in (1, 3, 4) or opacity < 1.0
+
+                if transparency in (3, 4):
+                    transparency = 1
 
                 cell = self.get_batch_cell(mesh["bounds"])
+
+                if blended:
+                    cell = id(mesh)
 
                 key = (
                     cell,
                     texture,
                     color,
-                    triplanar,
-                    triplanar_scale,
+                    alpha,
+                    opacity,
+                    transparency,
+                    threshold,
+                    cull_mode,
+                    blended,
+                    emission_color,
+                    emission_strength,
+                    emission_texture,
+                    normal_texture,
+                    normal_scale,
+                    metallic,
+                    roughness,
+                    metallic_roughness_texture,
+                    occlusion_texture,
+                    occlusion_strength,
                 )
 
                 if key not in batches:
@@ -773,12 +818,31 @@ class Renderer:
         batches = self.prepare_world_batches(objects)
 
         for key, meshes in batches.items():
-            _, texture, color, triplanar, triplanar_scale = key
+            (
+                _,
+                texture,
+                color,
+                alpha,
+                opacity,
+                transparency,
+                threshold,
+                cull_mode,
+                blended,
+                emission_color,
+                emission_strength,
+                emission_texture,
+                normal_texture,
+                normal_scale,
+                metallic,
+                roughness,
+                metallic_roughness_texture,
+                occlusion_texture,
+                occlusion_strength,
+            ) = key
 
             vertices = np.concatenate([vertices for vertices, _ in meshes])
 
             minimum = np.min([bounds[0] for _, bounds in meshes], axis=0)
-
             maximum = np.max([bounds[1] for _, bounds in meshes], axis=0)
 
             vertex_array, vertex_buffer = self.create_geometry(vertices)
@@ -789,18 +853,33 @@ class Renderer:
                     "vertex_buffer": vertex_buffer,
                     "texture": texture,
                     "color": color,
-                    "triplanar": triplanar,
-                    "triplanar_scale": triplanar_scale,
+                    "alpha": alpha,
+                    "opacity": opacity,
+                    "transparency": transparency,
+                    "threshold": threshold,
+                    "cull_mode": cull_mode,
+                    "blended": blended,
+                    "emission_color": emission_color,
+                    "emission_strength": emission_strength,
+                    "emission_texture": emission_texture,
+                    "normal_texture": normal_texture,
+                    "normal_scale": normal_scale,
+                    "metallic": metallic,
+                    "roughness": roughness,
+                    "metallic_roughness_texture": metallic_roughness_texture,
+                    "occlusion_texture": occlusion_texture,
+                    "occlusion_strength": occlusion_strength,
                     "bounds": (minimum, maximum),
                     "center": tuple((minimum + maximum) * 0.5),
                     "lights": self.lighting.select_local((minimum, maximum)),
                 }
             )
 
-        original_count = sum(len(meshes) for meshes in batches.values())
+        if cfg.DebugSettings.ENABLED:
+            original_count = sum(len(meshes) for meshes in batches.values())
 
-        print("Original meshes:", original_count)
-        print("World batches:", len(self.world_meshes))
+            print("Original meshes:", original_count)
+            print("World batches:", len(self.world_meshes))
 
     def load_world(self, objects, fog, sky, lighting, lights, light_beams):
         for mesh in self.world_meshes:
@@ -875,26 +954,68 @@ class Renderer:
 
         return meshes
 
-    def render_geometry(self, camera_position):
+    def configure_culling(self, cull_mode):
+        if cull_mode == 2:
+            self.context.disable(moderngl.CULL_FACE)
+            return
+
+        self.context.enable(moderngl.CULL_FACE)
+        self.context.front_face = "ccw"
+
+        self.context.cull_face = "back" if cull_mode == 0 else "front"
+
+    def render_geometry(self, meshes, blended=False):
         current_material = None
         current_texture = None
+        current_emission_texture = None
+        current_normal_texture = None
+        current_metallic_roughness_texture = None
+        current_occlusion_texture = None
+        current_culling = None
 
-        for mesh in self.get_visible_meshes(camera_position):
-
+        for mesh in meshes:
             texture = mesh["texture"]
+            emission_texture = mesh["emission_texture"]
+            normal_texture = mesh["normal_texture"]
+            metallic_roughness_texture = mesh["metallic_roughness_texture"]
+            occlusion_texture = mesh["occlusion_texture"]
 
             material = (
                 tuple(mesh["color"]),
                 texture is not None,
-                mesh["triplanar"],
-                mesh["triplanar_scale"],
+                mesh["alpha"],
+                mesh["opacity"],
+                mesh["transparency"],
+                mesh["threshold"],
+                mesh["emission_color"],
+                mesh["emission_strength"],
+                emission_texture is not None,
+                normal_texture is not None,
+                mesh["normal_scale"],
+                mesh["metallic"],
+                mesh["roughness"],
+                metallic_roughness_texture is not None,
+                occlusion_texture is not None,
+                mesh["occlusion_strength"],
             )
 
             if material != current_material:
                 self.program["albedo_color"].value = material[0]
                 self.program["has_texture"].value = material[1]
-                self.program["triplanar"].value = material[2]
-                self.program["triplanar_scale"].value = material[3]
+                self.program["albedo_alpha"].value = material[2]
+                self.program["object_opacity"].value = material[3]
+                self.program["transparency"].value = material[4]
+                self.program["alpha_scissor_threshold"].value = material[5]
+                self.program["emission_color"].value = material[6]
+                self.program["emission_strength"].value = material[7]
+                self.program["has_emission_texture"].value = material[8]
+                self.program["has_normal_texture"].value = material[9]
+                self.program["normal_scale"].value = material[10]
+                self.program["metallic"].value = material[11]
+                self.program["roughness"].value = material[12]
+                self.program["has_metallic_roughness_texture"].value = material[13]
+                self.program["has_occlusion_texture"].value = material[14]
+                self.program["occlusion_strength"].value = material[15]
 
                 current_material = material
 
@@ -902,18 +1023,77 @@ class Renderer:
                 texture.use(location=0)
                 current_texture = texture
 
+            if (
+                emission_texture is not None
+                and emission_texture is not current_emission_texture
+            ):
+                emission_texture.use(location=3)
+                current_emission_texture = emission_texture
+
+            if (
+                normal_texture is not None
+                and normal_texture is not current_normal_texture
+            ):
+                normal_texture.use(location=4)
+                current_normal_texture = normal_texture
+
+            if (
+                metallic_roughness_texture is not None
+                and metallic_roughness_texture is not current_metallic_roughness_texture
+            ):
+                metallic_roughness_texture.use(location=5)
+                current_metallic_roughness_texture = metallic_roughness_texture
+
+            if (
+                occlusion_texture is not None
+                and occlusion_texture is not current_occlusion_texture
+            ):
+                occlusion_texture.use(location=6)
+                current_occlusion_texture = occlusion_texture
+
+            cull_mode = mesh["cull_mode"]
+
+            if cull_mode != current_culling:
+                self.configure_culling(cull_mode)
+                current_culling = cull_mode
+
             self.lighting.configure_local(
                 self.program,
                 mesh["lights"],
             )
 
-            if self.occlusion is not None:
+            if self.occlusion is not None and not blended:
                 self.occlusion.render(
                     mesh,
                     self.display.framebuffer,
                 )
             else:
                 mesh["vertex_array"].render(moderngl.TRIANGLES)
+
+        self.context.disable(moderngl.CULL_FACE)
+
+    def render_transparent_geometry(self, meshes, view):
+        if not meshes:
+            return
+
+        def view_depth(mesh):
+            return -np.dot(view[2, :3], mesh["center"])
+
+        meshes.sort(key=view_depth, reverse=True)
+
+        self.context.enable(moderngl.BLEND)
+
+        self.context.blend_func = (
+            moderngl.SRC_ALPHA,
+            moderngl.ONE_MINUS_SRC_ALPHA,
+        )
+
+        self.display.framebuffer.depth_mask = False
+
+        self.render_geometry(meshes, blended=True)
+
+        self.display.framebuffer.depth_mask = True
+        self.context.disable(moderngl.BLEND)
 
     def update_projection(self, aim_progress):
         multiplier = 1.0 - (1.0 - cfg.ADSSettings.FOV_MULTIPLIER) * aim_progress
@@ -1005,7 +1185,13 @@ class Renderer:
                 camera_position,
             )
 
-        self.render_geometry(camera_position)
+        visible_meshes = self.get_visible_meshes(camera_position)
+
+        opaque_meshes = [mesh for mesh in visible_meshes if not mesh["blended"]]
+
+        transparent_meshes = [mesh for mesh in visible_meshes if mesh["blended"]]
+
+        self.render_geometry(opaque_meshes)
 
         self.blood.render(
             self.display.framebuffer,
@@ -1037,6 +1223,8 @@ class Renderer:
             camera_position,
             self.frustum,
         )
+
+        self.render_transparent_geometry(transparent_meshes, view)
 
         self.display.begin_sprites()
         self.display.depth_buffer.use(location=1)
