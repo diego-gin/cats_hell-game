@@ -8,6 +8,8 @@ import numpy as np
 from settings import ROOT_DIR
 import settings as cfg
 
+from debug.settings import DebugSettings
+
 from effects.blood import Blood
 
 from entity import resources as res
@@ -109,6 +111,12 @@ class Renderer:
         self.current_fov = cfg.RenderSettings.FOV
 
         self.world_meshes = []
+        
+        self.collider_debug = None
+        if DebugSettings.ENABLED:
+            from debug.collider_debug import ColliderDebug
+
+            self.collider_debug = ColliderDebug(self.context)
 
         self.frustum = Frustum()
 
@@ -875,11 +883,10 @@ class Renderer:
                 }
             )
 
-        if cfg.DebugSettings.ENABLED:
-            original_count = sum(len(meshes) for meshes in batches.values())
+        if self.collider_debug is not None:
+            from debug.diagnostics import report_world_batches
 
-            print("Original meshes:", original_count)
-            print("World batches:", len(self.world_meshes))
+            report_world_batches(batches, self.world_meshes)
 
     def load_world(self, objects, fog, sky, lighting, lights, light_beams):
         for mesh in self.world_meshes:
@@ -1226,7 +1233,15 @@ class Renderer:
 
         self.render_transparent_geometry(transparent_meshes, view)
 
+        if self.collider_debug is not None:
+            self.collider_debug.render(
+                self.projection,
+                view,
+                self.display.framebuffer,
+            )
+
         self.display.begin_sprites()
+        
         self.display.depth_buffer.use(location=1)
 
         self.sprite_program["projection"].write(self.projection.T.tobytes())

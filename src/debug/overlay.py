@@ -1,6 +1,6 @@
 import pygame
 
-from settings import DebugSettings
+from .settings import DebugSettings
 
 
 class DebugOverlay:
@@ -35,7 +35,7 @@ class DebugOverlay:
         padding = DebugSettings.PADDING
         spacing = DebugSettings.LINE_SPACING
 
-        title = self.font.render("TEST ARENA", True, DebugSettings.TITLE_COLOR)
+        title = self.font.render("DEBUG CONTROLS", True, DebugSettings.TITLE_COLOR)
 
         lines = [title]
 
@@ -82,11 +82,19 @@ class DebugOverlay:
         canvas.blit(text, (x, y))
 
     def update_performance(
-        self, frame_time, update_time, render_time, enemies, particles
+        self,
+        frame_time,
+        update_time,
+        render_time,
+        enemies,
+        particles,
+        timings,
     ):
         self.performance_elapsed += frame_time
 
-        self.performance_samples.append((frame_time, update_time, render_time))
+        self.performance_samples.append(
+            (frame_time, update_time, render_time, timings.copy())
+        )
 
         if self.performance_elapsed < DebugSettings.PERFORMANCE_INTERVAL:
             return
@@ -98,14 +106,31 @@ class DebugOverlay:
         update = sum(sample[1] for sample in samples) / count
         render = sum(sample[2] for sample in samples) / count
 
-        lines = (
+        lines = [
             "PERFORMANCE",
             f"FPS: {1.0 / max(frame, 0.000001):.1f}",
             f"Frame: {frame * 1000:.2f} ms",
             f"Update: {update * 1000:.2f} ms",
-            f"Render CPU: {render * 1000:.2f} ms",
-            f"Enemies: {enemies}",
-            f"Particles: {particles}",
+        ]
+
+        measured_time = 0.0
+
+        for name in timings:
+            elapsed = sum(sample[3].get(name, 0.0) for sample in samples) / count
+
+            measured_time += elapsed
+
+            lines.append(f"  {name}: {elapsed * 1000:.2f} ms")
+
+        other = max(0.0, update - measured_time)
+
+        lines.extend(
+            [
+                f"  Other: {other * 1000:.2f} ms",
+                f"Render CPU: {render * 1000:.2f} ms",
+                f"Enemies: {enemies}",
+                f"Particles: {particles}",
+            ]
         )
 
         self.performance_panel = self.create_performance_panel(lines)

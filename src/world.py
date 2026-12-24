@@ -1,7 +1,7 @@
-import collision
-
 from settings import PhysicsSettings
 from spatial_grid import SpatialGrid
+
+import geometry as collision
 
 
 class World:
@@ -71,13 +71,13 @@ class World:
                 max(0, min(255, round(channel * luminosity))) for channel in light_color
             )
 
-            self.fog = {
-                "enabled": fog.get("enabled", False),
-                "color": tuple(fog_color),
-                "start": fog.get("start", 1.0),
-                "end": fog.get("end", 16.0),
-                "intensity": fog.get("intensity", 0.8),
-            }
+        self.fog = {
+            "enabled": fog.get("enabled", False),
+            "color": tuple(fog_color),
+            "start": fog.get("start", 1.0),
+            "end": fog.get("end", 16.0),
+            "intensity": fog.get("intensity", 0.8),
+        }
 
     def get_entity_bounds(self, entity):
         x, z = entity.position
@@ -159,7 +159,7 @@ class World:
 
         return None
 
-    def get_support_height(self, position, radius, y):
+    def get_support_height(self, position, radius, y, include_steep=False):
         meshes = self.collision_grid.query_circle(position, radius)
 
         return collision.get_geometry_support_height(
@@ -167,6 +167,7 @@ class World:
             radius,
             y,
             meshes,
+            include_steep=include_steep,
         )
 
     def get_ceiling_height(self, position, radius, minimum_height, maximum_height):

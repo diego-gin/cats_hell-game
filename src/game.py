@@ -1,4 +1,3 @@
-from time import perf_counter
 import pygame
 
 import settings as cfg
@@ -7,6 +6,8 @@ from audio.manager import AudioManager
 
 from cinematics.death_scene import DeathScene
 from cinematics.win_scene import WinScene
+
+from debug.settings import DebugSettings
 
 from entity import combat
 
@@ -24,7 +25,6 @@ from rendering.renderer import Renderer
 from rendering.viewmodel import Viewmodel
 
 from ui.cursor import load_cursor
-from ui.debug_overlay import DebugOverlay
 from ui.hud.effects import HUDEffects
 from ui.hud.hud import HUD
 from ui.loading_screen import LoadingScreen
@@ -107,10 +107,11 @@ class Game:
 
         self.debug_mode = False
 
-        self.debug_overlay = DebugOverlay()
+        self.debug = None
+        if DebugSettings.ENABLED:
+            from debug.controller import DebugController
 
-        self.performance_visible = False
-        self.debug_overlay_visible = False
+            self.debug = DebugController()
 
         self.renderer = Renderer()
 
@@ -148,7 +149,12 @@ class Game:
             self.hud = HUD()
             self.hud_effects = HUDEffects()
 
-        self.world = World(map_data)
+        if self.debug is not None:
+            from debug.diagnostics import load_world_timed
+
+            self.world = load_world_timed(World, map_data)
+        else:
+            self.world = World(map_data)
 
         self.renderer.load_world(
             self.world.objects,
@@ -158,6 +164,9 @@ class Game:
             self.world.lights,
             self.world.light_beams,
         )
+
+        if self.renderer.collider_debug is not None:
+            self.renderer.collider_debug.load(self.world.collision_meshes)
 
         self.initialize_session()
 
@@ -200,7 +209,8 @@ class Game:
         self.initialize_enemies()
         self.initialize_items()
 
-        self.selected_enemy = None
+        if self.debug is not None:
+            self.debug.selected_enemy = None
 
         self.world.set_entities([self.player, *self.enemies])
 
@@ -282,16 +292,17 @@ class Game:
         )
 
     def start_game(self, debug_mode=False):
+        if debug_mode and self.debug is None:
+            return
+
         if debug_mode:
-            map_id = cfg.DebugSettings.MAP
+            map_id = DebugSettings.MAP
 
-            if self.debug_overlay is None:
-                self.debug_overlay = DebugOverlay()
-
-            self.debug_overlay_visible = True
+            self.debug.overlay_visible = True
         else:
             map_id = self.maps[0]
-            self.debug_overlay_visible = False
+            if self.debug is not None:
+                self.debug.overlay_visible = False
 
         if (
             self.world is None
@@ -305,9 +316,10 @@ class Game:
 
     def start_loading(self, map_id, debug_mode=False):
         self.map_id = map_id
-        self.debug_mode = debug_mode
+        self.debug_mode = debug_mode and self.debug is not None
 
         self.loading_start_time = pygame.time.get_ticks()
+        
         self.loading_rendered = False
         self.loading_complete = False
 
@@ -315,6 +327,7 @@ class Game:
 
     def restart_game(self):
         self.initialize_session()
+        
         self.set_state("gameplay")
 
     def toggle_fullscreen(self):
@@ -429,7 +442,7 @@ class Game:
         elif action == "CONTROLS":
             self.set_state("controls")
 
-        elif action == "TEST ARENA" and cfg.DebugSettings.ENABLED:
+        elif action == "TEST ARENA" and DebugSettings.ENABLED:
             self.start_game(debug_mode=True)
 
         elif action == "CREDITS":
@@ -516,11 +529,8 @@ class Game:
         elif event.key == pygame.K_r:
             self.player.weapons.start_reload()
 
-        elif event.key == pygame.K_F3:
-            self.performance_visible = not self.performance_visible
-
-        elif self.debug_mode:
-            self.handle_debug_event(event.key)
+        elif self.debug is not None:
+            self.debug.handle_key(self, event.key)
 
     def handle_pause_event(self, event):
         if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
@@ -535,107 +545,6 @@ class Game:
 
         elif action == "EXIT TO MAIN MENU":
             self.set_state("menu")
-
-    def handle_debug_event(self, key):
-        if key == pygame.K_F1:
-            self.debug_overlay_visible = not self.debug_overlay_visible
-            return
-        if key == pygame.K_5:
-            self.player.take_damage(10)
-            print("Health:", self.player.health)
-            return
-
-        if key == pygame.K_6:
-            self.player.heal(10)
-            print("Health:", self.player.health)
-            return
-
-        weapon_keys = {
-            pygame.K_7: "katana",
-            pygame.K_8: "pistol",
-            pygame.K_9: "machine_gun",
-        }
-
-        if key in weapon_keys:
-            self.player.weapons.collect_weapon(weapon_keys[key])
-            return
-
-        enemy_keys = {
-            pygame.K_1: "woman",
-            pygame.K_2: "hazmat",
-            pygame.K_3: "elite",
-            pygame.K_4: "gman",
-        }
-
-        if key in enemy_keys:
-            self.selected_enemy = enemy_keys[key]
-            print("Selected enemy:", self.selected_enemy)
-            return
-
-        if key == pygame.K_F5:
-            self.restart_game()
-            return
-
-        enemy = next(
-            (enemy for enemy in self.enemies if enemy.name == self.selected_enemy),
-            None,
-        )
-
-        if enemy is None:
-            return
-
-        if key == pygame.K_b:
-            self.restore_enemy(enemy)
-            return
-
-        if enemy.dead:
-            return
-
-        if key == pygame.K_i:
-            enemy.set_animation("idle")
-
-        elif key == pygame.K_m:
-            enemy.set_animation("move")
-
-        elif key == pygame.K_t:
-            enemy.set_animation("attack")
-
-        elif key == pygame.K_k:
-            enemy.take_damage(enemy.health)
-
-    def restore_enemy(self, enemy):
-        from entity.enemy import Enemy
-
-        spawn = next(
-            obj
-            for obj in self.world.objects
-            if obj["type"] == "enemy" and obj["enemy_type"] == enemy.name
-        )
-
-        restored = Enemy(
-            enemy.name,
-            spawn["position"],
-            enemy.resources,
-            spawn["angle"],
-        )
-
-        self.audio.remove_emitter(id(enemy))
-        self.renderer.blood.pools.pop(enemy, None)
-
-        if self.hud.boss_health.boss is enemy:
-            self.hud.boss_health.reset()
-
-        index = self.enemies.index(enemy)
-        self.enemies[index] = restored
-
-        self.world.set_entities([self.player, *self.enemies])
-
-        self.audio.register_emitter(
-            id(restored),
-            "enemy",
-            restored.name,
-            restored.get_position,
-        )
 
     def handle_death_event(self, event):
         mouse_position = self.get_mouse_position(event)
@@ -714,7 +623,10 @@ class Game:
 
         previous_position = self.player.position.copy()
 
-        self.update_player(dt)
+        if self.debug is not None and self.debug.performance_visible:
+            self.debug.profile_update("Player", self.update_player, dt)
+        else:
+            self.update_player(dt)
 
         distance = self.player.position.distance_to(previous_position)
 
@@ -726,7 +638,10 @@ class Game:
             self.player.get_step_distance(),
         )
 
-        self.update_items(dt)
+        if self.debug is not None and self.debug.performance_visible:
+            self.debug.profile_update("Items", self.update_items, dt)
+        else:
+            self.update_items(dt)
 
         weapons = self.player.weapons
 
@@ -742,7 +657,11 @@ class Game:
         )
 
         self.viewmodel.muzzle_flash.update(dt)
-        self.update_combat(dt)
+
+        if self.debug is not None and self.debug.performance_visible:
+            self.debug.profile_update("Combat", self.update_combat, dt)
+        else:
+            self.update_combat(dt)
 
         weapons = self.player.weapons
 
@@ -752,9 +671,12 @@ class Game:
             weapons.equipped_weapon, weapons.attacking, weapons.get_attack_progress()
         )
 
-        self.update_enemies(dt)
-        self.hud.update(dt, self.player)
+        if self.debug is not None and self.debug.performance_visible:
+            self.debug.profile_update("Enemies", self.update_enemies, dt)
+        else:
+            self.update_enemies(dt)
 
+        self.hud.update(dt, self.player)
         self.hud_effects.update(
             dt,
             self.player.damage_directions,
@@ -763,15 +685,30 @@ class Game:
 
         self.player.damage_directions.clear()
 
-        self.renderer.blood.update(
-            dt,
-            self.world.entities,
-            self.player.health,
-            self.world.get_surface_hit,
-        )
+        if self.debug is not None and self.debug.performance_visible:
+            self.debug.profile_update(
+                "Blood",
+                self.renderer.blood.update,
+                dt,
+                self.world.entities,
+                self.player.health,
+                self.world.get_surface_hit,
+            )
+        else:
+            self.renderer.blood.update(
+                dt,
+                self.world.entities,
+                self.player.health,
+                self.world.get_surface_hit,
+            )
 
         self.update_death(dt)
-        self.update_audio()
+        
+        if self.debug is not None and self.debug.performance_visible:
+            self.debug.profile_update("Audio", self.update_audio)
+        else:
+            self.update_audio()
+            
         self.check_win()
 
     def update_loading(self):
@@ -880,7 +817,6 @@ class Game:
 
     def spawn_blood_hit(self, position):
         origin = pygame.Vector3(self.player.get_camera_position())
-
         impact = pygame.Vector3(position)
 
         direction = origin - impact
@@ -1240,13 +1176,13 @@ class Game:
             if not self.player.aiming:
                 self.render_crosshair()
 
-            if self.debug_mode and self.debug_overlay_visible:
-                self.debug_overlay.render(self.canvas, self.selected_enemy)
+            if self.debug is not None:
+                self.debug.render_arena(self)
         else:
             self.death_scene.render(self.canvas)
 
-        if self.performance_visible:
-            self.debug_overlay.render_performance(self.canvas)
+        if self.debug is not None:
+            self.debug.render_performance(self.canvas)
 
     def run(self):
         while self.running:
@@ -1255,27 +1191,8 @@ class Game:
 
             self.handle_events()
 
-            if self.performance_visible and self.state == "gameplay":
-                start = perf_counter()
-
-                self.update(dt)
-
-                update_time = perf_counter() - start
-
-                start = perf_counter()
-
-                self.render()
-
-                render_time = perf_counter() - start
-
-                if self.state == "gameplay":
-                    self.debug_overlay.update_performance(
-                        frame_time,
-                        update_time,
-                        render_time,
-                        len(self.enemies),
-                        len(self.renderer.blood.particles.particles),
-                    )
+            if self.debug is not None and self.debug.performance_visible:
+                self.debug.run_frame(self, dt, frame_time)
             else:
                 self.update(dt)
                 self.render()

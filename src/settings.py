@@ -25,32 +25,14 @@ class DisplaySettings:
     VIEWMODEL_RESOLUTION = (640, 360)
     SPRITE_RESOLUTION = (1280, 720)
     UI_RESOLUTION = (1280, 720)
-    HUD_RESOLUTION = (1280, 720) #(960, 540)
-
-
-class DebugSettings:
-    ENABLED = False
-    MAP = "test_arena"
-
-    # Overlay
-    FONT_SIZE = 12
-    TITLE_COLOR = (255, 255, 255)
-    TEXT_COLOR = (210, 210, 210)
-    BACKGROUND_COLOR = (0, 0, 0, 180)
-    POSITION = (8, 8)
-    PADDING = 8
-    LINE_SPACING = 2
-    
-    # Performance
-    PERFORMANCE_INTERVAL = 0.5
-    PERFORMANCE_POSITION = (8, 8)
+    HUD_RESOLUTION = (1280, 720)  # (960, 540)
 
 
 # GAMEPLAY
 
 class PhysicsSettings:
     GRAVITY = 9.8
-    COLLISION_ITERATIONS = 4
+    COLLISION_ITERATIONS = 6
     COLLISION_EPSILON = 0.0001
     GRID_CELL_SIZE = 4.0
     ENTITY_GRID_CELL_SIZE = 2.0
@@ -58,6 +40,7 @@ class PhysicsSettings:
     # Movement
     STEP_HEIGHT = 0.25
     MAX_SLOPE_ANGLE = 45.0
+    GROUND_SNAP_DISTANCE = 0.10
 
 
 class PlayerSettings:
@@ -141,10 +124,10 @@ class RenderSettings:
     NEAR_PLANE = 0.05
     FAR_PLANE = 32.0
     BATCH_CELL_SIZE = 8.0
-    
+
     FRONT_TO_BACK = True
     OCCLUSION_CULLING = False
-    
+
     OCCLUSION_MAX_QUERIES = 16
     OCCLUSION_MIN_DISTANCE = 4.0
     OCCLUSION_BOUNDS_PADDING = 0.01
@@ -329,6 +312,7 @@ class ThemeSettings:
     TITLE_COLOR = (180, 20, 20)
     TEXT_COLOR = (220, 220, 220)
     ACCENT_COLOR = (255, 190, 80)
+
 
 class UISettings:
     CROSSHAIR_COLOR = (255, 255, 255)

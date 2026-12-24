@@ -1,6 +1,7 @@
 import pygame
 
-from settings import GameSettings, MenuSettings, DebugSettings
+from settings import GameSettings, MenuSettings
+from debug.settings import DebugSettings
 
 from ui.menu_layout import MenuLayout
 from ui.navigation import Navigation

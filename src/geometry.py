@@ -6,6 +6,11 @@ from pygame import Vector2
 from settings import PhysicsSettings
 
 
+def calculate_contour_normal(face):
+    edges = face - face[0]
+    return np.cross(edges[:-1], edges[1:]).sum(axis=0)
+
+
 def closest_point_on_segment(point, start, end):
     segment = end - start
     length_squared = segment.length_squared()
@@ -144,58 +149,66 @@ def get_segment_intersection(start, end, edge_start, edge_end):
     return None
 
 
-# Static collision geometry
+def prepare_surfaces(faces, two_sided=False, prop=False):
+    epsilon = PhysicsSettings.COLLISION_EPSILON
+    slope = math.cos(math.radians(PhysicsSettings.MAX_SLOPE_ANGLE))
+    prepared = {
+        key: [] for key in ("walkable", "blocking", "ceilings", "surfaces", "support")
+    }
+
+    for face in faces:
+        normal = calculate_contour_normal(face)
+        length = np.linalg.norm(normal)
+        if length <= epsilon**2:
+            continue
+        normal /= length
+        if two_sided and normal[1] < 0:
+            normal = -normal
+        axis = int(np.argmax(np.abs(normal)))
+        surface = {
+            "vertices": face,
+            "normal": normal,
+            "bounds": (face.min(axis=0), face.max(axis=0)),
+            "polygon": project_polygon(face),
+            "axis": axis,
+            "ray_polygon": [Vector2(*point) for point in np.delete(face, axis, axis=1)],
+        }
+        prepared["surfaces"].append(surface)
+        group = "walkable" if normal[1] >= slope else "blocking"
+        prepared[group].append(surface)
+        if group == "walkable" or (prop and normal[1] > epsilon):
+            prepared["support"].append(surface)
+        if normal[1] < -epsilon or (two_sided and normal[1] > epsilon):
+            prepared["ceilings"].append(surface)
+    return prepared
+
+
 def prepare_collision_geometry(objects):
     collision_meshes = []
-    epsilon = PhysicsSettings.COLLISION_EPSILON
-    minimum_normal_y = math.cos(math.radians(PhysicsSettings.MAX_SLOPE_ANGLE))
-
     for obj in objects:
-        solid = obj.get("solid", obj["type"] in ("block", "floor"))
-
-        if not solid:
+        if not obj.get("solid", obj["type"] in ("block", "floor")):
             continue
-
-        for mesh in obj["meshes"]:
-            triangles = mesh["vertices"][mesh["faces"]]
-            normals = np.cross(
-                triangles[:, 1] - triangles[:, 0],
-                triangles[:, 2] - triangles[:, 0],
-            )
-            lengths = np.linalg.norm(normals, axis=1)
-            prepared = {
-                "bounds": mesh["bounds"],
-                "walkable": [],
-                "blocking": [],
-                "ceilings": [],
-            }
-
-            for triangle, normal, length in zip(triangles, normals, lengths):
-                if length == 0:
-                    continue
-
-                normal = normal / length
-                surface = {
-                    "vertices": triangle,
-                    "edge1": triangle[1] - triangle[0],
-                    "edge2": triangle[2] - triangle[0],
-                    "normal": normal,
-                    "bounds": (triangle.min(axis=0), triangle.max(axis=0)),
-                    "polygon": project_polygon(triangle),
-                }
-
-                if normal[1] >= minimum_normal_y:
-                    prepared["walkable"].append(surface)
-                else:
-                    prepared["blocking"].append(surface)
-
-                if normal[1] < -epsilon:
-                    prepared["ceilings"].append(surface)
-
-            prepared["surfaces"] = prepared["walkable"] + prepared["blocking"]
-
-            collision_meshes.append(prepared)
-
+        if obj.get("primitive_collision", False):
+            exported = obj.get("colliders")
+            if exported is None:
+                raise ValueError(f"Missing exported colliders: {obj['id']}")
+            for collider in exported:
+                faces = [np.asarray(face, dtype=float) for face in collider["faces"]]
+                if not faces:
+                    raise ValueError(f"Empty exported collider: {obj['id']}")
+                vertices = np.concatenate(faces)
+                prepared = prepare_surfaces(
+                    faces, prop=collider.get("type") == "trimesh"
+                )
+                prepared["faces"] = faces
+                prepared["type"] = collider.get("type", "convex")
+                prepared["bounds"] = (vertices.min(axis=0), vertices.max(axis=0))
+                collision_meshes.append(prepared)
+        else:
+            for mesh in obj["meshes"]:
+                prepared = prepare_surfaces(mesh["vertices"][mesh["faces"]])
+                prepared["bounds"] = mesh["bounds"]
+                collision_meshes.append(prepared)
     return collision_meshes
 
 
@@ -214,6 +227,36 @@ def intersects_bounds(position, radius, bounds, bottom=None, top=None):
     )
 
 
+def circle_polygon_support_points(center, radius, polygon, gradient, ceiling):
+    points = []
+    if point_in_polygon(center, polygon):
+        points.append(center)
+    if gradient.length_squared() > 0:
+        direction = gradient.normalize() * (-1 if ceiling else 1)
+        extreme = center + direction * radius
+        if point_in_polygon(extreme, polygon):
+            points.append(extreme)
+    for a, b in zip(polygon, polygon[1:] + polygon[:1]):
+        if center.distance_squared_to(a) <= radius * radius:
+            points.append(a)
+        edge = b - a
+        length = edge.length_squared()
+        if not length:
+            continue
+        offset = a - center
+        linear = offset.dot(edge)
+        discriminant = linear * linear - length * (
+            offset.length_squared() - radius * radius
+        )
+        if discriminant < 0:
+            continue
+        root = math.sqrt(discriminant)
+        for t in ((-linear - root) / length, (-linear + root) / length):
+            if 0 <= t <= 1:
+                points.append(a + edge * t)
+    return points
+
+
 def get_vertical_surface_height(
     position,
     radius,
@@ -221,10 +264,11 @@ def get_vertical_surface_height(
     maximum_height,
     collision_meshes,
     ceiling=False,
+    include_steep=False,
 ):
     result = None
     epsilon = PhysicsSettings.COLLISION_EPSILON
-    group = "ceilings" if ceiling else "walkable"
+    group = "ceilings" if ceiling else ("support" if include_steep else "walkable")
 
     for mesh in collision_meshes:
         if not intersects_bounds(
@@ -247,16 +291,18 @@ def get_vertical_surface_height(
                 continue
 
             polygon = surface["polygon"]
-            point = position
-
-            if not point_in_polygon(position, polygon):
-                point = closest_polygon_point(position, polygon)
-                if position.distance_squared_to(point) > radius * radius:
-                    continue
-
             nx, ny, nz = surface["normal"]
+            if abs(ny) <= epsilon:
+                continue
             x, y, z = surface["vertices"][0]
-            height = y - (nx * (point.x - x) + nz * (point.y - z)) / ny
+            gradient = Vector2(-nx / ny, -nz / ny)
+            points = circle_polygon_support_points(
+                position, radius, polygon, gradient, ceiling
+            )
+            if not points:
+                continue
+            heights = [y + gradient.dot(point - Vector2(x, z)) for point in points]
+            height = min(heights) if ceiling else max(heights)
 
             if not minimum_height - epsilon <= height <= maximum_height + epsilon:
                 continue
@@ -271,9 +317,16 @@ def get_vertical_surface_height(
     return result
 
 
-def get_geometry_support_height(position, radius, maximum_height, collision_meshes):
+def get_geometry_support_height(
+    position, radius, maximum_height, collision_meshes, include_steep=False
+):
     return get_vertical_surface_height(
-        position, radius, -math.inf, maximum_height, collision_meshes
+        position,
+        radius,
+        -math.inf,
+        maximum_height,
+        collision_meshes,
+        include_steep=include_steep,
     )
 
 
@@ -343,6 +396,7 @@ def get_geometry_collision(position, radius, bottom, height, collision_meshes):
     if lower > upper:
         return None
 
+    strongest = None
     for mesh in collision_meshes:
         if not intersects_bounds(position, radius, mesh["bounds"], lower, upper):
             continue
@@ -363,9 +417,13 @@ def get_geometry_collision(position, radius, bottom, height, collision_meshes):
             )
 
             if correction is not None:
-                return correction
+                if (
+                    strongest is None
+                    or correction.length_squared() > strongest.length_squared()
+                ):
+                    strongest = correction
 
-    return None
+    return strongest
 
 
 def has_vertical_clearance(
@@ -422,104 +480,52 @@ def get_cylinder_collision_correction(
     )
 
 
-def get_geometry_intersection(start, end, collision_meshes, first_hit=False,):
+def get_geometry_intersection(start, end, collision_meshes, first_hit=False):
     origin = np.asarray(start, dtype=float)
     direction = np.asarray(end, dtype=float) - origin
-
-    sx, sy, sz = origin
-    dx, dy, dz = direction
-
     segment_min = np.minimum(start, end)
     segment_max = np.maximum(start, end)
-
     epsilon = PhysicsSettings.COLLISION_EPSILON
-
     closest_t = math.inf
     closest_normal = None
 
     for mesh in collision_meshes:
         minimum, maximum = mesh["bounds"]
-
-        if (
-            segment_max[0] < minimum[0]
-            or segment_min[0] > maximum[0]
-            or segment_max[1] < minimum[1]
-            or segment_min[1] > maximum[1]
-            or segment_max[2] < minimum[2]
-            or segment_min[2] > maximum[2]
-        ):
+        if np.any(segment_max < minimum) or np.any(segment_min > maximum):
             continue
-
-        surfaces = mesh["surfaces"]
-
-        for surface in surfaces:
+        for surface in mesh["surfaces"]:
             minimum, maximum = surface["bounds"]
-
-            if (
-                segment_max[0] < minimum[0]
-                or segment_min[0] > maximum[0]
-                or segment_max[1] < minimum[1]
-                or segment_min[1] > maximum[1]
-                or segment_max[2] < minimum[2]
-                or segment_min[2] > maximum[2]
-            ):
+            if np.any(segment_max < minimum) or np.any(segment_min > maximum):
                 continue
-
-            ax, ay, az = surface["vertices"][0]
-            e1x, e1y, e1z = surface["edge1"]
-            e2x, e2y, e2z = surface["edge2"]
-
-            cx = dy * e2z - dz * e2y
-            cy = dz * e2x - dx * e2z
-            cz = dx * e2y - dy * e2x
-
-            determinant = e1x * cx + e1y * cy + e1z * cz
-
-            if abs(determinant) < epsilon:
+            normal = surface["normal"]
+            denominator = np.dot(normal, direction)
+            if abs(denominator) < epsilon:
                 continue
-
-            inverse = 1.0 / determinant
-
-            ox = sx - ax
-            oy = sy - ay
-            oz = sz - az
-
-            u = (ox * cx + oy * cy + oz * cz) * inverse
-
-            if u < 0.0 or u > 1.0:
+            t = np.dot(normal, surface["vertices"][0] - origin) / denominator
+            if not epsilon < t <= 1.0 or t >= closest_t:
                 continue
-
-            cx = oy * e1z - oz * e1y
-            cy = oz * e1x - ox * e1z
-            cz = ox * e1y - oy * e1x
-
-            v = (dx * cx + dy * cy + dz * cz) * inverse
-
-            if v < 0.0 or u + v > 1.0:
-                continue
-
-            t = (e2x * cx + e2y * cy + e2z * cz) * inverse
-
-            if epsilon < t <= 1.0:
-                if first_hit:
-                    if t < 1.0 - epsilon:
-                        return True
-
+            point = origin + direction * t
+            projected = Vector2(*np.delete(point, surface["axis"]))
+            polygon = surface["ray_polygon"]
+            if not point_in_polygon(projected, polygon):
+                if (
+                    projected.distance_squared_to(
+                        closest_polygon_point(projected, polygon)
+                    )
+                    > epsilon**2
+                ):
                     continue
-
-                if t < closest_t:
-                    closest_t = t
-                    closest_normal = surface["normal"]
-
+            if first_hit:
+                if t < 1.0 - epsilon:
+                    return True
+                continue
+            closest_t = t
+            closest_normal = normal
     if first_hit:
         return False
-
     if closest_normal is None:
         return None
-
-    position = origin + direction * closest_t
-
-    return tuple(position), tuple(closest_normal)
+    return tuple(origin + direction * closest_t), tuple(closest_normal)
 
 
 def intersects_geometry(start, end, collision_meshes):
