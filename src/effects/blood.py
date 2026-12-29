@@ -225,14 +225,13 @@ class Blood:
                 entity.grounded,
             )
 
-    def render(self, framebuffer, projection, view, camera_position, frustum):
+    def render(self, framebuffer, projection, view, frustum):
         if not self.enabled:
             return
 
         self.decal.configure_camera(
             projection,
             view,
-            camera_position,
             frustum,
         )
 
@@ -251,29 +250,24 @@ class Blood:
         # Blood pools
         for pool in self.pools.values():
             if pool.radius > 0:
-                decals.append(
-                    (
-                        pool.position,
-                        pool.radius,
-                        1.0,
-                        0.0001,
-                        -1,
-                    )
-                )
+                decals.append((
+                    pool.position,
+                    pool.radius,
+                    1.0,
+                    0.0001,
+                    -1,
+                ))
 
-        # Grounded blood particles
         for position, texture, size, opacity in self.particles.get_grounded():
             layer = self.particles.texture_layers[id(texture)]
 
-            decals.append(
-                (
-                    tuple(position),
-                    size * 0.6,
-                    opacity,
-                    size,
-                    layer,
-                )
-            )
+            decals.append((
+                tuple(position),
+                size * 0.6,
+                opacity,
+                size,
+                layer,
+            ))
 
         if decals:
             self.decal.render(
@@ -282,6 +276,7 @@ class Blood:
             )
 
         self.context.depth_func = "<"
+        
         framebuffer.depth_mask = True
 
         self.context.disable(moderngl.BLEND)

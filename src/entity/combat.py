@@ -3,6 +3,8 @@ import random
 
 from pygame import Vector3
 
+from settings import CombatSettings
+
 
 def calculate_attack_fps(animation_fps, attack_rate):
     return animation_fps * attack_rate
@@ -64,6 +66,13 @@ def is_within_attack_angle(position, angle, target_position, attack_angle):
     half_angle = math.radians(attack_angle / 2)
 
     return abs(difference) <= half_angle
+
+
+def is_headshot(target, impact_position):
+    head_height = target.height * CombatSettings.HEADSHOT_HEIGHT_RATIO
+    head_y = target.y + head_height
+
+    return impact_position[1] >= head_y
 
 
 def get_melee_targets(attacker, targets, attack_range, attack_angle, has_line_of_sight):

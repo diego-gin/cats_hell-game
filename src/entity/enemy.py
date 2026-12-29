@@ -54,7 +54,7 @@ class Enemy:
         self.navigation_time = 0.0
         self.angle = angle
 
-        self.behaviour = Behaviour()
+        self.behaviour = Behaviour(allow_wander=not self.is_boss)
 
         self.ai_time = random.uniform(
             0.0,

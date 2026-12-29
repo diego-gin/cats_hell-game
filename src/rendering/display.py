@@ -2,7 +2,9 @@ import moderngl
 import numpy as np
 import pygame
 
-from settings import DisplaySettings, ADSSettings
+from settings import DisplaySettings, ADSSettings, BloomSettings
+
+from .bloom import Bloom
 
 
 class Display:
@@ -18,6 +20,10 @@ class Display:
         self.program["screen_texture"].value = 0
         self.program["sprite_texture"].value = 1
 
+        self.program["bloom_texture"].value = 2
+        self.program["bloom_intensity"].value = 0.0
+        self.bloom = None
+
         self.program["compose_world"].value = False
         self.program["blur_strength"].value = 0.0
 
@@ -32,14 +38,27 @@ class Display:
         self.create_hud_texture()
 
     def create_framebuffer(self):
-        self.scene_texture = self.context.texture(DisplaySettings.INTERNAL_RESOLUTION, 4)
+        self.scene_texture = self.context.texture(
+            DisplaySettings.INTERNAL_RESOLUTION,
+            4,
+            dtype="f2",
+        )
 
         self.scene_texture.filter = (
             moderngl.NEAREST,
             moderngl.NEAREST,
         )
 
-        self.depth_buffer = self.context.depth_texture(DisplaySettings.INTERNAL_RESOLUTION)
+        self.emissive_texture = self.context.texture(
+            DisplaySettings.INTERNAL_RESOLUTION, 4, dtype="f2"
+        )
+        self.emissive_texture.filter = (moderngl.NEAREST, moderngl.NEAREST)
+        self.emissive_texture.repeat_x = False
+        self.emissive_texture.repeat_y = False
+
+        self.depth_buffer = self.context.depth_texture(
+            DisplaySettings.INTERNAL_RESOLUTION
+        )
 
         self.depth_buffer.compare_func = ""
 
@@ -52,8 +71,13 @@ class Display:
         self.depth_buffer.repeat_y = False
 
         self.framebuffer = self.context.framebuffer(
-            color_attachments=[self.scene_texture],
+            color_attachments=[self.scene_texture, self.emissive_texture],
             depth_attachment=self.depth_buffer,
+        )
+
+        # Color-only target: the beam shader can safely sample scene depth.
+        self.beam_framebuffer = self.context.framebuffer(
+            color_attachments=[self.scene_texture],
         )
 
     def create_sprite_framebuffer(self):
@@ -224,6 +248,12 @@ class Display:
         aim_progress=0.0,
         muzzle_flash_canvas=None,
     ):
+        if gameplay and BloomSettings.ENABLED:
+            if self.bloom is None:
+                self.bloom = Bloom(self.context, self.screen_buffer)
+
+            self.bloom.render(self.emissive_texture)
+
         self.context.screen.use()
 
         self.context.viewport = (0, 0, *screen_size)
@@ -247,6 +277,12 @@ class Display:
 
             self.scene_texture.use(location=0)
             self.sprite_texture.use(location=1)
+
+            if BloomSettings.ENABLED:
+                self.bloom.texture.use(location=2)
+                self.program["bloom_intensity"].value = BloomSettings.INTENSITY
+            else:
+                self.program["bloom_intensity"].value = 0.0
 
             self.screen_quad.render(moderngl.TRIANGLES)
 

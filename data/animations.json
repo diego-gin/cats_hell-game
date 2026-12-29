@@ -16,7 +16,7 @@
             "scale_multiplier": 0.7,
             "loop": true,
             "ground_reference": "frame",
-            "offset_z": 0.0
+            "offset_z": -0.05
         }
     },
     "woman": {

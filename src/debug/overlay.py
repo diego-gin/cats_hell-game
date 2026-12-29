@@ -32,35 +32,28 @@ class DebugOverlay:
         self.performance_samples = []
 
     def create_panel(self):
+        lines = [self.font.render("DEBUG CONTROLS", True, DebugSettings.TITLE_COLOR)]
+
+        lines.extend(
+            self.font.render(control, True, DebugSettings.TEXT_COLOR)
+            for control in self.controls
+        )
+        return self.build_panel(lines, extra_lines=1)
+
+    def build_panel(self, surfaces, extra_lines=0):
         padding = DebugSettings.PADDING
-        spacing = DebugSettings.LINE_SPACING
-
-        title = self.font.render("DEBUG CONTROLS", True, DebugSettings.TITLE_COLOR)
-
-        lines = [title]
-
-        for control in self.controls:
-            text = self.font.render(control, True, DebugSettings.TEXT_COLOR)
-
-            lines.append(text)
-
-        width = max(line.get_width() for line in lines)
-        width += padding * 2
-
-        line_height = self.font.get_height() + spacing
-        height = line_height * (len(lines) + 1)
-        height += padding * 2
+        line_height = self.font.get_height() + DebugSettings.LINE_SPACING
+        width = max(surface.get_width() for surface in surfaces) + padding * 2
+        height = line_height * (len(surfaces) + extra_lines) + padding * 2
 
         panel = pygame.Surface((width, height), pygame.SRCALPHA)
-
         panel.fill(DebugSettings.BACKGROUND_COLOR)
 
         y = padding
 
-        for line in lines:
-            panel.blit(line, (padding, y))
+        for surface in surfaces:
+            panel.blit(surface, (padding, y))
             y += line_height
-
         return panel
 
     def render(self, canvas, selected_enemy):
@@ -117,52 +110,28 @@ class DebugOverlay:
 
         for name in timings:
             elapsed = sum(sample[3].get(name, 0.0) for sample in samples) / count
-
             measured_time += elapsed
 
             lines.append(f"  {name}: {elapsed * 1000:.2f} ms")
 
         other = max(0.0, update - measured_time)
 
-        lines.extend(
-            [
-                f"  Other: {other * 1000:.2f} ms",
-                f"Render CPU: {render * 1000:.2f} ms",
-                f"Enemies: {enemies}",
-                f"Particles: {particles}",
-            ]
-        )
+        lines.extend([
+            f"  Other: {other * 1000:.2f} ms",
+            f"Render CPU: {render * 1000:.2f} ms",
+            f"Enemies: {enemies}",
+            f"Particles: {particles}",
+            ])
 
         self.performance_panel = self.create_performance_panel(lines)
-
         self.performance_elapsed = 0.0
         self.performance_samples.clear()
 
     def create_performance_panel(self, lines):
-        padding = DebugSettings.PADDING
-        spacing = DebugSettings.LINE_SPACING
-
         surfaces = [
             self.font.render(line, True, DebugSettings.TEXT_COLOR) for line in lines
         ]
-
-        line_height = self.font.get_height() + spacing
-
-        width = max(surface.get_width() for surface in surfaces)
-        width += padding * 2
-
-        height = line_height * len(surfaces) + padding * 2
-
-        panel = pygame.Surface((width, height), pygame.SRCALPHA)
-        panel.fill(DebugSettings.BACKGROUND_COLOR)
-
-        y = padding
-
-        for surface in surfaces:
-            panel.blit(surface, (padding, y))
-            y += line_height
-
-        return panel
+        return self.build_panel(surfaces)
 
     def render_performance(self, canvas):
         if self.performance_panel is None:

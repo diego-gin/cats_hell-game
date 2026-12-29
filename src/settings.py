@@ -26,6 +26,24 @@ class DisplaySettings:
     SPRITE_RESOLUTION = (1280, 720)
     UI_RESOLUTION = (1280, 720)
     HUD_RESOLUTION = (1280, 720)  # (960, 540)
+    
+
+class BloomSettings:
+    ENABLED = True
+    RESOLUTION_SCALE = 0.5
+    THRESHOLD = 0.0
+    INTENSITY = 1.2
+    RADIUS = 3.0
+    PEAK_PRESERVATION = 0.35
+    EMISSION_FOG_POWER = 1.0
+
+
+class VolumetricSettings:
+    ENABLED = True
+    OPACITY = 0.10
+    SOFT_INTERSECTION = 0.35
+    SCATTERING_STRENGTH = 1.5
+    FOG_POWER = 1.0
 
 
 # GAMEPLAY
@@ -40,7 +58,7 @@ class PhysicsSettings:
     # Movement
     STEP_HEIGHT = 0.25
     MAX_SLOPE_ANGLE = 45.0
-    GROUND_SNAP_DISTANCE = 0.10
+    GROUND_SNAP_DISTANCE = 0.25
 
 
 class PlayerSettings:
@@ -58,6 +76,7 @@ class PlayerSettings:
 
     # Camera
     CAMERA_HEIGHT = 0.75
+    STEP_CAMERA_SMOOTHING = 15.0
     MAX_PITCH = 85.0
     MOUSE_SENSITIVITY = 0.003
     MOUSE_SENSITIVITY_Y = 0.12
@@ -108,6 +127,8 @@ class EnemySettings:
 class CombatSettings:
     RANGED_DISPERSION_ANGLE = 3.5
     AIMED_DISPERSION_ANGLE = 2.0
+    HEADSHOT_HEIGHT_RATIO = 0.80
+    HEADSHOT_DAMAGE_MULTIPLIER = 1.15
 
 
 class ItemSettings:
@@ -173,9 +194,9 @@ class ViewmodelSettings:
             "frames": 31,
         },
         "claws": {
-            "columns": 5,
-            "rows": 2,
-            "frames": 9,
+            "columns": 4,
+            "rows": 3,
+            "frames": 12,
         },
     }
 

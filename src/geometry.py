@@ -101,7 +101,7 @@ def get_collision_correction(center, radius, polygon, fallback_normal=None):
         normal = offset / distance
         penetration = radius - distance
 
-    if penetration <= 0:
+    if penetration <= PhysicsSettings.COLLISION_EPSILON:
         return None
 
     return normal * (penetration + PhysicsSettings.COLLISION_EPSILON)
@@ -159,11 +159,15 @@ def prepare_surfaces(faces, two_sided=False, prop=False):
     for face in faces:
         normal = calculate_contour_normal(face)
         length = np.linalg.norm(normal)
+
         if length <= epsilon**2:
             continue
+
         normal /= length
+
         if two_sided and normal[1] < 0:
             normal = -normal
+
         axis = int(np.argmax(np.abs(normal)))
         surface = {
             "vertices": face,
@@ -173,42 +177,115 @@ def prepare_surfaces(faces, two_sided=False, prop=False):
             "axis": axis,
             "ray_polygon": [Vector2(*point) for point in np.delete(face, axis, axis=1)],
         }
+
         prepared["surfaces"].append(surface)
+
         group = "walkable" if normal[1] >= slope else "blocking"
+
         prepared[group].append(surface)
+
         if group == "walkable" or (prop and normal[1] > epsilon):
             prepared["support"].append(surface)
+
         if normal[1] < -epsilon or (two_sided and normal[1] > epsilon):
             prepared["ceilings"].append(surface)
+
     return prepared
+
+
+def prepare_cylinder(collider):
+    center = np.asarray(collider["center"], dtype=float)
+    basis = np.asarray(collider["basis"], dtype=float)
+    scale = np.linalg.norm(basis, axis=1)
+
+    if not np.allclose(basis[1, [0, 2]], 0, atol=1e-3) or not np.allclose(
+        scale[0], scale[2]
+    ):
+        raise ValueError("Only upright circular cylinders are supported")
+
+    radius = collider["radius"] * scale[0]
+    half = collider["height"] * scale[1] / 2
+    extent = np.array([radius, half, radius])
+
+    return {
+        "type": "cylinder",
+        "center": center,
+        "radius": radius,
+        "bounds": (center - extent, center + extent),
+    }
+
+
+def cylinder_ray(origin, direction, mesh, epsilon):
+    center = mesh["center"]
+    low, high = mesh["bounds"]
+    radius = mesh["radius"]
+    offset = origin - center
+
+    a = direction[0] ** 2 + direction[2] ** 2
+    b = offset[0] * direction[0] + offset[2] * direction[2]
+    c = offset[0] ** 2 + offset[2] ** 2 - radius**2
+
+    hits = []
+    disc = b * b - a * c
+
+    if a > epsilon**2 and disc >= 0:
+        for t in ((-b - math.sqrt(disc)) / a, (-b + math.sqrt(disc)) / a):
+            point = origin + t * direction
+
+            if epsilon < t <= 1 and low[1] <= point[1] <= high[1]:
+                normal = point - center
+                normal[1] = 0
+                hits.append((t, normal / radius))
+
+    if abs(direction[1]) > epsilon:
+        for y, sign in ((low[1], -1), (high[1], 1)):
+            t = (y - origin[1]) / direction[1]
+            point = offset + t * direction
+
+            if epsilon < t <= 1 and point[0] ** 2 + point[2] ** 2 <= radius**2:
+                hits.append((t, np.array([0.0, sign, 0.0])))
+
+    return min(hits, key=lambda hit: hit[0]) if hits else None
 
 
 def prepare_collision_geometry(objects):
     collision_meshes = []
+
     for obj in objects:
         if not obj.get("solid", obj["type"] in ("block", "floor")):
             continue
+
         if obj.get("primitive_collision", False):
             exported = obj.get("colliders")
             if exported is None:
                 raise ValueError(f"Missing exported colliders: {obj['id']}")
+
             for collider in exported:
+                if collider.get("type") == "cylinder":
+                    collision_meshes.append(prepare_cylinder(collider))
+                    continue
+
                 faces = [np.asarray(face, dtype=float) for face in collider["faces"]]
+
                 if not faces:
                     raise ValueError(f"Empty exported collider: {obj['id']}")
+
                 vertices = np.concatenate(faces)
+                
                 prepared = prepare_surfaces(
-                    faces, prop=collider.get("type") == "trimesh"
+                    faces, prop=collider.get("type") in ("trimesh", "convex")
                 )
                 prepared["faces"] = faces
                 prepared["type"] = collider.get("type", "convex")
                 prepared["bounds"] = (vertices.min(axis=0), vertices.max(axis=0))
+
                 collision_meshes.append(prepared)
         else:
             for mesh in obj["meshes"]:
                 prepared = prepare_surfaces(mesh["vertices"][mesh["faces"]])
                 prepared["bounds"] = mesh["bounds"]
                 collision_meshes.append(prepared)
+
     return collision_meshes
 
 
@@ -229,31 +306,50 @@ def intersects_bounds(position, radius, bounds, bottom=None, top=None):
 
 def circle_polygon_support_points(center, radius, polygon, gradient, ceiling):
     points = []
+    epsilon = PhysicsSettings.COLLISION_EPSILON
+
+    if not polygon:
+        return points
+
+    closest = closest_polygon_point(center, polygon)
+    if center.distance_squared_to(closest) <= (radius + epsilon) ** 2:
+        points.append(closest)
+
     if point_in_polygon(center, polygon):
         points.append(center)
+
     if gradient.length_squared() > 0:
         direction = gradient.normalize() * (-1 if ceiling else 1)
         extreme = center + direction * radius
+
         if point_in_polygon(extreme, polygon):
             points.append(extreme)
+
     for a, b in zip(polygon, polygon[1:] + polygon[:1]):
         if center.distance_squared_to(a) <= radius * radius:
             points.append(a)
+
         edge = b - a
         length = edge.length_squared()
+
         if not length:
             continue
+
         offset = a - center
         linear = offset.dot(edge)
         discriminant = linear * linear - length * (
             offset.length_squared() - radius * radius
         )
+
         if discriminant < 0:
             continue
+
         root = math.sqrt(discriminant)
+
         for t in ((-linear - root) / length, (-linear + root) / length):
             if 0 <= t <= 1:
                 points.append(a + edge * t)
+
     return points
 
 
@@ -280,6 +376,17 @@ def get_vertical_surface_height(
         ):
             continue
 
+        if mesh.get("type") == "cylinder":
+            center = Vector2(mesh["center"][0], mesh["center"][2])
+            height = mesh["bounds"][0 if ceiling else 1][1]
+            if (
+                position.distance_to(center) <= radius + mesh["radius"]
+                and minimum_height - epsilon <= height <= maximum_height + epsilon
+            ):
+                if result is None or (height < result if ceiling else height > result):
+                    result = height
+            continue
+        
         for surface in mesh[group]:
             if not intersects_bounds(
                 position,
@@ -292,15 +399,19 @@ def get_vertical_surface_height(
 
             polygon = surface["polygon"]
             nx, ny, nz = surface["normal"]
+            
             if abs(ny) <= epsilon:
                 continue
+            
             x, y, z = surface["vertices"][0]
             gradient = Vector2(-nx / ny, -nz / ny)
             points = circle_polygon_support_points(
                 position, radius, polygon, gradient, ceiling
             )
+            
             if not points:
                 continue
+            
             heights = [y + gradient.dot(point - Vector2(x, z)) for point in points]
             height = min(heights) if ceiling else max(heights)
 
@@ -359,9 +470,7 @@ def clip_polygon_height(polygon, height, keep_above):
 
         if previous_inside != current_inside:
             difference = current - previous
-
             progress = (height - previous_y) / (current_y - previous_y)
-
             intersection = previous + difference * progress
 
             clipped.append(intersection)
@@ -393,20 +502,39 @@ def get_geometry_collision(position, radius, bottom, height, collision_meshes):
     lower = bottom + epsilon
     upper = bottom + height - epsilon
 
-    if lower > upper:
+    if lower >= upper:
         return None
 
     strongest = None
     for mesh in collision_meshes:
         if not intersects_bounds(position, radius, mesh["bounds"], lower, upper):
             continue
+        
+        minimum, maximum = mesh["bounds"]
+        
+        if maximum[1] <= lower or minimum[1] >= upper:
+            continue
 
+        if mesh.get("type") == "cylinder":
+            center = Vector2(mesh["center"][0], mesh["center"][2])
+            correction = get_circle_collision_correction(
+                position, radius, center, mesh["radius"]
+            )
+            
+            if correction is not None and (
+                strongest is None
+                or correction.length_squared() > strongest.length_squared()
+            ):
+                strongest = correction
+            continue
+        
         for surface in mesh["blocking"]:
             if not intersects_bounds(position, radius, surface["bounds"], lower, upper):
                 continue
 
             polygon = clip_polygon_height(list(surface["vertices"]), lower, True)
             polygon = clip_polygon_height(polygon, upper, False)
+            
             if not polygon:
                 continue
 
@@ -491,22 +619,42 @@ def get_geometry_intersection(start, end, collision_meshes, first_hit=False):
 
     for mesh in collision_meshes:
         minimum, maximum = mesh["bounds"]
+
         if np.any(segment_max < minimum) or np.any(segment_min > maximum):
             continue
+
+        if mesh.get("type") == "cylinder":
+            hit = cylinder_ray(origin, direction, mesh, epsilon)
+            if hit is not None:
+                t, normal = hit
+                if first_hit and t < 1.0 - epsilon:
+                    return True
+
+                if not first_hit and t < closest_t:
+                    closest_t, closest_normal = t, normal
+            continue
+
         for surface in mesh["surfaces"]:
             minimum, maximum = surface["bounds"]
+
             if np.any(segment_max < minimum) or np.any(segment_min > maximum):
                 continue
+
             normal = surface["normal"]
             denominator = np.dot(normal, direction)
+
             if abs(denominator) < epsilon:
                 continue
+
             t = np.dot(normal, surface["vertices"][0] - origin) / denominator
+
             if not epsilon < t <= 1.0 or t >= closest_t:
                 continue
+
             point = origin + direction * t
             projected = Vector2(*np.delete(point, surface["axis"]))
             polygon = surface["ray_polygon"]
+
             if not point_in_polygon(projected, polygon):
                 if (
                     projected.distance_squared_to(
@@ -515,16 +663,21 @@ def get_geometry_intersection(start, end, collision_meshes, first_hit=False):
                     > epsilon**2
                 ):
                     continue
+
             if first_hit:
                 if t < 1.0 - epsilon:
                     return True
                 continue
+
             closest_t = t
             closest_normal = normal
+
     if first_hit:
         return False
+
     if closest_normal is None:
         return None
+
     return tuple(origin + direction * closest_t), tuple(closest_normal)
 
 

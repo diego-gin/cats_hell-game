@@ -7,7 +7,8 @@ from settings import EnemySettings
 
 
 class Behaviour:
-    def __init__(self):
+    def __init__(self, allow_wander=True):
+        self.allow_wander = allow_wander
         self.state = "idle"
         self.remaining_time = random.uniform(*EnemySettings.IDLE_DURATION)
 
@@ -96,6 +97,9 @@ class Behaviour:
                     self.set_chase(position, player_position)
 
                 return self.direction
+
+        if not self.allow_wander:
+            return self.direction
 
         self.remaining_time -= dt
 

@@ -3,7 +3,7 @@ import math
 import moderngl
 import numpy as np
 
-from settings import RenderSettings
+from settings import RenderSettings, VolumetricSettings
 from spatial_grid import SpatialGrid
 
 
@@ -201,7 +201,7 @@ class Lighting:
     def load_beams(self, settings):
         self.release_beams()
 
-        if not settings["enabled"]:
+        if not VolumetricSettings.ENABLED or not settings["enabled"]:
             return
 
         self.beam_opacity = settings["opacity"]
@@ -211,7 +211,6 @@ class Lighting:
                 continue
 
             vertices = self.create_cone(light)
-
             buffer = self.context.buffer(vertices.tobytes())
 
             vertex_array = self.context.vertex_array(
@@ -227,6 +226,9 @@ class Lighting:
                     "vertex_array": vertex_array,
                     "color": tuple(light["color"]),
                     "energy": light["energy"],
+                    "origin": tuple(light["position"]),
+                    "axis": tuple(light["forward"]),
+                    "slope": math.tan(math.radians(light["spot_angle"])),
                     "bounds": (
                         positions.min(axis=0),
                         positions.max(axis=0),
@@ -237,6 +239,7 @@ class Lighting:
     def render_beams(
         self,
         framebuffer,
+        scene_depth,
         projection,
         view,
         camera_position,
@@ -251,6 +254,18 @@ class Lighting:
         program["view"].write(view.T.tobytes())
         program["camera_position"].value = camera_position
 
+        framebuffer.use()
+        
+        scene_depth.use(location=1)
+        
+        program["scene_depth"].value = 1
+        program["near_plane"].value = RenderSettings.NEAR_PLANE
+        program["far_plane"].value = RenderSettings.FAR_PLANE
+        program["soft_intersection"].value = VolumetricSettings.SOFT_INTERSECTION
+        program["fog_power"].value = VolumetricSettings.FOG_POWER
+        program["scattering_strength"].value = VolumetricSettings.SCATTERING_STRENGTH
+        
+        self.context.disable(moderngl.DEPTH_TEST | moderngl.CULL_FACE)
         self.context.enable(moderngl.BLEND)
 
         self.context.blend_func = (
@@ -258,21 +273,21 @@ class Lighting:
             moderngl.ONE,
         )
 
-        framebuffer.depth_mask = False
-
         for mesh in self.beam_meshes:
             minimum, maximum = mesh["bounds"]
 
             if not frustum.intersects_bounds(minimum, maximum):
                 continue
 
+            program["beam_origin"].value = mesh["origin"]
+            program["beam_axis"].value = mesh["axis"]
+            program["beam_slope"].value = mesh["slope"]
             program["beam_color"].value = mesh["color"]
             program["beam_opacity"].value = self.beam_opacity * mesh["energy"]
 
             mesh["vertex_array"].render(moderngl.TRIANGLES)
 
-        framebuffer.depth_mask = True
-
+        self.context.enable(moderngl.DEPTH_TEST)
         self.context.disable(moderngl.BLEND)
 
     def release_beams(self):

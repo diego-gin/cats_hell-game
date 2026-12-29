@@ -142,12 +142,11 @@ class Decal:
 
         return self.geometry_cache[key]
 
-    def configure_camera(self, projection, view, camera_position, frustum):
+    def configure_camera(self, projection, view, frustum):
         self.frustum = frustum
 
         self.program["projection"].write(projection.T.tobytes())
         self.program["view"].write(view.T.tobytes())
-        self.program["camera_position"].value = camera_position
 
     def get_bounds(self, position, radius, projection_depth):
         x, y, z = position

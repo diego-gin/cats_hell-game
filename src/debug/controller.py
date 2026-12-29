@@ -4,6 +4,20 @@ import pygame
 
 from .overlay import DebugOverlay
 
+WEAPON_KEYS = {
+    pygame.K_7: "katana",
+    pygame.K_8: "pistol",
+    pygame.K_9: "machine_gun",
+}
+
+
+ENEMY_KEYS = {
+    pygame.K_1: "woman",
+    pygame.K_2: "hazmat",
+    pygame.K_3: "elite",
+    pygame.K_4: "gman",
+}
+
 
 class DebugController:
     def __init__(self):
@@ -50,25 +64,12 @@ class DebugController:
             print("Health:", game.player.health)
             return
 
-        weapon_keys = {
-            pygame.K_7: "katana",
-            pygame.K_8: "pistol",
-            pygame.K_9: "machine_gun",
-        }
-
-        if key in weapon_keys:
-            game.player.weapons.collect_weapon(weapon_keys[key])
+        if key in WEAPON_KEYS:
+            game.player.weapons.collect_weapon(WEAPON_KEYS[key])
             return
 
-        enemy_keys = {
-            pygame.K_1: "woman",
-            pygame.K_2: "hazmat",
-            pygame.K_3: "elite",
-            pygame.K_4: "gman",
-        }
-
-        if key in enemy_keys:
-            self.selected_enemy = enemy_keys[key]
+        if key in ENEMY_KEYS:
+            self.selected_enemy = ENEMY_KEYS[key]
             print("Selected enemy:", self.selected_enemy)
             return
 
@@ -147,7 +148,6 @@ class DebugController:
             return callback(*args)
 
         start = perf_counter()
-
         result = callback(*args)
 
         self.timings[name] = perf_counter() - start
@@ -162,7 +162,6 @@ class DebugController:
             game.update(dt)
 
             update_time = perf_counter() - start
-
             start = perf_counter()
 
             game.render()

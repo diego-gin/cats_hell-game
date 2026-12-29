@@ -1,4 +1,5 @@
 #version 330 core
+#include fog
 #include lighting
 
 uniform sampler2D surface_texture;
@@ -31,11 +32,8 @@ uniform float occlusion_strength;
 
 uniform vec3 camera_position;
 
-uniform bool fog_enabled;
 uniform vec3 fog_color;
-uniform float fog_start;
-uniform float fog_end;
-uniform float fog_intensity;
+uniform float emission_fog_power;
 
 uniform float luminosity;
 uniform vec3 light_color;
@@ -48,7 +46,8 @@ uniform float flash_intensity;
 in vec3 world_position;
 in vec2 uv;
 
-out vec4 frag_color;
+layout(location = 0) out vec4 frag_color;
+layout(location = 1) out vec4 emissive_color;
 
 vec3 calculate_surface_normal()
 {
@@ -231,24 +230,13 @@ void main()
         emission *= texture(emission_texture, uv).rgb;
     }
 
+
+    float fog_factor = calculate_fog(get_fog_distance());
+    color = mix(color, fog_color, fog_factor);
+    // Emission retains some visibility through partial fog, but not opaque fog.
+    emission *= pow(1.0 - fog_factor, emission_fog_power);
     color += emission;
-
-    if (fog_enabled)
-    {
-        float distance_to_camera = distance(
-            camera_position, world_position
-        );
-
-        float fog_range = fog_end - fog_start;
-
-        float fog_factor = (distance_to_camera - fog_start) / fog_range;
-
-        fog_factor = clamp(fog_factor, 0.0, 1.0);
-
-        fog_factor = fog_factor * fog_intensity;
-
-        color = mix(color, fog_color, fog_factor);
-    }
+    emissive_color = vec4(emission, alpha);
 
     frag_color = vec4(color, alpha);
 }

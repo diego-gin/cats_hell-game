@@ -1,19 +1,15 @@
 #version 330 core
+#include fog
 
 uniform float opacity;
 uniform float softness;
 
-uniform bool fog_enabled;
-uniform float fog_start;
-uniform float fog_end;
-uniform float fog_intensity;
 
-uniform vec3 camera_position;
 
 in vec2 local_position;
-in vec3 shadow_position;
 
-out vec4 frag_color;
+layout(location = 0) out vec4 frag_color;
+layout(location = 1) out vec4 emissive_color;
 
 void main() {
     float distance_from_center = length(local_position);
@@ -22,20 +18,8 @@ void main() {
 
     alpha *= opacity;
 
-    if (fog_enabled) {
-        float distance_to_camera = distance(camera_position, shadow_position);
-
-        float fog_factor = clamp(
-            (distance_to_camera - fog_start) /
-            (fog_end - fog_start),
-            0.0,
-            1.0
-        );
-
-        fog_factor *= fog_intensity;
-
-        alpha *= 1.0 - fog_factor;
-    }
+    alpha *= 1.0 - calculate_fog(get_fog_distance());
 
     frag_color = vec4(0.0, 0.0, 0.0, alpha);
+    emissive_color = vec4(0.0, 0.0, 0.0, alpha);
 }

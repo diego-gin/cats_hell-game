@@ -1,4 +1,3 @@
-import hashlib
 import math
 from pathlib import Path
 
@@ -21,7 +20,7 @@ from . import sprites
 from .camera import perspective, view_matrix
 from .display import Display
 from .frustum import Frustum
-from .geometry import create_mesh_geometry
+from .geometry import prepare_world_batches
 from .lighting import Lighting
 from .occlusion import OcclusionCulling
 from .shadows import Shadow
@@ -111,7 +110,7 @@ class Renderer:
         self.current_fov = cfg.RenderSettings.FOV
 
         self.world_meshes = []
-        
+
         self.collider_debug = None
         if DebugSettings.ENABLED:
             from debug.collider_debug import ColliderDebug
@@ -148,6 +147,11 @@ class Renderer:
 
         vertex_shader = (directory / f"{vertex_name or name}.vert").read_text()
         fragment_shader = (directory / f"{name}.frag").read_text()
+
+        if "#include fog" in fragment_shader:
+            fragment_shader = fragment_shader.replace(
+                "#include fog", (directory / "fog.glsl").read_text()
+            )
 
         if "#include lighting" in fragment_shader:
             lighting_source = (directory / "lighting.glsl").read_text()
@@ -192,34 +196,32 @@ class Renderer:
         return vertex_array, vertex_buffer
 
     def configure_fog(self, fog):
-        red, green, blue = fog["color"]
-
-        color = (
-            red / 255,
-            green / 255,
-            blue / 255,
-        )
-
+        color = tuple(channel / 255 * fog["light_energy"] for channel in fog["color"])
         programs = (
             self.program,
             self.sprite_program,
             self.instanced_sprite_program,
             *self.blood.get_programs(),
+            self.shadow.program,
+            self.lighting.beam_program,
         )
-
         for program in programs:
             program["fog_enabled"].value = fog["enabled"]
-            program["fog_color"].value = color
             program["fog_start"].value = fog["start"]
             program["fog_end"].value = fog["end"]
             program["fog_intensity"].value = fog["intensity"]
+            program["fog_curve"].value = fog["curve"]
+            program["fog_mode"].value = fog["mode"]
+            if "fog_color" in program:
+                program["fog_color"].value = color
 
-        shadow_program = self.shadow.program
-
-        shadow_program["fog_enabled"].value = fog["enabled"]
-        shadow_program["fog_start"].value = fog["start"]
-        shadow_program["fog_end"].value = fog["end"]
-        shadow_program["fog_intensity"].value = fog["intensity"]
+        self.program["emission_fog_power"].value = cfg.BloomSettings.EMISSION_FOG_POWER
+        self.sky_program["fog_color"].value = color
+        self.sky_program["fog_amount"].value = (
+            min(1.0, max(0.0, fog["intensity"] * fog["sky_affect"]))
+            if fog["enabled"]
+            else 0.0
+        )
 
     def configure_lighting(self, lighting):
         luminosity = lighting["luminosity"]
@@ -382,7 +384,7 @@ class Renderer:
         if entity.animation_state == "death":
             return True
 
-        if entity.has_muzzle_flash():
+        if hasattr(entity, "has_muzzle_flash") and entity.has_muzzle_flash():
             return True
 
         resource = entity.resources["animations"][entity.animation_name]
@@ -719,12 +721,7 @@ class Renderer:
         if image is None:
             return None
 
-        image = image.convert("RGBA")
-        image_data = image.tobytes()
-
-        image_hash = hashlib.sha256(image_data).hexdigest()
-
-        texture_key = (image.size, image_hash)
+        texture_key = id(image)
 
         if texture_key not in self.textures:
             self.textures[texture_key] = load_embedded_texture(
@@ -734,96 +731,8 @@ class Renderer:
 
         return self.textures[texture_key]
 
-    def get_batch_cell(self, bounds):
-        minimum, maximum = bounds
-        center = (minimum + maximum) * 0.5
-
-        size = cfg.RenderSettings.BATCH_CELL_SIZE
-
-        x = math.floor(center[0] / size)
-        z = math.floor(center[2] / size)
-
-        return x, z
-
-    def prepare_world_batches(self, objects):
-        batches = {}
-
-        for obj in objects:
-            for mesh in obj.get("meshes", []):
-                vertices = create_mesh_geometry(mesh)
-
-                if vertices.size == 0:
-                    continue
-
-                material = mesh["material"]
-
-                texture = self.get_world_texture(material.get("texture"))
-                color = tuple(value / 255 for value in material["albedo_color"])
-
-                alpha = material["alpha"]
-                opacity = 1.0 - material["object_transparency"]
-                transparency = material["transparency"]
-                threshold = material["alpha_scissor_threshold"]
-                cull_mode = material["cull_mode"]
-
-                emission_color = tuple(material["emission_color"])
-                emission_strength = material["emission_strength"]
-                emission_texture = self.get_world_texture(material["emission_texture"])
-
-                normal_texture = self.get_world_texture(material["normal_texture"])
-                normal_scale = material["normal_scale"]
-
-                metallic = material["metallic"]
-                roughness = material["roughness"]
-                metallic_roughness_texture = self.get_world_texture(
-                    material["metallic_roughness_texture"]
-                )
-                occlusion_texture = self.get_world_texture(
-                    material["occlusion_texture"]
-                )
-                occlusion_strength = material["occlusion_strength"]
-
-                blended = transparency in (1, 3, 4) or opacity < 1.0
-
-                if transparency in (3, 4):
-                    transparency = 1
-
-                cell = self.get_batch_cell(mesh["bounds"])
-
-                if blended:
-                    cell = id(mesh)
-
-                key = (
-                    cell,
-                    texture,
-                    color,
-                    alpha,
-                    opacity,
-                    transparency,
-                    threshold,
-                    cull_mode,
-                    blended,
-                    emission_color,
-                    emission_strength,
-                    emission_texture,
-                    normal_texture,
-                    normal_scale,
-                    metallic,
-                    roughness,
-                    metallic_roughness_texture,
-                    occlusion_texture,
-                    occlusion_strength,
-                )
-
-                if key not in batches:
-                    batches[key] = []
-
-                batches[key].append((vertices, mesh["bounds"]))
-
-        return batches
-
     def load_world_batches(self, objects):
-        batches = self.prepare_world_batches(objects)
+        batches = prepare_world_batches(objects, self.get_world_texture)
 
         for key, meshes in batches.items():
             (
@@ -1158,7 +1067,6 @@ class Renderer:
         lights = self.lighting.select_local((position, position))
 
         program = self.display.viewmodel_program
-
         program["viewmodel_position"].value = tuple(position)
 
         self.lighting.configure_local(program, lights)
@@ -1167,9 +1075,6 @@ class Renderer:
         self.display.begin_scene()
 
         self.program["camera_position"].value = camera_position
-        self.sprite_program["camera_position"].value = camera_position
-        self.instanced_sprite_program["camera_position"].value = camera_position
-        self.shadow.program["camera_position"].value = camera_position
 
         view = view_matrix(camera_position, angle, pitch)
 
@@ -1193,9 +1098,7 @@ class Renderer:
             )
 
         visible_meshes = self.get_visible_meshes(camera_position)
-
         opaque_meshes = [mesh for mesh in visible_meshes if not mesh["blended"]]
-
         transparent_meshes = [mesh for mesh in visible_meshes if mesh["blended"]]
 
         self.render_geometry(opaque_meshes)
@@ -1204,7 +1107,6 @@ class Renderer:
             self.display.framebuffer,
             self.projection,
             view,
-            camera_position,
             self.frustum,
         )
 
@@ -1224,13 +1126,15 @@ class Renderer:
                 self.render_shadow(shadow_position, view)
 
         self.lighting.render_beams(
-            self.display.framebuffer,
+            self.display.beam_framebuffer,
+            self.display.depth_buffer,
             self.projection,
             view,
             camera_position,
             self.frustum,
         )
 
+        self.display.framebuffer.use()
         self.render_transparent_geometry(transparent_meshes, view)
 
         if self.collider_debug is not None:
@@ -1241,7 +1145,7 @@ class Renderer:
             )
 
         self.display.begin_sprites()
-        
+
         self.display.depth_buffer.use(location=1)
 
         self.sprite_program["projection"].write(self.projection.T.tobytes())

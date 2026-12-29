@@ -4,17 +4,17 @@
         "attack_type": "melee",
         "damage": 15,
         "range": 0.8,
-        "attack_rate": 0.6,
+        "attack_rate": 0.5,
         "attack_angle": 90.0,
         "automatic": true,
-        "animation_duration": 0.15,
-        "impact_time": 0.075
+        "animation_duration": 0.20,
+        "impact_time": 0.10
     },
     "katana": {
         "attack_type": "melee",
         "damage": 50,
         "range": 1.0,
-        "attack_rate": 1.2,
+        "attack_rate": 0.8,
         "attack_angle": 90.0,
         "automatic": true,
         "animation_duration": 0.516667,
@@ -32,7 +32,7 @@
     },
     "machine_gun": {
         "attack_type": "ranged",
-        "damage": 9,
+        "damage": 13,
         "range": 20.0,
         "attack_rate": 10.0,
         "automatic": true,

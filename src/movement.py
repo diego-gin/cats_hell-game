@@ -25,11 +25,12 @@ def get_step_height(
 
     height_difference = support_height - entity.y
 
-    if (
-        not -PhysicsSettings.COLLISION_EPSILON
-        <= height_difference
-        <= PhysicsSettings.STEP_HEIGHT
-    ):
+    snap_distance = min(
+        PhysicsSettings.GROUND_SNAP_DISTANCE,
+        PhysicsSettings.STEP_HEIGHT,
+    )
+
+    if not -snap_distance <= height_difference <= PhysicsSettings.STEP_HEIGHT:
         return None
 
     correction = check_collision(
@@ -45,6 +46,30 @@ def get_step_height(
     return support_height
 
 
+def recover_contact(entity, position, check_collision):
+    # Resolve existing penetration locally, without crossing a solid obstacle.
+    epsilon = PhysicsSettings.COLLISION_EPSILON
+    limit = entity.radius * 0.25
+    candidate = position.copy()
+    travelled = 0.0
+
+    for _ in range(PhysicsSettings.COLLISION_ITERATIONS):
+        correction = check_collision(entity, candidate, entity.radius, entity.y)
+        if correction is None:
+            return candidate
+
+        distance = correction.length()
+        if distance <= epsilon or travelled + distance > limit:
+            return None
+
+        candidate += correction
+        travelled += distance
+
+    if check_collision(entity, candidate, entity.radius, entity.y) is None:
+        return candidate
+    return None
+
+
 def advance_to_contact(entity, displacement, check_collision):
     origin = entity.position.copy()
     target = origin + displacement
@@ -54,11 +79,22 @@ def advance_to_contact(entity, displacement, check_collision):
         entity.position = target
         return None, 0.0
 
-    # Never push the cylinder out of a contact during ordinary movement.
     if check_collision(entity, origin, entity.radius, entity.y) is not None:
-        return correction, 1.0
+        recovered = recover_contact(entity, origin, check_collision)
+        if recovered is None:
+            return correction, 1.0
+
+        entity.position = recovered
+        origin = recovered
+        target = origin + displacement
+        correction = check_collision(entity, target, entity.radius, entity.y)
+
+        if correction is None:
+            entity.position = target
+            return None, 0.0
 
     low, high = 0.0, 1.0
+
     for _ in range(8):
         middle = (low + high) * 0.5
         candidate = origin + displacement * middle
@@ -83,7 +119,6 @@ def move_horizontal(entity, displacement, check_collision, get_support_height):
     if distance <= epsilon:
         return
 
-    # Bound each discrete move by the cylinder size, including during sprint.
     steps = max(1, math.ceil(distance / max(entity.radius * 0.5, epsilon)))
     increment = displacement / steps
 
@@ -100,6 +135,11 @@ def move_horizontal(entity, displacement, check_collision, get_support_height):
         correction, fraction = advance_to_contact(entity, increment, check_collision)
 
         if correction is None:
+            step = get_step_height(
+                entity, entity.position, check_collision, get_support_height
+            )
+            if step is not None:
+                entity.y = step
             continue
 
         if correction.length_squared() <= epsilon**2:
@@ -112,9 +152,15 @@ def move_horizontal(entity, displacement, check_collision, get_support_height):
         if inward < 0:
             remaining -= normal * inward
 
-        # One tangential attempt; a second obstacle simply stops the move.
         if remaining.dot(increment) > epsilon**2:
             advance_to_contact(entity, remaining, check_collision)
+
+        step = get_step_height(
+            entity, entity.position, check_collision, get_support_height
+        )
+
+        if step is not None:
+            entity.y = step
 
         if entity.position.distance_squared_to(origin) <= epsilon**2:
             break
@@ -136,7 +182,6 @@ def move_vertical(
 
         if support_height is not None:
             difference = entity.y - support_height
-            # Small downward snap only while grounded; never during a jump.
             snap_distance = min(
                 PhysicsSettings.GROUND_SNAP_DISTANCE,
                 PhysicsSettings.STEP_HEIGHT,

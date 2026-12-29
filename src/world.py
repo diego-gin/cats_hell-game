@@ -1,3 +1,4 @@
+from settings import VolumetricSettings
 from settings import PhysicsSettings
 from spatial_grid import SpatialGrid
 
@@ -55,18 +56,18 @@ class World:
         light_beams = settings.get("light_beams", {})
 
         self.light_beams = {
-            "enabled": light_beams.get("enabled", False),
-            "opacity": light_beams.get("opacity", 0.15),
+            "enabled": light_beams.get("enabled", VolumetricSettings.ENABLED),
+            "opacity": light_beams.get("opacity", VolumetricSettings.OPACITY),
         }
 
-        fog = settings.get("fog", {})
-
+        legacy_fog = settings.get("fog", {})
+        exported_fog = environment.get("fog", {})
+        fog = exported_fog if "depth_begin" in exported_fog else legacy_fog
         fog_color = fog.get("color", [0, 0, 0])
 
         if fog_color == "ambient":
             luminosity = self.lighting["luminosity"]
             light_color = self.lighting["light_color"]
-
             fog_color = tuple(
                 max(0, min(255, round(channel * luminosity))) for channel in light_color
             )
@@ -74,9 +75,13 @@ class World:
         self.fog = {
             "enabled": fog.get("enabled", False),
             "color": tuple(fog_color),
-            "start": fog.get("start", 1.0),
-            "end": fog.get("end", 16.0),
-            "intensity": fog.get("intensity", 0.8),
+            "start": fog.get("depth_begin", fog.get("start", 1.0)),
+            "end": fog.get("depth_end", fog.get("end", 16.0)),
+            "intensity": fog.get("density", fog.get("intensity", 0.8)),
+            "curve": fog.get("depth_curve", 1.0),
+            "mode": fog.get("mode", 1),
+            "sky_affect": fog.get("sky_affect", 0.0),
+            "light_energy": fog.get("light_energy", 1.0),
         }
 
     def get_entity_bounds(self, entity):
@@ -92,6 +97,7 @@ class World:
         self.entities = entities
 
         entries = []
+        
         self.entity_indices.clear()
 
         for index, entity in enumerate(entities):

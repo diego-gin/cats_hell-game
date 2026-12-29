@@ -1,5 +1,5 @@
 class DebugSettings:
-    ENABLED = True
+    ENABLED = False
     MAP = "test_arena"
 
     # Overlay

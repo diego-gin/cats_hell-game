@@ -2,8 +2,12 @@
 __pycache__/
 *.pyc
 
-/tools/
+/tools/*
+!tools/optimize_glb.py
+
 /source/
 /base_assets/
 /dist/
 /build/
+
+*.zip

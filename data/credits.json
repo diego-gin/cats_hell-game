@@ -16,18 +16,18 @@
                 "Spritesheets maker: Pixelsprite fx",
                 "Custom font - Chainsaw carnage: GGBotNet",
                 "Blood splatter sprites: Awez - Newgrounds",
-                "Other sprites: OpenGameArt",
-                "Assets generation: Google Gemini, ChatGPT"
+                "Assets generation: Google Gemini, ChatGPT",
+                "Other sprites: OpenGameArt"
             ]
         },
         {
             "title": "MUSIC AND SFX",
             "lines": [
-                "Weapons SFX: Snake's authentic gun sounds",
                 "Music - Hellbound - Horror Darksynth: Karl Casey / White Bat Audio ",
-                "Footsteps SFX: JDSherbert",
-                "Human voices: Essential series NOX sound",
+                "Weapons SFX: Snake's authentic gun sounds",
                 "Melee weapon sounds: Remaxin - OpenGameArt",
+                "Human voices: Essential series NOX sound",
+                "Footsteps SFX: JDSherbert",
                 "Other sounds and sprites: OpenGameArt",
                 "Random SFX sounds: MyInstants"
             ]
@@ -36,7 +36,7 @@
             "title": "LEVEL DESIGN",
             "lines": [
                 "GODOT Engine",
-                "Textures and Sky: Poly Haven",
+                "Textures: AmbientCG and PolyHaven",
                 "Sky: Full Moon - Johannes Schloerb",
                 "Models 3D: Sketchfab.com",
                 "Models 3D: Grab3d.com",

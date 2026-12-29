@@ -6,10 +6,13 @@ uniform mat4 inverse_projection;
 uniform mat3 inverse_view;
 
 uniform float sky_rotation;
+uniform vec3 fog_color;
+uniform float fog_amount;
 
 in vec2 screen_position;
 
-out vec4 frag_color;
+layout(location = 0) out vec4 frag_color;
+layout(location = 1) out vec4 emissive_color;
 
 const float PI = 3.14159265359;
 const float TAU = 6.28318530718;
@@ -33,5 +36,7 @@ void main() {
 
     vec2 uv = vec2(u, v);
 
-    frag_color = texture(sky_texture, uv);
+    vec4 sky = texture(sky_texture, uv);
+    frag_color = vec4(mix(sky.rgb, fog_color, fog_amount), sky.a);
+    emissive_color = vec4(0.0, 0.0, 0.0, 1.0);
 }

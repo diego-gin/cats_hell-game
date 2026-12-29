@@ -319,7 +319,7 @@ class Game:
         self.debug_mode = debug_mode and self.debug is not None
 
         self.loading_start_time = pygame.time.get_ticks()
-        
+
         self.loading_rendered = False
         self.loading_complete = False
 
@@ -327,7 +327,7 @@ class Game:
 
     def restart_game(self):
         self.initialize_session()
-        
+
         self.set_state("gameplay")
 
     def toggle_fullscreen(self):
@@ -703,12 +703,12 @@ class Game:
             )
 
         self.update_death(dt)
-        
+
         if self.debug is not None and self.debug.performance_visible:
             self.debug.profile_update("Audio", self.update_audio)
         else:
             self.update_audio()
-            
+
         self.check_win()
 
     def update_loading(self):
@@ -804,7 +804,16 @@ class Game:
             if target.dead or damage <= 0:
                 continue
 
-            target.take_damage(damage)
+            hit_damage = damage
+
+            if attack_type == "ranged":
+                if combat.is_headshot(target, position):
+                    hit_damage *= cfg.CombatSettings.HEADSHOT_DAMAGE_MULTIPLIER
+
+            if DebugSettings.ENABLED and attack_type == "ranged":
+                hit_damage = target.health
+
+            target.take_damage(hit_damage)
 
             hit_confirmed = True
 
@@ -878,9 +887,7 @@ class Game:
 
     def start_win(self):
         self.won = True
-
         self.win_scene.start(self.player, self.enemies)
-
         self.set_state("win")
 
         self.audio.stop_music(fade=True)
@@ -903,7 +910,7 @@ class Game:
         )
 
         if self.win_scene.finished:
-            self.start_credits()
+            self.set_state("menu")
 
     def start_credits(self):
         self.credits.start(self.canvas.get_height())

@@ -27,6 +27,8 @@ class Player:
         self.solid = True
 
         self.camera_height = PlayerSettings.CAMERA_HEIGHT
+        self.step_camera_offset = 0.0
+
         self.crouching = False
 
         self.health = PlayerSettings.MAX_HEALTH
@@ -92,9 +94,20 @@ class Player:
     def get_camera_position(self):
         x, z = self.position
 
-        camera_y = self.y + self.camera_height
+        camera_y = self.y + self.camera_height + self.step_camera_offset
 
         return x, camera_y, z
+
+    def update_step_camera(self, dt, previous_y, was_grounded):
+        if self.grounded and was_grounded:
+            difference = self.y - previous_y
+            self.step_camera_offset -= difference
+
+        smoothing = PlayerSettings.STEP_CAMERA_SMOOTHING
+        self.step_camera_offset *= math.exp(-smoothing * dt)
+
+        if abs(self.step_camera_offset) < 0.0001:
+            self.step_camera_offset = 0.0
 
     def update_aim(self, dt, aim_pressed, weapon_ready):
         settings = self.weapons.get_equipped_settings()
@@ -441,6 +454,8 @@ class Player:
             has_vertical_clearance,
         )
 
+        previous_y = self.y
+
         forward = pygame.Vector2(
             -math.sin(self.angle),
             -math.cos(self.angle),
@@ -479,6 +494,8 @@ class Player:
             )
 
         move_vertical(self, dt, get_support_height, get_ceiling_height)
+
+        self.update_step_camera(dt, previous_y, was_grounded)
 
         if self.grounded and not was_grounded:
             self.sound_events.append("land")
